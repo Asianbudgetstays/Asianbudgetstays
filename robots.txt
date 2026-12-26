@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gyounghomin-bot.github.io/en-travel-blog/sitemap.xml

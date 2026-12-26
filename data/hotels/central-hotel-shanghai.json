@@ -1,0 +1,138 @@
+{
+  "rank": 3,
+  "slug": "central-hotel-shanghai",
+  "name": "Central Hotel Shanghai",
+  "short_name": "Central Hotel Shanghai",
+  "agoda_name": "Central Hotel (Shanghai)",
+  "trip_hotel_id": 387239,
+  "trip_slug": "central-hotel-shanghai",
+  "trip_ad_id": "D22640466",
+  "agoda_hid": "3648",
+  "area": "Nanjing Road",
+  "area_slug": "nanjing-road",
+  "address": "No. 555 Jiujiang Road, Huangpu District, Shanghai, 200001, China",
+  "address_cn": "上海黄浦区九江路555号",
+  "coords": [
+    31.2348,
+    121.480552
+  ],
+  "metro": {
+    "station": "Nanjing East Road",
+    "lines": "Lines 2 & 10",
+    "distance": "320 m",
+    "walk": "6 min"
+  },
+  "checkin": "14:00",
+  "checkout": "12:00",
+  "score": 9.0,
+  "reviews": 1841,
+  "price_krw": 154991,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 151661
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 151661
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 161652
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Nanjing East Road Station (Lines 2 & 10)",
+      "dist": "320 m"
+    },
+    {
+      "name": "Asia Building (the Bund)",
+      "dist": "280 m"
+    },
+    {
+      "name": "Nanjing Road Pedestrian Street",
+      "dist": "610 m"
+    },
+    {
+      "name": "People's Square",
+      "dist": "770 m"
+    },
+    {
+      "name": "Huaihai Road",
+      "dist": "930 m"
+    },
+    {
+      "name": "The Bund",
+      "dist": "1.0 km"
+    },
+    {
+      "name": "Yu Garden",
+      "dist": "1.7 km"
+    }
+  ],
+  "page_title": "Central Hotel Shanghai Review (2027): Classic 4-Star From $116",
+  "meta_description": "Central Hotel Shanghai: a spacious classic 4-star, 320 m from Nanjing East Road metro. Jan–Mar avg $116 (₩154,991). Breakfast caveat, honest downside.",
+  "h1": "Central Hotel Shanghai Review: A Spacious Classic 4-Star Near Nanjing Road",
+  "dek": "The grown-up option on this list: big rooms, a proper lobby and a six-minute walk to Nanjing East Road Station — at the highest price of our ten picks.",
+  "kicker": "Nanjing Road · Best for space and quiet",
+  "best_for": "Travelers with parents, business trips and couples who want a classic, spacious 4-star with a real hotel feel — steps from Nanjing East Road Station.",
+  "verdict": "Central Hotel is the grown-up option here: a solid, classic building, genuinely spacious rooms with sofas, and a six-minute walk to Nanjing East Road Station. You pay for it — about $116 a night, the priciest of our ten picks — but families and anyone who wants room to breathe tend to think it is worth it.",
+  "highlights": [
+    "Nanjing East Road Station (Lines 2 & 10) is 320 m away — about 6 minutes' walk.",
+    "Nanjing Road Pedestrian Street is 610 m; People's Square is 770 m.",
+    "Rooms are large with comfy bedding, a window-side sofa and desk, and robes and slippers in the wardrobe.",
+    "Fitness room and a big breakfast restaurant serving both Chinese and Western dishes; luggage storage before check-in and after check-out."
+  ],
+  "rooms": [
+    "The rooms are the headline: big beds with cozy bedding, plenty of space by the window for a sofa and desk, and bathrooms that are well maintained. Robes and slippers are provided. From the upper floors you get a solid look at the Shanghai skyline, and Nanjing Road's lights are a short walk away at night.",
+    "Downstairs there is a gym and a breakfast restaurant with both Chinese and Western options. Ask about breakfast-included rates, because not every room plan includes it."
+  ],
+  "downsides": [
+    "At about $116 a night it is the most expensive of our ten picks — compare breakfast-included rates before you pay.",
+    "Breakfast is not automatically included in every rate plan."
+  ],
+  "who_for": [
+    "Families traveling with parents who want space and a classic hotel.",
+    "Business travelers who value a quiet, spacious room near Nanjing Road.",
+    "Couples who want a full-service 4-star walkable to the Bund."
+  ],
+  "who_not": [
+    "Budget travelers trying to stay under $80 a night.",
+    "Anyone who wants a boutique or design-led stay."
+  ],
+  "faq": [
+    {
+      "q": "How far is Central Hotel Shanghai from the metro?",
+      "a": "Nanjing East Road Station (Lines 2 and 10) is 320 m away — about 6 minutes on foot."
+    },
+    {
+      "q": "Is breakfast included?",
+      "a": "Not always. The hotel has a large breakfast restaurant, but breakfast depends on the rate plan — check before you pay."
+    },
+    {
+      "q": "Why is it the priciest pick?",
+      "a": "Rooms are among the largest on this list and the hotel has full facilities (gym, breakfast restaurant, luggage storage). If price matters more, Yitel Premium nearby averages $79."
+    }
+  ],
+  "card_blurb": "Classic, spacious 4-star: big rooms, gym and breakfast room, 6 min from Nanjing East Road metro.",
+  "tags": [
+    "nanjing road",
+    "nanjing east road",
+    "the bund",
+    "4 star",
+    "spacious",
+    "family",
+    "classic"
+  ],
+  "pillar_blurb": "The biggest rooms on this list, a gym and a full breakfast room, six minutes from Nanjing East Road Station.",
+  "pinterest": {
+    "title": "Central Hotel Shanghai Review: Spacious Classic 4-Star From $116",
+    "description": "Want a spacious 4-star near Nanjing Road? Central Hotel Shanghai has some of the largest rooms on our list, a gym, a Chinese-and-Western breakfast restaurant, and Nanjing East Road metro just 6 minutes away. Winter average is about $116 a night — see room details, the breakfast caveat and where to book cheaper. #ShanghaiHotels #NanjingRoad #ShanghaiTravel #ChinaTravel",
+    "board": "Shanghai Budget Hotels",
+    "angle": "Space and classic comfort"
+  }
+}

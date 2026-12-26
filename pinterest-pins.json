@@ -1,0 +1,293 @@
+{
+  "generated_at": "2026-12-26",
+  "site": "Asia Budget Stays",
+  "base_url": "https://gyounghomin-bot.github.io/en-travel-blog",
+  "note": "Pin URLs use the GitHub Pages address https://<username>.github.io/<repo>/. They were built with githubUser=gyounghomin-bot and githubRepo=en-travel-blog. If the repository name changes, edit site.config.json and run python3 tools/build.py.",
+  "pin_size": "1000 x 1500 px (2:3) — Pinterest standard",
+  "boards": [
+    {
+      "name": "Shanghai Travel Guide – Budget Hotels",
+      "pin_count": 1,
+      "pin_ids": [
+        "pillar-shanghai-where-to-stay"
+      ]
+    },
+    {
+      "name": "Shanghai Budget Hotels",
+      "pin_count": 7,
+      "pin_ids": [
+        "hotel-01-sushi-light-luxury-hotel",
+        "hotel-02-yitel-premium-nanjingdonglu",
+        "hotel-03-central-hotel-shanghai",
+        "hotel-04-ji-hotel-people-square-fujian-middle",
+        "hotel-06-jinjiang-metropolo-xintiandi",
+        "hotel-07-city-hotel-shanghai",
+        "hotel-08-jianguo-hidden-hotel-lujiazui"
+      ]
+    },
+    {
+      "name": "Shanghai Boutique & River View Hotels",
+      "pin_count": 1,
+      "pin_ids": [
+        "hotel-05-bund-riverside-treasury-hotel"
+      ]
+    },
+    {
+      "name": "Shanghai Airport & Layover Hotels",
+      "pin_count": 1,
+      "pin_ids": [
+        "hotel-09-the-yard-boutique-hotel"
+      ]
+    },
+    {
+      "name": "Shanghai Disney Travel & Hotels",
+      "pin_count": 1,
+      "pin_ids": [
+        "hotel-10-novotel-shanghai-clover"
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "id": "pillar-shanghai-where-to-stay",
+      "type": "pillar",
+      "title": "Where to Stay in Shanghai on a Budget (2027): 10 Best Hotels Under $150",
+      "description": "Planning a budget trip to Shanghai? Compare 9 neighborhoods — Yuyuan Garden, Nanjing Road, People's Square, Xintiandi, Lujiazui, North Bund, Disneyland and more — plus 10 researched hotels from $50 to $116 a night. Real metro walk times, check-in times, honest downsides and Jan–Mar 2027 weekday prices. Save this Shanghai hotel guide before you book!",
+      "board": "Shanghai Travel Guide – Budget Hotels",
+      "angle": "Full city guide (pillar)",
+      "keywords": [
+        "where to stay in shanghai",
+        "shanghai on a budget",
+        "shanghai hotels 2027",
+        "shanghai neighborhoods",
+        "shanghai travel guide",
+        "budget hotels shanghai"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/pillars/where-to-stay-in-shanghai-on-a-budget.html",
+      "url_path": "/pillars/where-to-stay-in-shanghai-on-a-budget.html",
+      "image": "images/pins/pillar-shanghai-where-to-stay.jpg",
+      "title_length": 71,
+      "description_length": 351
+    },
+    {
+      "id": "hotel-01-sushi-light-luxury-hotel",
+      "type": "hotel",
+      "hotel_slug": "sushi-light-luxury-hotel",
+      "hotel_name": "Sushi Light Luxury Hotel (Shanghai Bund City God Temple)",
+      "title": "Sushi Light Luxury Hotel Shanghai: $69 Stay 3 Min From Yuyuan Garden",
+      "description": "Looking for a cheap hotel near Yu Garden? Sushi Light Luxury Hotel puts Yuyuan Garden metro 150 m from the door, Yu Garden 250 m and the Bund 680 m — for about $69 a night (Jan–Mar weekday average). See guest pros and cons, room tips (windowless rooms exist!), check-in times and which booking site is cheaper in this full Shanghai hotel review. #ShanghaiHotels #ShanghaiBudget #YuyuanGarden #ShanghaiTravel",
+      "board": "Shanghai Budget Hotels",
+      "angle": "Price + Old City location",
+      "keywords": [
+        "yuyuan garden & old city",
+        "yuyuan garden",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "sushi light luxury hotel"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/sushi-light-luxury-hotel.html",
+      "url_path": "/hotels/sushi-light-luxury-hotel.html",
+      "image": "images/pins/hotel-01-sushi-light-luxury-hotel.jpg",
+      "title_length": 68,
+      "description_length": 407
+    },
+    {
+      "id": "hotel-02-yitel-premium-nanjingdonglu",
+      "type": "hotel",
+      "hotel_slug": "yitel-premium-nanjingdonglu",
+      "hotel_name": "Yitel Premium (Shanghai People's Square Nanjing Road Pedestrian Street)",
+      "title": "Yitel Premium Nanjing Road Review: 4-Star Shanghai Hotel From $79",
+      "description": "4-star Shanghai hotel near Nanjing Road for about $79 a night! Yitel Premium is 410 m from Nanjing Road Pedestrian Street, 8 minutes from People's Square metro and a short walk to the Bund. Quiet rooms, city views, glass shower — plus the one downside (the 4th-floor entrance is easy to miss). Full review with Jan–Mar 2027 prices, check-in times and Agoda vs Trip.com links. #ShanghaiHotels #NanjingRoad #ShanghaiTravel #4StarHotel",
+      "board": "Shanghai Budget Hotels",
+      "angle": "4-star value near Nanjing Road",
+      "keywords": [
+        "nanjing road",
+        "people's square",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "yitel premium (nanjing road)"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/yitel-premium-nanjingdonglu.html",
+      "url_path": "/hotels/yitel-premium-nanjingdonglu.html",
+      "image": "images/pins/hotel-02-yitel-premium-nanjingdonglu.jpg",
+      "title_length": 65,
+      "description_length": 432
+    },
+    {
+      "id": "hotel-03-central-hotel-shanghai",
+      "type": "hotel",
+      "hotel_slug": "central-hotel-shanghai",
+      "hotel_name": "Central Hotel Shanghai",
+      "title": "Central Hotel Shanghai Review: Spacious Classic 4-Star From $116",
+      "description": "Want a spacious 4-star near Nanjing Road? Central Hotel Shanghai has some of the largest rooms on our list, a gym, a Chinese-and-Western breakfast restaurant, and Nanjing East Road metro just 6 minutes away. Winter average is about $116 a night — see room details, the breakfast caveat and where to book cheaper. #ShanghaiHotels #NanjingRoad #ShanghaiTravel #ChinaTravel",
+      "board": "Shanghai Budget Hotels",
+      "angle": "Space and classic comfort",
+      "keywords": [
+        "nanjing road",
+        "nanjing east road",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "central hotel shanghai"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/central-hotel-shanghai.html",
+      "url_path": "/hotels/central-hotel-shanghai.html",
+      "image": "images/pins/hotel-03-central-hotel-shanghai.jpg",
+      "title_length": 64,
+      "description_length": 370
+    },
+    {
+      "id": "hotel-04-ji-hotel-people-square-fujian-middle",
+      "type": "hotel",
+      "hotel_slug": "ji-hotel-people-square-fujian-middle",
+      "hotel_name": "JI Hotel (Shanghai People's Square Fujian Middle Road)",
+      "title": "JI Hotel People's Square Shanghai Review: Clean Chain Stay From $90",
+      "description": "JI Hotel (People's Square, Fujian Middle Road) is a spotless, wood-toned chain hotel 6 minutes from Nanjing East Road metro, a short walk from Nanjing Road and the Bund. Winter rates average about $90 a night. See room details, the guest laundry, the 16:00 check-in catch and Jan–Mar 2027 prices in this full review. #ShanghaiHotels #PeoplesSquare #ShanghaiTravel #ChinaHotels",
+      "board": "Shanghai Budget Hotels",
+      "angle": "Reliable chain + late check-in warning",
+      "keywords": [
+        "people's square",
+        "nanjing east road",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "ji hotel (people's square)"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/ji-hotel-people-square-fujian-middle.html",
+      "url_path": "/hotels/ji-hotel-people-square-fujian-middle.html",
+      "image": "images/pins/hotel-04-ji-hotel-people-square-fujian-middle.jpg",
+      "title_length": 67,
+      "description_length": 376
+    },
+    {
+      "id": "hotel-05-bund-riverside-treasury-hotel",
+      "type": "hotel",
+      "hotel_slug": "bund-riverside-treasury-hotel",
+      "hotel_name": "Shanghai Bund Riverside Treasury Hotel",
+      "title": "Shanghai Bund Riverside Treasury Hotel Review: North Bund From $96",
+      "description": "The prettiest boutique hotel on Shanghai's North Bund: a century-old building with a white curved staircase, arched corridor lights and river-view rooms, 4 minutes from Tilanqiao metro. Winter rates average about $96 a night. See honest room-view caveats, the 15:00 check-in, and where to book. #ShanghaiHotels #TheBund #ShanghaiTravel #BoutiqueHotel",
+      "board": "Shanghai Boutique & River View Hotels",
+      "angle": "Couples / boutique / river view",
+      "keywords": [
+        "north bund",
+        "tilanqiao",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "bund riverside treasury hotel"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/bund-riverside-treasury-hotel.html",
+      "url_path": "/hotels/bund-riverside-treasury-hotel.html",
+      "image": "images/pins/hotel-05-bund-riverside-treasury-hotel.jpg",
+      "title_length": 66,
+      "description_length": 350
+    },
+    {
+      "id": "hotel-06-jinjiang-metropolo-xintiandi",
+      "type": "hotel",
+      "hotel_slug": "jinjiang-metropolo-xintiandi",
+      "hotel_name": "Jinjiang Metropolo Shanghai Xintiandi Hotel",
+      "title": "Jinjiang Metropolo Xintiandi Review: Quiet 4-Star Shanghai Hotel From $50",
+      "description": "The cheapest stay in our Shanghai guide: Jinjiang Metropolo Xintiandi, a quiet 4-star from about $50 a night (flat Jan–Mar rates in our samples), 6 minutes from Madang Road metro and under 1 km from Tianzifang. Gold-accent bathroom, minibar and 9.6/10 guest score — plus the one honest downside (compact rooms). Full review inside. #ShanghaiHotels #ShanghaiBudget #Xintiandi #Tianzifang",
+      "board": "Shanghai Budget Hotels",
+      "angle": "Cheapest pick under $50",
+      "keywords": [
+        "xintiandi & tianzifang",
+        "madang road",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "jinjiang metropolo xintiandi"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/jinjiang-metropolo-xintiandi.html",
+      "url_path": "/hotels/jinjiang-metropolo-xintiandi.html",
+      "image": "images/pins/hotel-06-jinjiang-metropolo-xintiandi.jpg",
+      "title_length": 73,
+      "description_length": 386
+    },
+    {
+      "id": "hotel-07-city-hotel-shanghai",
+      "type": "hotel",
+      "hotel_slug": "city-hotel-shanghai",
+      "hotel_name": "City Hotel Shanghai",
+      "title": "City Hotel Shanghai Review: Quiet Huaihai Road 4-Star From $63",
+      "description": "Staying in Shanghai 3+ nights? City Hotel Shanghai sits on tree-lined streets 310 m from Huaihai Road and about 780 m from the iapm mall, with twin rooms big enough for two suitcases — from about $63 a night in winter. See the room details, the honest 10–12 minute metro walk caveat and booking links. #ShanghaiHotels #HuaihaiRoad #ShanghaiTravel #BudgetTravel",
+      "board": "Shanghai Budget Hotels",
+      "angle": "Long-stay value on Huaihai Road",
+      "keywords": [
+        "huaihai road & jing'an",
+        "south shaanxi road",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "city hotel shanghai"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/city-hotel-shanghai.html",
+      "url_path": "/hotels/city-hotel-shanghai.html",
+      "image": "images/pins/hotel-07-city-hotel-shanghai.jpg",
+      "title_length": 62,
+      "description_length": 360
+    },
+    {
+      "id": "hotel-08-jianguo-hidden-hotel-lujiazui",
+      "type": "hotel",
+      "hotel_slug": "jianguo-hidden-hotel-lujiazui",
+      "hotel_name": "Jianguo HIDDEN Hotel Shanghai Lujiazui Center",
+      "title": "Jianguo HIDDEN Hotel Lujiazui Review: New-Build Shanghai 4-Star From $73",
+      "description": "New-build Shanghai hotel in Pudong with a 9.7/10 guest score! Jianguo HIDDEN Hotel Lujiazui Center sits 8 minutes from Lancun Road metro, 1.3 km from Shanghai Museum East, with a zen art-library lobby, in-room tea set and delivery robot — from about $73 a night in winter. See the honest soundproofing caveat and booking tips. #ShanghaiHotels #Lujiazui #Pudong #ShanghaiTravel",
+      "board": "Shanghai Budget Hotels",
+      "angle": "Highest guest score / new build",
+      "keywords": [
+        "lujiazui",
+        "lancun road",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "jianguo hidden hotel (lujiazui)"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/jianguo-hidden-hotel-lujiazui.html",
+      "url_path": "/hotels/jianguo-hidden-hotel-lujiazui.html",
+      "image": "images/pins/hotel-08-jianguo-hidden-hotel-lujiazui.jpg",
+      "title_length": 72,
+      "description_length": 376
+    },
+    {
+      "id": "hotel-09-the-yard-boutique-hotel",
+      "type": "hotel",
+      "hotel_slug": "the-yard-boutique-hotel",
+      "hotel_name": "The Yard Boutique Hotel Shanghai",
+      "title": "The Yard Boutique Hotel Shanghai Review: $53 Stay Near Hongqiao Airport",
+      "description": "Late landing at Hongqiao Airport? The Yard Boutique Hotel Shanghai is 10–15 minutes by car from the terminal, around $53 a night, with free laundry, a gym, a garden co-working lounge and a 9.6 guest score. See the honest catch (far from sightseeing, 17-minute walk to metro) and booking links. #ShanghaiHotels #HongqiaoAirport #ShanghaiTravel #AirportHotel",
+      "board": "Shanghai Airport & Layover Hotels",
+      "angle": "Airport layover / budget boutique",
+      "keywords": [
+        "hongqiao airport",
+        "donglan road",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "the yard boutique hotel"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/the-yard-boutique-hotel.html",
+      "url_path": "/hotels/the-yard-boutique-hotel.html",
+      "image": "images/pins/hotel-09-the-yard-boutique-hotel.jpg",
+      "title_length": 71,
+      "description_length": 356
+    },
+    {
+      "id": "hotel-10-novotel-shanghai-clover",
+      "type": "hotel",
+      "hotel_slug": "novotel-shanghai-clover",
+      "hotel_name": "Novotel Shanghai Clover",
+      "title": "Novotel Shanghai Clover Review: 5-Star Stay Near Shanghai Disneyland From $101",
+      "description": "Going to Shanghai Disneyland on a budget? Novotel Shanghai Clover is a 5-star hotel about 15 minutes by car from the park, with free airport and Disney shuttles, an outdoor pool and big twin rooms — from about $101 a night in winter. See the shuttle booking caveat, winter room tip and booking links in this full review. #ShanghaiDisney #ShanghaiHotels #DisneyTravel #FamilyTravel",
+      "board": "Shanghai Disney Travel & Hotels",
+      "angle": "Disney family / 5-star value",
+      "keywords": [
+        "shanghai disney resort",
+        "kangxin highway",
+        "shanghai hotel",
+        "budget hotel shanghai",
+        "novotel shanghai clover"
+      ],
+      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/novotel-shanghai-clover.html",
+      "url_path": "/hotels/novotel-shanghai-clover.html",
+      "image": "images/pins/hotel-10-novotel-shanghai-clover.jpg",
+      "title_length": 78,
+      "description_length": 380
+    }
+  ]
+}

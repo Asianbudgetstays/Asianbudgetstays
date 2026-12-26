@@ -1,0 +1,38 @@
+{
+  "site": {
+    "name": "Asia Budget Stays",
+    "tagline": "Price-checked hotel guides for Asia's busiest cities",
+    "description": "Honest, price-checked hotel guides for Asia's busiest cities. Metro walk times, winter rates, real downsides and booking links — no fluff.",
+    "baseUrl": "https://gyounghomin-bot.github.io/en-travel-blog",
+    "githubUser": "gyounghomin-bot",
+    "githubRepo": "en-travel-blog",
+    "language": "en",
+    "locale": "en_US",
+    "updated": "2026-12-26",
+    "author": "Asia Budget Stays Editorial",
+    "contactEmail": "",
+    "agodaVerificationMeta": ""
+  },
+  "affiliate": {
+    "_comment": "Change values here, then run: python3 tools/build.py — every page, sitemap and Pinterest file is regenerated with the new IDs.",
+    "trip": {
+      "domain": "www.trip.com",
+      "allianceId": "10691199",
+      "sid": "332068808",
+      "tripSub1": "",
+      "locale": "en-US",
+      "curr": "USD"
+    },
+    "agoda": {
+      "domain": "www.agoda.com",
+      "pcs": "1",
+      "cid": "1975609",
+      "hl": "en-us"
+    }
+  },
+  "fx": {
+    "usdKrw": 1333,
+    "asOf": "2026-12-25",
+    "note": "Reference rate, Dec 25 2026. All USD figures are rounded conversions of KRW nightly averages."
+  }
+}

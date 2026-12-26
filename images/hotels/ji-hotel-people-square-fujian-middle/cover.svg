@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="JI Hotel (People&#x27;s Square) cover illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3f38"/>
+      <stop offset="0.62" stop-color="#2a8c7f"/>
+      <stop offset="1" stop-color="#2a8c7f"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe2a8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe2a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="936" cy="196" r="228" fill="url(#glow)"/>
+  <circle cx="936" cy="196" r="118" fill="#ffe2a8" opacity="0.9"/>
+  <g opacity="0.28" fill="#0d2420"><rect x="-10" y="434" width="71" height="126"/><rect x="68" y="400" width="97" height="160"/><rect x="176" y="485" width="64" height="75"/><rect x="182" y="505" width="7" height="9" opacity="0.35"/><rect x="194" y="513" width="7" height="9" opacity="0.35"/><rect x="223" y="508" width="7" height="9" opacity="0.35"/><rect x="251" y="413" width="90" height="147"/><rect x="294" y="449" width="7" height="9" opacity="0.35"/><rect x="357" y="383" width="47" height="177"/><rect x="410" y="408" width="45" height="152"/><rect x="419" y="463" width="7" height="9" opacity="0.35"/><rect x="464" y="419" width="84" height="141"/><rect x="562" y="426" width="45" height="134"/><rect x="569" y="472" width="7" height="9" opacity="0.35"/><rect x="589" y="478" width="7" height="9" opacity="0.35"/><rect x="615" y="517" width="103" height="43"/><rect x="693" y="537" width="7" height="9" opacity="0.35"/><rect x="621" y="532" width="7" height="9" opacity="0.35"/><rect x="634" y="537" width="7" height="9" opacity="0.35"/><rect x="723" y="496" width="61" height="64"/><rect x="737" y="525" width="7" height="9" opacity="0.35"/><rect x="742" y="522" width="7" height="9" opacity="0.35"/><rect x="791" y="508" width="82" height="52"/><rect x="827" y="520" width="7" height="9" opacity="0.35"/><rect x="848" y="527" width="7" height="9" opacity="0.35"/><rect x="803" y="522" width="7" height="9" opacity="0.35"/><rect x="880" y="495" width="49" height="65"/><rect x="945" y="415" width="54" height="145"/><rect x="983" y="430" width="7" height="9" opacity="0.35"/><rect x="955" y="449" width="7" height="9" opacity="0.35"/><rect x="1011" y="407" width="63" height="153"/><rect x="1079" y="478" width="89" height="82"/><rect x="1105" y="517" width="7" height="9" opacity="0.35"/><rect x="1175" y="417" width="59" height="143"/><rect x="1216" y="529" width="7" height="9" opacity="0.35"/></g>
+  <g opacity="0.92" fill="#0d2420"><rect x="-10" y="404" width="99" height="276"/><rect x="52" y="563" width="7" height="9" opacity="0.35"/><rect x="96" y="453" width="69" height="227"/><rect x="167" y="559" width="71" height="121"/><rect x="188" y="594" width="7" height="9" opacity="0.35"/><rect x="212" y="589" width="7" height="9" opacity="0.35"/><rect x="241" y="427" width="84" height="253"/><rect x="261" y="622" width="7" height="9" opacity="0.35"/><rect x="335" y="575" width="44" height="105"/><rect x="353" y="635" width="7" height="9" opacity="0.35"/><rect x="392" y="412" width="73" height="268"/><rect x="406" y="571" width="7" height="9" opacity="0.35"/><rect x="417" y="471" width="7" height="9" opacity="0.35"/><rect x="469" y="485" width="58" height="195"/><rect x="477" y="587" width="7" height="9" opacity="0.35"/><rect x="482" y="578" width="7" height="9" opacity="0.35"/><rect x="533" y="530" width="82" height="150"/><rect x="568" y="558" width="7" height="9" opacity="0.35"/><rect x="630" y="399" width="93" height="281"/><rect x="733" y="441" width="72" height="239"/><rect x="789" y="550" width="7" height="9" opacity="0.35"/><rect x="808" y="511" width="88" height="169"/><rect x="904" y="385" width="95" height="295"/><rect x="914" y="512" width="7" height="9" opacity="0.35"/><rect x="915" y="604" width="7" height="9" opacity="0.35"/><rect x="1012" y="566" width="78" height="114"/><rect x="1094" y="429" width="94" height="251"/><rect x="1191" y="445" width="87" height="235"/><rect x="1246" y="551" width="7" height="9" opacity="0.35"/><rect x="1251" y="532" width="7" height="9" opacity="0.35"/><rect x="1207" y="540" width="7" height="9" opacity="0.35"/></g>
+  <g fill="#0d2420"><rect x="321" y="140" width="8" height="420"/><circle cx="325" cy="232" r="34"/><circle cx="325" cy="358" r="54"/><circle cx="325" cy="484" r="39"/><path d="M307 560 L320 434 L330 434 L343 560 Z"/></g>
+  <rect y="0" width="1200" height="675" fill="url(#fade)"/>
+  <text x="64" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#ffffff" opacity="0.9">PEOPLE&#x27;S SQUARE</text>
+  <text x="1136" y="84" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#ffffff" opacity="0.9">NO. 04 / 10</text>
+  <text x="64" y="540" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#ffffff">JI Hotel (People&#x27;s</text><text x="64" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#ffffff">Square)</text>
+  <text x="64" y="632" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#ffffff" opacity="0.82">Shanghai · People&#x27;s Square · Jan–Mar avg</text>
+  <text x="1136" y="586" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" fill="#ffffff">$90</text>
+  <text x="1136" y="628" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#ffffff" opacity="0.82">avg / night · ₩120,479</text>
+</svg>

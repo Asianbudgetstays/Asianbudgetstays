@@ -1,0 +1,148 @@
+# Asia Budget Stays — 영문 여행 블로그 (GitHub Pages 정적 사이트)
+
+2026-12-26 제작 · 첫 도시: **상하이** (필라 가이드 1편 + 호텔 리뷰 10편) · 사이트 이름(브랜드)은 임시로 `Asia Budget Stays`로 정해 두었습니다 (`site.config.json`에서 한 번에 바꿀 수 있음).
+
+빌드 도구 없이 GitHub Pages에 그대로 올리면 바로 열리는 순수 HTML/CSS/JS 사이트입니다. 외부 폰트·트래커·쿠키 없음.
+
+---
+
+## 1. 폴더 구조
+
+```
+en-travel-blog/
+├── index.html                      홈 (매거진 스타일, 검색·지역 필터·정렬, 다크/라이트)
+├── pillars/
+│   └── where-to-stay-in-shanghai-on-a-budget.html   필라 가이드 (권역 비교표 + 10곳 요약 + FAQ)
+├── hotels/
+│   ├── sushi-light-luxury-hotel.html
+│   ├── yitel-premium-nanjingdonglu.html
+│   ├── central-hotel-shanghai.html
+│   ├── ji-hotel-people-square-fujian-middle.html
+│   ├── bund-riverside-treasury-hotel.html
+│   ├── jinjiang-metropolo-xintiandi.html
+│   ├── city-hotel-shanghai.html
+│   ├── jianguo-hidden-hotel-lujiazui.html
+│   ├── the-yard-boutique-hotel.html
+│   └── novotel-shanghai-clover.html
+├── about.html                      소개 · 제휴 고지 · 개인정보 요약
+├── 404.html
+├── assets/
+│   ├── css/style.css               전체 스타일 (라이트/다크 자동 + 수동 토글)
+│   ├── js/site.js                  테마 토글, 홈 검색/필터/정렬
+│   └── img/favicon.svg, logo.svg
+├── images/
+│   ├── hero-shanghai.svg           홈·필라 대표 일러스트
+│   ├── hotels/<slug>/cover.svg     호텔별 커버 일러스트 (저작권 무관, 추후 사진 교체용 슬롯)
+│   ├── pins/<pin-id>.jpg           핀터레스트용 1000×1500 핀 이미지 11장
+│   └── README.md                   사진 교체 규칙
+├── data/hotels/<slug>.json         호텔별 원문 데이터 (가격·주소·장단점·FAQ·핀 문구)
+├── site.config.json                사이트 이름·주소·제휴 ID·환율·아고다 인증 메타
+├── tools/build.py                  위 데이터로 전체 사이트를 다시 생성하는 스크립트
+├── tools/make_pins.py              핀 이미지(1000×1500 JPG) 생성 스크립트 (PIL)
+├── pinterest-pins.json             핀 11개 세트 (제목 100자 이내, 설명 500자 이내, 보드, URL)
+├── pinterest-guide.md              핀 운영 가이드 (복사용 문구 포함)
+├── sitemap.xml, robots.txt, .nojekyll
+└── README.md
+```
+
+- 도메인 주소 기준: `https://gyounghomin-bot.github.io/en-travel-blog/` (연결된 GitHub 계정 `gyounghomin-bot`, 리포 이름은 제안값 `en-travel-blog`)
+- 모든 내부 링크는 상대 경로라서 리포 이름이 바뀌어도 페이지는 그대로 동작함.
+
+---
+
+## 2. GitHub Pages 배포 (예시 명령)
+
+리포 루트가 이 폴더(`work-scm/en-travel-blog/`)가 되도록 올리면 됩니다.
+
+```bash
+cd work-scm/en-travel-blog
+git init -b main
+git add .
+git commit -m "Launch Asia Budget Stays: Shanghai guide + 10 hotel reviews"
+
+# Public 리포 생성 + 푸시 (무료 GitHub Pages는 public 리포만 가능)
+gh repo create gyounghomin-bot/en-travel-blog --public --source=. --remote=origin --push
+
+# GitHub Pages 켜기 (main 브랜치 루트)
+gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
+  -f "source[branch]=main" -f "source[path]=/"
+```
+
+- 몇 분 뒤 `https://gyounghomin-bot.github.io/en-travel-blog/` 열림.
+- 리포 이름을 다르게 정했다면 `site.config.json`의 `site.githubRepo`와 `site.baseUrl`을 고치고 `python3 tools/build.py` → `python3 tools/make_pins.py`를 다시 실행해 주세요. (canonical·sitemap·핀 URL이 한 번에 갱신됨)
+
+---
+
+## 3. 제휴 링크 — 영문판으로 바뀐 점 & 일괄 교체 방법
+
+`site.config.json` → `affiliate` 값만 고치고 `python3 tools/build.py`를 실행하면 전 페이지·사이트맵·핀 파일이 한꺼번에 갱신됩니다.
+
+| 항목 | 현재 값 (기존 한국용 유지) | 바뀐 부분 |
+|---|---|---|
+| 트립닷컴 | `domain: www.trip.com` · `allianceId: 10691199` · `sid: 332068808` · `locale: en-US` · `curr: USD` | `kr.trip.com` → `www.trip.com`, 링크 끝에 `&locale=en-US&curr=USD` 추가 |
+| 아고다 | `cid: 1975609` · `hl: en-us` · `pcs: 1` | `hl=ko-kr` → `hl=en-us` |
+
+- 호텔별 `trip_sub3`(광고ID `D2264xxxx`)는 `data/hotels/<slug>.json`의 `trip_ad_id`에 있습니다.
+- 트립닷컴에서 **영문 사이트용 새 SID**를 발급받으면: `site.config.json`의 `trip.sid`를 바꾸고(필요시 `trip_ad_id`도 호텔별로 새로 발급받아 교체) → `python3 tools/build.py`.
+- 아고다에서 **영문 사이트용 새 CID**를 받으면: `agoda.cid`를 바꾸고 `python3 tools/build.py`.
+- 링크 생성 규칙 (build.py):
+  - 트립: `https://www.trip.com/hotels/shanghai-hotel-detail-{hotel_id}/{slug}/?Allianceid=…&SID=…&trip_sub1=&trip_sub3={ad_id}&locale=en-US&curr=USD`
+  - 아고다: `https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=…&hl=en-us&hid={agoda_hid}`
+- 모든 제휴 링크에는 `rel="sponsored nofollow noopener"` + `target="_blank"`가 붙어 있고, 모든 글 상단·하단에 FTC 문구가 들어갑니다:
+  > Disclosure: This post contains affiliate links. If you book through them, we may earn a small commission at no extra cost to you.
+
+---
+
+## 4. 아고다 도메인 인증 대비
+
+모든 HTML의 `<head>` 맨 끝에 `<!-- AGODA_VERIFICATION_META -->` 주석 자리가 있습니다.
+- **자동:** 아고다 파트너센터에서 받은 메타태그 문자열을 `site.config.json`의 `site.agodaVerificationMeta`에 넣고 `python3 tools/build.py` → 모든 페이지에 자동 삽입됩니다.
+- **수동:** 각 HTML 파일에서 `<!-- AGODA_VERIFICATION_META -->` 바로 아래 줄에 붙여넣어도 됩니다.
+- HTML 파일 업로드 방식이면 인증 파일(예: `agoda-verification.html`)을 이 폴더 루트에 그대로 두면 됩니다.
+
+---
+
+## 5. 사진 교체 (이미지 슬롯)
+
+지금은 저작권 문제 없는 자체 제작 SVG 일러스트(`cover.svg`)를 씁니다. 공식 제휴 이미지나 직접 촬영본이 생기면:
+
+1. `images/hotels/<slug>/` 폴더에 `photo-1.jpg`(대표) ~ `photo-6.jpg`(추가 갤러리)로 넣습니다.
+2. `python3 tools/build.py` 실행 → 카드·본문 대표 이미지가 `photo-1.jpg`로, `photo-2~6`은 본문 갤러리로 자동 교체됩니다.
+
+자세한 규격은 `images/README.md` 참고. (핀 이미지는 `images/pins/`에 별도 보관)
+
+---
+
+## 6. 콘텐츠 수정·추가
+
+- 호텔 문구·가격·주소·FAQ·핀 문구: `data/hotels/<slug>.json` 수정 → `python3 tools/build.py`.
+- 필라 글 본문·권역표·FAQ: `tools/build.py` 안의 `build_pillar()` (문구 상수: `QUICK_ANSWERS`, `AREA_ROWS`, `PILLAR_FAQ`).
+- 사이트 이름·태그라인·작가명: `site.config.json`의 `site.*`.
+- 환율: `site.config.json`의 `fx.usdKrw` (현재 1 USD = 1,333 KRW, 2026-12-25 기준). 바꾸면 모든 USD 표시가 다시 계산됩니다.
+- 검증: `build.py`가 제휴 파라미터 누락, FTC 고지문 누락, 내부 깨진 링크, 핀 제목 100자/설명 500자 초과를 자동으로 잡아 에러로 멈춥니다.
+
+---
+
+## 7. Pinterest
+
+- `pinterest-pins.json`: 핀 11개(필라 1 + 호텔 10) — `title`(≤100자), `description`(≤500자), `board`, `url`, `image`, `keywords`, `title_length`, `description_length`.
+- `pinterest-guide.md`: 보드 추천, 업로드 순서, 복사용 문구.
+- `images/pins/*.jpg`: 1000×1500(2:3) 핀 이미지 — 바로 업로드 가능.
+- 핀 URL은 `https://gyounghomin-bot.github.io/en-travel-blog/...` 기준. 리포 이름이 바뀌면 config 수정 후 재빌드.
+
+---
+
+## 8. 다시 빌드하기
+
+```bash
+cd work-scm/en-travel-blog
+python3 tools/build.py        # 페이지·사이트맵·커버 SVG·pinterest 파일 재생성 + 자체 검증
+python3 tools/make_pins.py    # (선택) 핀 이미지 11장 재생성 — Pillow 필요
+```
+
+## 9. 참고: 콘텐츠 근거
+
+- 호텔 데이터·가격(1~3월 평일 평균)·주소·체크인/아웃·지하철 도보 거리: `work-scm/hotel_check_result.json`, `work-scm/hotel_info.json`, `work-scm/shanghai_affiliate_links.json`, `mini-apps/hotel-blog-factory/data.js` (2026-12-25 수집분).
+- 게스트 평점·리뷰 수: 각 호텔 트립닷컴 페이지 구조화 데이터(2026-12-25 스냅샷).
+- 지하철 노선 번호: 상하이 지하철 공식 노선도 기준으로 확인.
+- 환율: 2026-12-25 기준 1 USD ≈ 1,333 KRW.
