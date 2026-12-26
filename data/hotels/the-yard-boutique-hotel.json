@@ -20,7 +20,8 @@
     "station": "Donglan Road",
     "lines": "Line 12",
     "distance": "1.1 km",
-    "walk": "17 min"
+    "walk": "17 min",
+    "kind": "metro"
   },
   "checkin": "14:00",
   "checkout": "12:00",
@@ -130,13 +131,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Contemporary hotel bedroom with a wooden headboard, blue cushions and a desk",
-    "caption": "Illustrative stock photo of a hotel room (not this property).",
-    "photographer": "Pixabay",
-    "photographer_url": "https://www.pexels.com/@pixabay/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/person-showing-bedroom-interior-237371/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Guest room at The Yard Boutique Hotel Shanghai with floor-to-ceiling sheer curtains, a low bed, warm wood furniture and a pendant lamp",
+    "caption": "The Yard Boutique Hotel Shanghai — a bright guest room with floor-to-ceiling windows (hotel-supplied photo via Trip.com).",
+    "credit": "The Yard Boutique Hotel Shanghai / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/1mc2112000kxuvspaE983.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-127607228/the-yard-hotel-shanghai/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "Hongqiao Airport",
+  "address_local": "上海闵行区龙茗路1650号"
 }

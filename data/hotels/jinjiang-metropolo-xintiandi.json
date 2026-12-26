@@ -20,7 +20,8 @@
     "station": "Madang Road",
     "lines": "Lines 9 & 13",
     "distance": "370 m",
-    "walk": "6 min"
+    "walk": "6 min",
+    "kind": "metro"
   },
   "checkin": "14:00",
   "checkout": "12:00",
@@ -132,13 +133,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Colourful hanging lanterns over a lively lane in Tianzifang, Shanghai",
-    "caption": "Illustrative stock photo of Tianzifang, Shanghai (not the hotel itself).",
-    "photographer": "ha ha",
-    "photographer_url": "https://www.pexels.com/@hhaa/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/tianzifang-shopping-area-in-shanghai-19907280/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "White facade and entrance of Jinjiang Metropolo Shanghai Xintiandi Hotel with the METROPOLO sign under plane trees",
+    "caption": "Jinjiang Metropolo Shanghai Xintiandi Hotel — white facade and entrance on a tree-lined street (hotel-supplied photo via Trip.com).",
+    "credit": "Jinjiang Metropolo Shanghai Xintiandi Hotel / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/2008170000011dg13F505.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-640500/jinjiang-metropolo-shanghai-xintiandi-hotel/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "Xintiandi & Tianzifang",
+  "address_local": "上海黄浦区蒙自路120号"
 }

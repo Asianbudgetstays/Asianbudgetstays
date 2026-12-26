@@ -20,7 +20,8 @@
     "station": "Nanjing East Road",
     "lines": "Lines 2 & 10",
     "distance": "320 m",
-    "walk": "6 min"
+    "walk": "6 min",
+    "kind": "metro"
   },
   "checkin": "14:00",
   "checkout": "12:00",
@@ -137,13 +138,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Spacious modern hotel lobby lounge with blue armchairs and marble floors",
-    "caption": "Illustrative stock photo of a hotel lobby (not this property).",
-    "photographer": "Erik Mclean",
-    "photographer_url": "https://www.pexels.com/@introspectivedsgn/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/hotel-lobby-18426842/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Central Hotel Shanghai tower rising above a tree-lined street at dusk",
+    "caption": "Central Hotel Shanghai — the hotel tower seen from the street at dusk (hotel-supplied photo via Trip.com).",
+    "credit": "Central Hotel Shanghai / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/22011c000001cgwan5E12.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-387239/central-hotel-shanghai/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "Nanjing Road",
+  "address_local": "上海黄浦区九江路555号"
 }

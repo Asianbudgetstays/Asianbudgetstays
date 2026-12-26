@@ -5,8 +5,9 @@ Generate ready-to-upload Pinterest pin images (1000 x 1500, 2:3) with PIL.
 Usage (from the en-travel-blog folder, after tools/build.py):
     python3 tools/make_pins.py
 
-Reads pinterest-pins.json + data/hotels/*.json and writes images/pins/<pin id>.jpg.
-Uses the same gradients/skyline palette as the site covers, so pins match the blog.
+Reads pinterest-pins.json + data/hotels/*.json and writes images/pins/<pin id>.jpg
+for all 5 city pillars and 42 hotels. Uses the same gradient/skyline palette as
+the site covers, so pins match the blog.
 """
 
 from __future__ import annotations
@@ -36,7 +37,42 @@ PALETTES = {
     "north-bund": ("#3a1d4f", "#a4528a"),
     "hongqiao": ("#493817", "#b58b3e"),
     "disney": ("#1c2566", "#5b6ee0"),
+    # new cities
+    "myeongdong": ("#3a1d3f", "#b25a8c"),
+    "euljiro-sewoon": ("#1d2f45", "#4c7fae"),
+    "dongdaemun": ("#14283d", "#3d7db3"),
+    "insadong": ("#3b2a17", "#b07a3d"),
+    "hongdae": ("#3a1a2c", "#c2557c"),
+    "gangnam": ("#122c3c", "#2f7f9d"),
+    "seoul-station": ("#2a2a45", "#6a6ab0"),
+    "itaewon": ("#2f2138", "#8f5da8"),
+    "tapdong": ("#0d3450", "#2c7fb8"),
+    "yeondong": ("#1c3a52", "#3f85b5"),
+    "jeju-airport": ("#16323f", "#2f7f9d"),
+    "hamdeok": ("#0e4a52", "#2fa3a8"),
+    "seongsan": ("#153a33", "#3a9c7f"),
+    "aewol": ("#3a2f17", "#c08a3a"),
+    "jungmun": ("#1e3a1d", "#5a9c4e"),
+    "seogwipo-old-town": ("#2c3a4a", "#5b7fa8"),
+    "haeundae": ("#0d3450", "#2c7fb8"),
+    "gwangalli": ("#2a1d4a", "#7a5ad0"),
+    "seomyeon": ("#42210f", "#d06a2c"),
+    "busan-station": ("#1c2c44", "#3f6fb5"),
+    "nampo": ("#3a1f28", "#b5526a"),
+    "bugis-bras-basah": ("#1d2f45", "#4c7fae"),
+    "chinatown": ("#4a1a14", "#d0543a"),
+    "clarke-quay": ("#0e2f3f", "#2f8fa8"),
+    "orchard-road": ("#3a1d4f", "#a4528a"),
+    "little-india": ("#42220f", "#d07a2c"),
+    "harbourfront": ("#12334a", "#3585c0"),
+    "marina-bay-civic": ("#0d2560", "#3d6fd0"),
+    "katong": ("#1d3a3a", "#3d9c94"),
 }
+FALLBACK = list(PALETTES.values())
+
+
+def palette_for(key: str):
+    return PALETTES.get(key) or FALLBACK[sum(ord(ch) for ch in key) % len(FALLBACK)]
 
 
 def hex_rgb(h: str):
@@ -53,7 +89,6 @@ def gradient_bg(c1, c2):
     px = img.load()
     for y in range(H):
         t = min(1.0, y / (H * 0.78))
-        # ease-in for a richer sky
         col = mix(c1, c2, t ** 1.15)
         for x in range(W):
             px[x, y] = col
@@ -74,7 +109,6 @@ def skyline_layer(img, seed, top_min, top_max, base_y, fill=(12, 20, 44), alpha=
             wy = base_y - h + rnd.randint(12, max(14, h - 26))
             d.rectangle([wx, wy, wx + 8, wy + 11], fill=(255, 226, 168, 90))
         x += w + rnd.randint(3, 16)
-    # a simple Oriental Pearl-style tower
     tx = rnd.randint(150, 720)
     th = 430
     top = base_y - th
@@ -114,20 +148,19 @@ def fit_font(draw, text, path, max_width, max_lines, start, floor, max_height):
 
 
 def draw_pin(pin, hotel, out_path):
-    pal = PALETTES.get(hotel["area_slug"] if hotel else "pillar", PALETTES["pillar"])
+    pal_key = hotel["area_slug"] if hotel else pin.get("city", "pillar")
+    pal = palette_for(pal_key)
     c1, c2 = hex_rgb(pal[0]), hex_rgb(pal[1])
     img = gradient_bg(c1, c2)
     img = img.convert("RGBA")
 
-    # sun glow
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(glow)
     for r, a in [(280, 18), (215, 26), (150, 38), (98, 255)]:
         gd.ellipse([845 - r, 430 - r, 845 + r, 430 + r], fill=(255, 226, 168, a))
     img = Image.alpha_composite(img, glow).convert("RGB")
 
-    # skyline + dark bottom fade
-    seed = (hotel["rank"] * 131 if hotel else 777) + 5
+    seed = ((hotel["rank"] * 131 if hotel else 777) + 5 + sum(ord(ch) for ch in pin["city"]) % 97)
     skyline_layer(img, seed, 90, 300, 980, fill=(10, 16, 38), alpha=150)
     skyline_layer(img, seed + 9, 60, 220, 1010, fill=(8, 12, 28), alpha=235)
 
@@ -143,22 +176,23 @@ def draw_pin(pin, hotel, out_path):
     sans22 = ImageFont.truetype(str(SANS), 28)
     sans24b = ImageFont.truetype(str(SANS_BOLD), 30)
 
-    # top bar
+    city_name = pin.get("city_name", "Shanghai")
     d.text((64, 58), "ASIA BUDGET STAYS", font=sans20, fill=(255, 255, 255, 235))
-    right = "SHANGHAI · 2027"
+    right = f"{city_name.upper()} · 2027"
     d.text((W - 64 - d.textlength(right, font=sans20), 58), right, font=sans20, fill=(255, 255, 255, 235))
     d.line([(64, 108), (W - 64, 108)], fill=(255, 255, 255, 80), width=2)
 
-    # area chip
-    chip_text = (hotel["area"].upper() if hotel else "SHANGHAI HOTEL GUIDE")
+    chip_text = (hotel["area_short"].upper() if hotel else f"{city_name.upper()} HOTEL GUIDE")
     chip_font = ImageFont.truetype(str(SANS_BOLD), 27)
     cw = d.textlength(chip_text, font=chip_font)
+    if cw > 800:
+        chip_text = chip_text[:34].rstrip() + "…"
+        cw = d.textlength(chip_text, font=chip_font)
     d.rounded_rectangle([64, 146, 64 + cw + 44, 204], radius=29, fill=(255, 255, 255, 38),
                         outline=(255, 255, 255, 120), width=2)
     d.text((86, 158), chip_text, font=chip_font, fill=(255, 255, 255, 240))
 
-    # headline
-    headline = hotel["short_name"] if hotel else "Where to Stay in Shanghai on a Budget (2027)"
+    headline = hotel["short_name"] if hotel else (pin.get("pillar_headline") or f"Where to Stay in {city_name} on a Budget (2027)")
     font, lines, lh = fit_font(d, headline, SERIF_BOLD, 660, max_lines=4, start=116, floor=60, max_height=520)
     y = 250
     for ln in lines:
@@ -166,7 +200,6 @@ def draw_pin(pin, hotel, out_path):
         y += lh
     y += 18
 
-    # price / subtitle block — sits in the dark band under the skyline
     if hotel:
         price_y = 1026
         big = hotel["money"]
@@ -178,15 +211,16 @@ def draw_pin(pin, hotel, out_path):
         f_small = ImageFont.truetype(str(SANS), 30)
         d.text((64 + bw + 28, price_y + 108), "Jan–Mar weekday average", font=f_small, fill=(255, 255, 255, 215))
         d.text((64 + bw + 28, price_y + 150), f"₩{hotel['price_krw']:,} · taxes incl.", font=f_small, fill=(255, 255, 255, 215))
-        facts = f"{hotel['metro']['station']} · {hotel['metro']['walk']} walk   |   Score {hotel['score']} / 10"
+        tail = " walk" if hotel.get("transit_kind", "metro") == "metro" else ""
+        facts = f"{hotel['metro']['station']} · {hotel['metro']['walk']}{tail}   |   Score {hotel['score']} / 10"
     else:
         price_y = 1010
         f_big = ImageFont.truetype(str(SERIF_BOLD), 94)
-        d.text((64, price_y), "10 hotels · $50–$116", font=f_big, fill=(255, 226, 168, 255))
+        d.text((64, price_y), pin.get("pillar_price_line", "8 hotels"), font=f_big, fill=(255, 226, 168, 255))
         f_mid = ImageFont.truetype(str(SANS_BOLD), 36)
-        d.text((64, price_y + 126), "9 neighbourhoods · real metro walk times", font=f_mid, fill=(255, 255, 255, 240))
-        d.text((64, price_y + 178), "honest downsides · Jan–Mar 2027 prices", font=f_mid, fill=(255, 255, 255, 240))
-        facts = "Yuyuan · Nanjing Road · People's Square · Xintiandi · Lujiazui · Disney"
+        d.text((64, price_y + 126), pin.get("pillar_sub1", ""), font=f_mid, fill=(255, 255, 255, 240))
+        d.text((64, price_y + 178), pin.get("pillar_sub2", ""), font=f_mid, fill=(255, 255, 255, 240))
+        facts = pin.get("pillar_facts", "")
 
     d.text((64, H - 108), facts, font=sans22, fill=(255, 255, 255, 220))
     d.text((64, H - 56), "Full guide & prices on the blog →", font=sans24b, fill=(255, 226, 168, 240))
@@ -204,6 +238,8 @@ def main():
         h = json.loads(p.read_text(encoding="utf-8"))
         h["usd"] = round(h["price_krw"] / fx)
         h["money"] = f"${h['usd']}"
+        h.setdefault("transit_kind", (h.get("metro") or {}).get("kind", "metro"))
+        h.setdefault("area_short", h["area"])
         hotels[h["slug"]] = h
     out_dir = BASE / "images" / "pins"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -211,7 +247,7 @@ def main():
         hotel = hotels.get(pin.get("hotel_slug")) if pin["type"] == "hotel" else None
         out = BASE / pin["image"]
         draw_pin(pin, hotel, out)
-        print("wrote", out.relative_to(BASE), out.stat().st_size // 1024, "KB")
+    print(f"wrote {len(pins['pins'])} pin images to {out_dir.relative_to(BASE)}")
 
 
 if __name__ == "__main__":

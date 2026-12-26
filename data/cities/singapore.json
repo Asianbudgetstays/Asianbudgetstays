@@ -1,0 +1,382 @@
+{
+  "slug": "singapore",
+  "order": 5,
+  "name": "Singapore",
+  "name_local": "Singapore",
+  "country": "Singapore",
+  "countryCode": "SG",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "Singapore Time (SGT)",
+  "addressLang": null,
+  "addressLabel": "Address",
+  "currency": "USD",
+  "transitLabel": "MRT",
+  "transitFactLabel": "Nearest MRT",
+  "cardBlurb": "MRT-close design hotels, a riverside 5-star and heritage hawker streets — 8 picks across Bugis, Chinatown, Orchard Road and more.",
+  "cardTagline": "Eight districts · Bugis to Katong",
+  "heroImage": "images/hero-singapore.jpg",
+  "heroPhoto": {
+    "alt": "The Merlion spouting water at Merlion Park with the skyscrapers of Singapore's Downtown Core behind at dusk",
+    "caption": "The Merlion and Singapore's downtown skyline at dusk — illustrative city photo (not a hotel).",
+    "photographer": "Gatsby Yang",
+    "photographer_url": "https://www.pexels.com/@gatsby-yang-857486579/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/singapore-skyline-at-dusk-with-merlion-and-skyscrapers-36672131/"
+  },
+  "pillarSlug": "where-to-stay-in-singapore-on-a-budget",
+  "pillar": {
+    "title": "Where to Stay in Singapore on a Budget (2027): 8 Best Hotels From $132",
+    "metaDescription": "Where to stay in Singapore on a budget (2027): 8 areas — Bugis, Chinatown, Clarke Quay, Orchard Road, Little India, HarbourFront, Marina Bay and Katong — and 8 winter-checked hotels from $132 to $225 a night, with MRT walk times and honest downsides.",
+    "kicker": "Singapore · Budget hotel guide · 2027",
+    "h1": "Where to Stay in Singapore on a Budget (2027): Best Areas & 8 Tested Picks From $132",
+    "dek": "Eight districts, eight hotels, one question: where do you sleep so the MRT is 2–7 minutes away and a hawker centre is close — without paying Marina Bay prices?",
+    "lead": [
+      "Singapore is small, fast and expensive — and the hotel you pick decides whether that works for you. Stay in Bugis or Chinatown and the museums, shophouse streets and hawker centres are a walk away; stay in Orchard Road and the shopping belt is downstairs. Everything else is a 5–20 minute MRT ride.",
+      "We compared eight hotels across eight of Singapore's most useful visitor districts — Bugis & Bras Basah, Chinatown & Tanjong Pagar, Clarke Quay, Orchard Road, Little India, HarbourFront, Marina Bay & Civic District and Katong & Joo Chiat — using real winter prices: the average of weekday samples on January 13, February 10 and March 10, 2027, taxes and service fees included. All eight average between {min} and {max} a night, and every one is within a 7-minute walk of an MRT station."
+    ],
+    "quickAnswers": [
+      {
+        "label": "Best overall",
+        "slug": "hotel-waterloo-singapore",
+        "note": "Brand-new in 2026: Bras Basah MRT 260 m, rooftop pool, smart rooms — $181 average."
+      },
+      {
+        "label": "Cheapest of the eight",
+        "slug": "kinn-studios",
+        "note": "A 23-room design hotel on Keong Saik Road, 290 m from Maxwell MRT — $132 average."
+      },
+      {
+        "label": "Best for shopping",
+        "slug": "yotel-singapore-orchard-road",
+        "note": "On Orchard Road, 330 m from Orchard MRT, with a rooftop pool."
+      },
+      {
+        "label": "Best for families",
+        "slug": "paradox-singapore",
+        "note": "5-star on the river: 30 m² rooms, a pool with a water slide, Clarke Quay MRT 100 m."
+      },
+      {
+        "label": "Best for Sentosa & Universal Studios",
+        "slug": "travelodge-harbourfront",
+        "note": "Directly opposite VivoCity and the Sentosa Express, 460 m from HarbourFront MRT."
+      },
+      {
+        "label": "Best for heritage food",
+        "slug": "holiday-inn-express-singapore-katong",
+        "note": "Peranakan shophouses, Katong laksa and East Coast Park, with free breakfast."
+      }
+    ],
+    "areas": {
+      "columns": "simple",
+      "rows": [
+        {
+          "slug": "bugis-bras-basah",
+          "name": "Bugis & Bras Basah",
+          "ko": "",
+          "best": "First-timers who want museums, shophouse streets and shopping within a 10-minute walk.",
+          "blurb": "Bugis is Singapore's youth-shopping and Kampong Glam edge, while Bras Basah is the museums-and-heritage quarter: the National Museum, CHIJMES, Fort Canning Park and Suntec City are all here, served by Bras Basah (Circle Line) and Bencoolen (Downtown Line).",
+          "picks": [
+            "hotel-waterloo-singapore"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "chinatown",
+          "name": "Chinatown & Tanjong Pagar",
+          "ko": "",
+          "best": "Hawker food, heritage streets and quick access to the downtown core.",
+          "blurb": "Heritage shophouses, the Buddha Tooth Relic Temple, Maxwell Food Centre and the Keong Saik dining strip, between Outram Park and Maxwell MRT. Tanjong Pagar and the CBD are moments away.",
+          "picks": [
+            "kinn-studios"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "clarke-quay",
+          "name": "Clarke Quay & Singapore River",
+          "ko": "",
+          "best": "Evenings by the river and easy access to Chinatown and the Civic District.",
+          "blurb": "The riverside dining, nightlife and boutique-mall district around Clarke Quay, with the riverside walk, Fort Canning Park and the National Gallery within 10–15 minutes on foot. Clarke Quay MRT (North East Line) is the hub.",
+          "picks": [
+            "paradox-singapore"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "orchard-road",
+          "name": "Orchard Road",
+          "ko": "",
+          "best": "Shopping, department stores and a central base right on the MRT.",
+          "blurb": "Singapore's main shopping belt, with ION Orchard, Shaw Centre, T Galleria and hundreds of restaurants, plus Orchard MRT on the North South and Thomson-East Coast Lines.",
+          "picks": [
+            "yotel-singapore-orchard-road"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "little-india",
+          "name": "Little India & Lavender",
+          "ko": "",
+          "best": "Culture, affordable food and a direct MRT line south.",
+          "blurb": "Colourful temples, Indian and Sri Lankan food, Mustafa Centre and City Square Mall, with Farrer Park MRT (North East Line) connecting straight to Chinatown and HarbourFront.",
+          "picks": [
+            "holiday-inn-singapore-little-india"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "harbourfront",
+          "name": "HarbourFront & Sentosa",
+          "ko": "",
+          "best": "Universal Studios, Sentosa days and families with luggage.",
+          "blurb": "The gateway to Sentosa: VivoCity, HarbourFront MRT, the Sentosa Express monorail, Mount Faber and the cable car; Universal Studios Singapore and Resorts World are one or two stops away.",
+          "picks": [
+            "travelodge-harbourfront"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "marina-bay-civic",
+          "name": "Marina Bay & Civic District",
+          "ko": "",
+          "best": "A full-service 5-star near the museums, malls and Marina Bay.",
+          "blurb": "The civic heart around City Hall and Bras Basah: Raffles City, CHIJMES, the National Gallery, Esplanade and Suntec City, with the Marina Bay promenade 10–15 minutes away on foot.",
+          "picks": [
+            "carlton-hotel-singapore"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "katong",
+          "name": "Katong & Joo Chiat",
+          "ko": "",
+          "best": "Food, heritage walks, East Coast Park and first or last nights near Changi Airport.",
+          "blurb": "The East Coast's Peranakan heritage district: pastel shophouses, Katong laksa, kueh chang and the beaches and barbecue pits of East Coast Park, served by Marine Parade MRT on the Thomson-East Coast Line.",
+          "picks": [
+            "holiday-inn-express-singapore-katong"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        }
+      ],
+      "intro": "**Short answer:** for a first trip, stay in **Bugis & Bras Basah** or **Chinatown** — museums, shophouses and hawker food within a 10-minute walk and two MRT lines nearby. For evening riverside dining pick **Clarke Quay**; for shopping pick **Orchard Road**; for Sentosa and Universal Studios pick **HarbourFront**; for culture and cheap food pick **Little India**; for a full-service 5-star near the sights pick **Marina Bay & Civic District**; and for coast and heritage food pick **Katong**. Here is how the eight districts compare.",
+      "note": "Distances are walking distances from each hotel's listing data (December 2026). MRT line names follow the Singapore MRT map.",
+      "pickHeading": "Which area should you pick?",
+      "pickBullets": [
+        "**First time in Singapore:** Bugis & Bras Basah or Chinatown & Tanjong Pagar — museums, shophouses, hawker centres and the MRT on foot.",
+        "**Families with kids:** HarbourFront (Sentosa Express from VivoCity) or Clarke Quay (5-star with a pool slide).",
+        "**Shopping:** Orchard Road — Yotel sits 330 m from Orchard MRT.",
+        "**Culture & affordable food:** Little India & Lavender — Farrer Park MRT is on the North East Line straight to Chinatown and HarbourFront.",
+        "**Full-service 5-star near the sights:** Marina Bay & Civic District — city Hall, CHIJMES, the National Gallery and Suntec within 10 minutes.",
+        "**East Coast & heritage food:** Katong & Joo Chiat — Peranakan shophouses, laksa and East Coast Park."
+      ],
+      "heading": "The best areas to stay in Singapore (compared)"
+    },
+    "picks": {
+      "heading": "The 8 picks at a glance (all under $230)",
+      "intro": "Prices below are the **January–March 2027 weekday average**, taxes and service fees included. “Sampled range” shows the cheapest and priciest of the three dates we checked (Jan 13, Feb 10 and Mar 10, 2027). USD amounts are as shown on Trip.com (www.trip.com, USD), converted to Korean won at ₩{fx} per dollar (December 25, 2026).",
+      "note": "Rates change daily — use the booking links in each review for today's price.",
+      "detailHeading": "The 8 Singapore hotels in detail"
+    },
+    "budget": {
+      "heading": "Where to stay in Singapore by budget",
+      "tiers": [
+        {
+          "title": "Under $170",
+          "sub": "Four picks",
+          "slugs": [
+            "kinn-studios",
+            "travelodge-harbourfront",
+            "yotel-singapore-orchard-road",
+            "holiday-inn-express-singapore-katong"
+          ],
+          "note": "Four picks under $170: a small design hotel in Chinatown, the Sentosa gateway at HarbourFront, Orchard Road's rooftop-pool 4-star and Katong's breakfast-included 4-star."
+        },
+        {
+          "title": "$170–$200",
+          "sub": "Two picks",
+          "slugs": [
+            "hotel-waterloo-singapore",
+            "paradox-singapore"
+          ],
+          "note": "The mid band: 2026's brand-new 502-room hotel near Bras Basah MRT and a riverside 5-star with 30 m² rooms and a pool slide."
+        },
+        {
+          "title": "$200 and up",
+          "sub": "Two picks",
+          "slugs": [
+            "holiday-inn-singapore-little-india",
+            "carlton-hotel-singapore"
+          ],
+          "note": "Pay for a full-service 5-star in the Civic District (Carlton) or a new 4-star with a fifth-floor pool on the North East Line (Holiday Inn Little India)."
+        }
+      ]
+    },
+    "prices": {
+      "heading": "What Singapore hotels cost in winter (Jan–Mar 2027)",
+      "intro": "Across our eight Singapore picks, winter weekdays averaged about **{jan} in January**, **{feb} in February** and **{mar} in March**. January was the cheapest month; the February 10 sample fell just after Lunar New Year (February 6, 2027), when several hotels lifted rates — and March settled back part way. Carlton Hotel Singapore was the priciest pick on all three dates ($190–$258) and KINN Studios the cheapest on the February and March samples ($122–$123).",
+      "bookingTipsHeading": "Booking tips before you pay",
+      "bookingTips": [
+        "Compare Agoda and Trip.com for the same date: both list all eight hotels, and which one is cheaper flips from hotel to hotel.",
+        "Our three samples are weekdays in winter; Feb 10 fell just after Lunar New Year 2027 (Feb 6), so check whether your dates fall over the holiday period.",
+        "Rates include taxes and service fees on the screens we read, but breakfast is not always included — only Holiday Inn Express Katong includes it in every rate.",
+        "Singapore hotel rooms in this price band are small. Check the floor area (m²) and whether the room has a window before you pay — several hotels here sell windowless rooms at the lowest price.",
+        "Some hotels take a deposit at check-in (Paradox Singapore SGD 100/night, Carlton SGD 50/night, Holiday Inn Little India SGD 50), usually refunded after check-out.",
+        "The MRT is the cheapest way around: every hotel here is within a 7-minute walk of a station on the Circle, North East, Downtown or Thomson-East Coast Line.",
+        "January and mid-March were the cheapest of our sample dates for most hotels in this guide; early February was the priciest at several."
+      ]
+    },
+    "gettingAround": {
+      "heading": "Getting around Singapore",
+      "text": "The MRT is the cheapest and fastest way around: a stored-value EZ-Link or SimplyGo card (or a contactless bank card) taps through gates for about S$1–S$2.50 a ride. Changi Airport is on the East-West and Thomson-East Coast lines (about 30–40 minutes to the city centre); every hotel in this guide is within a 7-minute walk of a station on the Circle, North East, Downtown or Thomson-East Coast Line.",
+      "list": []
+    },
+    "whenToGo": {
+      "heading": "When to go & what winter is like",
+      "text": "Singapore's weather is hot year-round (26–32°C) — the “seasons” that move hotel prices are events and holidays. January is usually the quietest month of the year's first quarter, Lunar New Year (6 February 2027) and the days around it lift February rates, and March settles back before the mid-year school holidays."
+    },
+    "highlights": null,
+    "quickFacts": null,
+    "howPicked": {
+      "heading": "How we picked (and what we don't do)",
+      "intro": "We don't accept free stays or paid placements — no hotel pays to be on this list. Here's the method behind every pick:",
+      "items": [
+        {
+          "b": "Winter rates, sampled.",
+          "t": "For each hotel we recorded weekday nightly prices on January 13, February 10 and March 10, 2027 (checked in December 2026, taxes and service fees included) and averaged them. USD figures are as shown on Trip.com; KRW uses ₩{fx} per $1 (December 25, 2026)."
+        },
+        {
+          "b": "MRT walk times from map data.",
+          "t": "Every pick is within about a 7-minute walk of an MRT station — and we print the metres and minutes."
+        },
+        {
+          "b": "Guest feedback, read critically.",
+          "t": "Guest scores and review counts come from Trip.com (December 2026). Every review names the weak points, from 15 m² rooms to check-in deposits."
+        },
+        {
+          "b": "Area by area.",
+          "t": "We compare eight districts so you can choose a base before you choose a hotel."
+        }
+      ],
+      "outro": "The word “tested” in the title means each stay was checked against live listings, guest reviews, map distances and real 2027 winter rates — not that we slept in all eight beds. When we haven't stayed somewhere ourselves, we don't pretend we have."
+    },
+    "faqHeading": "Singapore hotel FAQ",
+    "faqs": [
+      {
+        "q": "Is $200 a night enough for a good hotel in Singapore?",
+        "a": "Yes. All eight hotels in this guide average between $132 and $225 a night for January–March weekdays, taxes included — including a brand-new 4-star near Bras Basah MRT (Hotel Waterloo Singapore, $181) and a riverside 5-star (Paradox Singapore, $200). KINN Studios averaged $132."
+      },
+      {
+        "q": "Which area of Singapore is best for first-time visitors?",
+        "a": "Bugis & Bras Basah and Chinatown. Both put museums, heritage shophouses, hawker centres and an MRT station within a 10-minute walk, and both are two or three stops from Marina Bay."
+      },
+      {
+        "q": "Where should I stay for Sentosa and Universal Studios?",
+        "a": "HarbourFront. Travelodge Harbourfront is directly opposite VivoCity, where the Sentosa Express monorail leaves for Sentosa — 460 m from HarbourFront MRT."
+      },
+      {
+        "q": "Are Singapore hotel rooms small?",
+        "a": "Often, yes. In this price band check the floor area (m²) and whether the room has a window before you pay — Hotel Waterloo's rooms are about 15 m², while Paradox Singapore and Carlton Hotel Singapore offer 30 m² rooms."
+      },
+      {
+        "q": "What is the cheapest month to stay in Singapore?",
+        "a": "In our samples, January was cheapest: the eight picks averaged about $171 a night on January 13, against $186 on February 10 and $181 on March 10."
+      },
+      {
+        "q": "Should I book on Agoda or Trip.com?",
+        "a": "Compare both. The two sites draw from different room allotments and promotions, so the cheaper option changes by date and hotel. Every hotel review in this guide links to both — open them in two tabs and book whichever is lower."
+      }
+    ]
+  },
+  "cityGuide": {
+    "intro": "Singapore hotel rates run on events and holidays rather than seasons: January is the quietest month of the year's first quarter, the run-up to Lunar New Year (6 February 2027) and the days around it lift February rates, and March settles back down before the mid-year school holidays. The eight hotels below cover the districts visitors use most — Bugis & Bras Basah, Chinatown, Clarke Quay, Orchard Road, Little India, HarbourFront, the Civic District and Katong — and each is within a 7-minute walk of an MRT station. Their 2027 January–March weekday averages run from $132 to $225 (about ₩176,000–₩299,000), taxes and service fees included.",
+    "areas": [
+      {
+        "slug": "bugis-bras-basah",
+        "name": "Bugis & Bras Basah",
+        "hotel_slug": "hotel-waterloo-singapore",
+        "blurb": "Bugis is Singapore's youth-shopping and Kampong Glam edge, while Bras Basah is the museums-and-heritage quarter: the National Museum, CHIJMES, Fort Canning Park and Suntec City are all here, served by Bras Basah (Circle Line) and Bencoolen (Downtown Line).",
+        "best_for": "First-timers who want museums, shophouse streets and shopping within a 10-minute walk."
+      },
+      {
+        "slug": "chinatown",
+        "name": "Chinatown & Tanjong Pagar",
+        "hotel_slug": "kinn-studios",
+        "blurb": "Heritage shophouses, the Buddha Tooth Relic Temple, Maxwell Food Centre and the Keong Saik dining strip, between Outram Park and Maxwell MRT. Tanjong Pagar and the CBD are moments away.",
+        "best_for": "Hawker food, heritage streets and quick access to the downtown core."
+      },
+      {
+        "slug": "clarke-quay",
+        "name": "Clarke Quay & Singapore River",
+        "hotel_slug": "paradox-singapore",
+        "blurb": "The riverside dining, nightlife and boutique-mall district around Clarke Quay, with the riverside walk, Fort Canning Park and the National Gallery within 10–15 minutes on foot. Clarke Quay MRT (North East Line) is the hub.",
+        "best_for": "Evenings by the river and easy access to Chinatown and the Civic District."
+      },
+      {
+        "slug": "orchard-road",
+        "name": "Orchard Road",
+        "hotel_slug": "yotel-singapore-orchard-road",
+        "blurb": "Singapore's main shopping belt, with ION Orchard, Shaw Centre, T Galleria and hundreds of restaurants, plus Orchard MRT on the North South and Thomson-East Coast Lines.",
+        "best_for": "Shopping, department stores and a central base right on the MRT."
+      },
+      {
+        "slug": "little-india",
+        "name": "Little India & Lavender",
+        "hotel_slug": "holiday-inn-singapore-little-india",
+        "blurb": "Colourful temples, Indian and Sri Lankan food, Mustafa Centre and City Square Mall, with Farrer Park MRT (North East Line) connecting straight to Chinatown and HarbourFront.",
+        "best_for": "Culture, affordable food and a direct MRT line south."
+      },
+      {
+        "slug": "harbourfront",
+        "name": "HarbourFront & Sentosa",
+        "hotel_slug": "travelodge-harbourfront",
+        "blurb": "The gateway to Sentosa: VivoCity, HarbourFront MRT, the Sentosa Express monorail, Mount Faber and the cable car; Universal Studios Singapore and Resorts World are one or two stops away.",
+        "best_for": "Universal Studios, Sentosa days and families with luggage."
+      },
+      {
+        "slug": "marina-bay-civic",
+        "name": "Marina Bay & Civic District",
+        "hotel_slug": "carlton-hotel-singapore",
+        "blurb": "The civic heart around City Hall and Bras Basah: Raffles City, CHIJMES, the National Gallery, Esplanade and Suntec City, with the Marina Bay promenade 10–15 minutes away on foot.",
+        "best_for": "A full-service 5-star near the museums, malls and Marina Bay."
+      },
+      {
+        "slug": "katong",
+        "name": "Katong & Joo Chiat",
+        "hotel_slug": "holiday-inn-express-singapore-katong",
+        "blurb": "The East Coast's Peranakan heritage district: pastel shophouses, Katong laksa, kueh chang and the beaches and barbecue pits of East Coast Park, served by Marine Parade MRT on the Thomson-East Coast Line.",
+        "best_for": "Food, heritage walks, East Coast Park and first or last nights near Changi Airport."
+      }
+    ],
+    "gettingAround": null,
+    "whenToGo": null,
+    "tips": [
+      "Compare Agoda and Trip.com for the same date: both list all eight hotels, and which one is cheaper flips from hotel to hotel.",
+      "Our three samples are weekdays in winter; Feb 10 fell just after Lunar New Year 2027 (Feb 6), so check whether your dates fall over the holiday period.",
+      "Rates include taxes and service fees on the screens we read, but breakfast is not always included — only Holiday Inn Express Katong includes it in every rate.",
+      "Singapore hotel rooms in this price band are small. Check the floor area (m²) and whether the room has a window before you pay — several hotels here sell windowless rooms at the lowest price.",
+      "Some hotels take a deposit at check-in (Paradox Singapore SGD 100/night, Carlton SGD 50/night, Holiday Inn Little India SGD 50), usually refunded after check-out.",
+      "The MRT is the cheapest way around: every hotel here is within a 7-minute walk of a station on the Circle, North East, Downtown or Thomson-East Coast Line.",
+      "January and mid-March were the cheapest of our sample dates for most hotels in this guide; early February was the priciest at several."
+    ],
+    "quickFacts": null,
+    "whyGo": null,
+    "priceBasis": "All three sample prices are the lowest available room for 1 night / 2 adults, taxes and service fees included, read from Trip.com's public pages (www.trip.com, English, USD) on 2026-12-26. Most dates come from the Trip.com Singapore hotel-list price (www.trip.com/hotels/list?city=73) with star and price filters; four dates were read from the hotel's Trip.com detail page: Yotel Jan 13, Travelodge Harbourfront (all three dates) and Holiday Inn Express Katong Mar 10. The USD sums were converted to KRW at the guide's reference rate of ₩1,333 per US dollar. Rates change daily and by room type; treat them as a winter baseline, not a quote."
+  },
+  "source": "city-hotels/singapore/hotels.json"
+}

@@ -1,0 +1,165 @@
+{
+  "rank": 8,
+  "slug": "lavalse-hotel",
+  "name": "Lavalse Hotel",
+  "short_name": "Lavalse Hotel",
+  "agoda_name": "Lavalse Hotel",
+  "trip_hotel_id": 31099521,
+  "trip_slug": "lavalse-hotel-busan",
+  "agoda_hid": "6868772",
+  "star": 4,
+  "area": "Nampo-dong & Yeongdo Harbor",
+  "area_slug": "nampo",
+  "address": "82 Bongnaenaru-ro, Yeongdo-gu, Busan, 49033, South Korea",
+  "coords": [
+    35.094683,
+    129.039137
+  ],
+  "metro": {
+    "station": "Nampo",
+    "lines": "Line 1",
+    "distance": "540 m",
+    "walk": "7 min",
+    "kind": "metro"
+  },
+  "checkin": "15:00",
+  "checkout": "11:00",
+  "score": 8.8,
+  "reviews": 1435,
+  "price_krw": 101304,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 99913
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 94000
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 110000
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Busan Bridge",
+      "dist": "170 m"
+    },
+    {
+      "name": "Yeongdo Bridge",
+      "dist": "260 m"
+    },
+    {
+      "name": "Yurari Square",
+      "dist": "360 m"
+    },
+    {
+      "name": "Lotte Department Store Gwangbok (observation deck)",
+      "dist": "430 m"
+    },
+    {
+      "name": "Nampo Station (Line 1)",
+      "dist": "540 m"
+    },
+    {
+      "name": "Jagalchi Market",
+      "dist": "790 m"
+    },
+    {
+      "name": "Nampo-dong",
+      "dist": "860 m"
+    },
+    {
+      "name": "Busan Tower",
+      "dist": "960 m"
+    }
+  ],
+  "deposit": "₩150,000 per room, refunded at check-out",
+  "page_title": "Lavalse Hotel Review (2027): Harbour-View Rooms in Yeongdo From ₩101,304",
+  "meta_description": "Lavalse Hotel, Yeongdo/Nampo: harbour and bridge views, rooftop sky lounge, Jagalchi Market 790 m, Nampo station 7 min. Jan–Mar avg ₩101,304. Deposit, noise and room tips.",
+  "h1": "Lavalse Hotel Review: Busan's Harbour-View Tower Between Nampo and Yeongdo",
+  "dek": "A 381-room skyline landmark on Yeongdo with floor-to-ceiling harbour views, a rooftop lounge and easy access to Jagalchi Market and Nampo — around ₩101,000 a night.",
+  "kicker": "Nampo-dong & Yeongdo Harbor · Best views for the price",
+  "best_for": "Couples and photographers who want the best harbour-and-bridge panorama in Busan without Haeundae prices, and don't mind a 7-minute walk to Nampo Station.",
+  "verdict": "Lavalse is the hotel for the view. Standing at the Yeongdo end of Busan Bridge, its 381 rooms and rooftop sky lounge look across the harbour to Busan's bridges and the city hills — 376 reviews mention the rooms and 128 the sea view. It sits between Nampo-dong (860 m) and Jagalchi Market (790 m), so old Busan's food streets are a short walk away. The trade-offs are a walk to Nampo station, a ₩150,000 deposit per room, and mixed reports on soundproofing and maintenance.",
+  "highlights": [
+    "Harbour and bridge views: Busan Bridge is 170 m away and Yeongdo Bridge 260 m.",
+    "Nampo Station (Line 1) is 540 m — about 7 minutes on foot; Busan Station is 2.3 km.",
+    "Jagalchi Market 790 m, Nampo-dong 860 m, Lotte Department Store Gwangbok (observation deck) 430 m and Busan Tower 960 m.",
+    "Rooftop sky lounge and cafe, two restaurants (Chinese and Japanese), sauna (fee) and gym.",
+    "Breakfast buffet 07:00–09:30 (₩25,000); in-room amenities and a coin laundry are popular mentions.",
+    "Cleanliness 9.1 and rooms 25 m²+ with city, half-ocean and ocean views."
+  ],
+  "rooms": [
+    "Opened in 2019 with 381 rooms, the hotel offers Standard Double/Twin (25 m²) in City View, Half Ocean View and Ocean View, plus Deluxe and Corner categories on higher floors. Ocean-view rooms look over the harbour and bridges; corner rooms catch both the sea and the city hills. Guests praise the spacious layouts and modern finishes.",
+    "Two practical notes: a deposit of ₩150,000 per room is charged at check-in and refunded at check-out, and the cheapest 'City View' room looks away from the water — pay the small difference for a Half-Ocean or Ocean category if the view is the reason you are here. The bathroom has a shower over the floor in standard rooms with no separate cubicle, per a recent guest."
+  ],
+  "downsides": [
+    "Soundproofing is a recurring complaint (57 reviews) — ask for a high floor away from the lift lobby.",
+    "Cleaning and maintenance draw mixed reports for the price point; service is 8.7.",
+    "A ₩150,000 deposit per room is required at check-in (card or cash).",
+    "It is a 7-minute walk to Nampo station and about 2.3 km from Busan Station."
+  ],
+  "who_for": [
+    "Couples who want a harbour-view room and a rooftop nightcap.",
+    "Photographers chasing Busan's bridge and harbour lights.",
+    "Travellers who want to explore Jagalchi, Nampo and Yeongdo on foot."
+  ],
+  "who_not": [
+    "Guests who want to step out of the metro entrance into the hotel.",
+    "Light sleepers who need guaranteed quiet rooms."
+  ],
+  "faq": [
+    {
+      "q": "Do all rooms have harbour views?",
+      "a": "No. City View rooms face the town; choose a Half Ocean View or Ocean View category for the harbour and bridges."
+    },
+    {
+      "q": "Is there a deposit?",
+      "a": "Yes — ₩150,000 per room at check-in, refunded to the original payment method on check-out."
+    },
+    {
+      "q": "How far is Nampo Station and Jagalchi Market?",
+      "a": "Nampo Station (Line 1) is 540 m (7 minutes); Jagalchi Market is 790 m and Nampo-dong 860 m."
+    },
+    {
+      "q": "How much does a night cost?",
+      "a": "Our Jan–Mar 2027 weekday average is ₩101,304: ₩99,913 on Wed Jan 13, ₩94,000 on Wed Feb 10 and ₩110,000 on Wed Mar 10."
+    }
+  ],
+  "card_blurb": "Yeongdo harbour-view 4-star: Busan Bridge 170 m, Jagalchi 790 m, rooftop lounge, from ₩101,304.",
+  "tags": [
+    "yeongdo",
+    "nampo",
+    "harbor view",
+    "lavalse",
+    "4 star",
+    "jagalchi",
+    "couples"
+  ],
+  "pillar_blurb": "A 381-room tower on Yeongdo with harbour-and-bridge views and a rooftop lounge, a 7-minute walk from Nampo Station.",
+  "pinterest": {
+    "title": "Lavalse Hotel Busan: Harbour-View 4-Star in Yeongdo From ₩101,304",
+    "description": "Lavalse Hotel on Yeongdo looks across Busan's harbour and bridges, with a rooftop sky lounge and Jagalchi Market a short walk away. Winter weekday average ₩101,304 — ocean-view room types, the ₩150,000 deposit and the noise warning. #Busan #Nampo #Yeongdo #BusanHotels",
+    "board": "Busan Budget Hotels",
+    "angle": "Harbour view + rooftop"
+  },
+  "city": "busan",
+  "area_short": "Nampo-dong & Yeongdo Harbor",
+  "address_local": "부산광역시 영도구 봉래나루로 82",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Lavalse Hotel tower on Yeongdo with Busan harbour and Gwangan Bridge behind it",
+    "caption": "Lavalse Hotel on Yeongdo with Busan's harbour and bridge in the background (photo: Trip.com hotel listing).",
+    "credit": "Lavalse Hotel / Trip.com listing gallery",
+    "source": "Trip.com hotel photo (hotel-supplied listing photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/0205n120006oy3o99CD86_R_960_660_R5_D.jpg",
+    "page_url": "https://www.trip.com/hotels/busan-hotel-detail-31099521/lavalse-hotel-busan/",
+    "license": "Hotel-supplied photo published on the hotel's Trip.com listing (editorial/affiliate reference); confirm permission with the hotel or affiliate programme before republishing",
+    "actual_hotel_photo": true
+  }
+}

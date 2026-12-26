@@ -1,54 +1,77 @@
-# 이미지 슬롯 규칙 · 사진 출처
+# 사진 출처 · 라이선스 (images/)
 
-## 지금 들어 있는 사진 (2026-12-26 적용 — Pexels 무료 상업용 사진)
+갱신: 2026-12-26 · 도시 히어로 5장(Pexels 예시 사진) + 호텔 커버 42장(실제 호텔 사진) + 핀 이미지 47장(생성물).
 
-모든 사진은 **Pexels License**(무료 상업적 이용 가능 · 출처 표시 의무 없음, 본 사이트는 사진마다 크레딧 표기)로 배포된 사진을 Pexels CDN(`images.pexels.com`)에서 내려받아 **가로 1200px 이하**로 크롭·최적화해 로컬 JPEG으로 저장한 것입니다. 외부 이미지 링크를 직접 불러오지 않으므로 GitHub Pages에서 링크가 끊기지 않습니다.
+## 1. 도시 히어로 — `images/hero-<city>.jpg` (1200×900, 4:3, Pexels License)
 
-> ⚠️ 이 사진들은 **예시(illustrative) 스톡 사진**입니다. 도시·동네·랜드마크 또는 일반적인 호텔 객실/로비를 보여줄 뿐, 리뷰하는 해당 호텔의 실제 사진이 아닙니다. 사진 아래 figcaption에 `not the hotel itself / not this property` 문구와 작가 크레딧이 `build.py`가 자동으로 붙입니다.
+Pexels License(무료 상업적 이용 가능·출처 표시 의무 없음) 사진을 4:3으로 크롭·리사이즈한 예시 사진입니다. 도시나 랜드마크를 보여줄 뿐 특정 호텔 사진이 아니며, 사진 아래에 캡션과 작가 링크가 붙습니다.
 
-- 라이선스 전문: <https://www.pexels.com/license/> — 무료 사용·상업적 사용 허용, 출처 표시 불필요(권장). 사진을 변형 없이 그대로 판매하거나 Pexels를 모방한 서비스를 만드는 용도는 금지.
-- 크레딧 데이터 위치: 히어로 → `site.config.json`의 `site.heroPhoto`, 호텔 커버 → `data/hotels/<slug>.json`의 `cover` 블록.
-- 원본 내려받기: `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=2000` → Pillow로 크롭(hero 4:3, 커버 16:9) → 1200px 리사이즈 → JPEG quality 82, progressive, 메타데이터 제거(파일당 75~204KB).
+| 도시 | 파일 | 내용(alt) | 작가 · 프로필 | 원본 사진 페이지 |
+|---|---|---|---|---|
+| Shanghai | `images/hero-shanghai.jpg` | Shanghai skyline at night: the Oriental Pearl Tower and Pudong skyscrapers lit up across the Huangpu River | Zhengyang TIAN · <https://www.pexels.com/@zhengyang-tian-2152549665/> | <https://www.pexels.com/photo/shanghai-skyline-at-night-with-oriental-pearl-tower-35919936/> |
+| Seoul | `images/hero-seoul.jpg` | Seoul skyline at twilight with Namsan Seoul Tower on the hill above a red steel bridge over the Han River | Hyeok Jang · <https://www.pexels.com/@hyeok-jang-426014270/> | <https://www.pexels.com/photo/seoul-skyline-with-namsan-tower-at-nightfall-31414671/> |
+| Jeju | `images/hero-jeju.jpg` | Seongsan Ilchulbong volcanic peak rising over a black-sand beach and calm turquoise sea on Jeju Island, South Korea | 현우 조 · <https://www.pexels.com/@494689951/> | <https://www.pexels.com/photo/scenic-view-of-seongsan-ilchulbong-on-jeju-island-29134982/> |
+| Busan | `images/hero-busan.jpg` | Golden-hour view of Busan's Marine City skyline and Gwangan Bridge across the water | Nezaket · <https://www.pexels.com/@nezaket-2150013581/> | <https://www.pexels.com/photo/sunlit-skyline-of-busan-with-bridge-view-30907125/> |
+| Singapore | `images/hero-singapore.jpg` | The Merlion spouting water at Merlion Park with the skyscrapers of Singapore's Downtown Core behind at dusk | Gatsby Yang · <https://www.pexels.com/@gatsby-yang-857486579/> | <https://www.pexels.com/photo/singapore-skyline-at-dusk-with-merlion-and-skyscrapers-36672131/> |
 
-### 히어로 (홈 · 필라 가이드 · og:image)
+## 2. 호텔 커버 — `images/hotels/<slug>/cover.jpg` (1200×675, 16:9, 실제 호텔 사진)
 
-| 파일 | 크기 | 내용 | 작가 (Pexels 프로필) | 사진 페이지 (Pexels) | 원본 |
-|---|---|---|---|---|---|
-| `hero-shanghai.jpg` | 1200×900 (4:3) | 상하이 야경 스카이라인 — 동방명주·푸둥 고층 빌딩과 황푸강 반영 | Zhengyang TIAN · <https://www.pexels.com/@zhengyang-tian-2152549665/> | <https://www.pexels.com/photo/shanghai-skyline-at-night-with-oriental-pearl-tower-35919936/> | 6048×4032 |
+각 호텔의 **트립닷컴 호텔 갤러리 제공 사진**(호텔 제공 홍보 사진)을 16:9로 크롭·리사이즈한 것입니다. Pexels 스톡 사진이 아니며, 페이지의 사진 아래에 캡션과 `Photo: 호텔명 / Trip.com listing gallery` 링크가 표시됩니다. 권리 안내: 호텔이 트립닷컴 리스팅에 게시한 홍보 사진으로, 해당 호텔·트립닷컴에 권리가 있습니다. 상업적 재배포 전에는 호텔 또는 트립닷컴 제휴 프로그램을 통해 재사용 허가를 확인하세요.
 
-### 호텔 커버 (`hotels/<slug>/cover.jpg` — 카드 썸네일 + 호텔 글 대표 이미지 + og:image, 1200×675, 16:9)
+| # | 도시 | 파일 | 호텔 | 사진 내용(alt) | 원본 이미지 | 호텔 페이지 |
+|---|---|---|---|---|---|---|
+| 1 | Shanghai | `images/hotels/sushi-light-luxury-hotel/cover.jpg` | Sushi Light Luxury Hotel | Illuminated evening exterior of Sushi Light Luxury Hotel near Shanghai's City God Temple, with Chinese signage on the facade | <https://ak-d.tripcdn.com/images/1mc4f12000uiy3ldt1733.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-22273655/sushi-light-luxury-hotel/> |
+| 2 | Shanghai | `images/hotels/yitel-premium-nanjingdonglu/cover.jpg` | Yitel Premium (Nanjing Road) | Evening street view of the Yitel Premium (和颐至尊酒店) building near Nanjing Road with its illuminated entrance sign | <https://ak-d.tripcdn.com/images/02053120008whtqp29D16.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-16197084/yitel-premium/> |
+| 3 | Shanghai | `images/hotels/central-hotel-shanghai/cover.jpg` | Central Hotel Shanghai | Central Hotel Shanghai tower rising above a tree-lined street at dusk | <https://ak-d.tripcdn.com/images/22011c000001cgwan5E12.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-387239/central-hotel-shanghai/> |
+| 4 | Shanghai | `images/hotels/ji-hotel-people-square-fujian-middle/cover.jpg` | JI Hotel (People's Square) | Street entrance of JI Hotel (Shanghai People's Square Fujian Middle Road) with the 'JI HOTEL' canopy and 全季酒店 sign | <https://ak-d.tripcdn.com/images/0200s12000t5czck90995.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-44466080/ji-hotel/> |
+| 5 | Shanghai | `images/hotels/bund-riverside-treasury-hotel/cover.jpg` | Bund Riverside Treasury Hotel | Entrance of Shanghai Bund Riverside Treasury Hotel with the hotel's 'THE TREASURY HOTEL' signage above the doors | <https://ak-d.tripcdn.com/images/0203812000azw3vcx8308.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-106876528/the-treasury-hotel/> |
+| 6 | Shanghai | `images/hotels/jinjiang-metropolo-xintiandi/cover.jpg` | Jinjiang Metropolo Xintiandi | White facade and entrance of Jinjiang Metropolo Shanghai Xintiandi Hotel with the METROPOLO sign under plane trees | <https://ak-d.tripcdn.com/images/2008170000011dg13F505.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-640500/jinjiang-metropolo-shanghai-xintiandi-hotel/> |
+| 7 | Shanghai | `images/hotels/city-hotel-shanghai/cover.jpg` | City Hotel Shanghai | Entrance of City Hotel Shanghai with its 'CITY HOTEL' wall sign and driveway canopy on a leafy street | <https://ak-d.tripcdn.com/images/20051e000001fsamyB313.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-375568/city-hotel/> |
+| 8 | Shanghai | `images/hotels/jianguo-hidden-hotel-lujiazui/cover.jpg` | Jianguo HIDDEN Hotel (Lujiazui) | Landscaped garden and entrance of Jianguo HIDDEN Hotel Lujiazui with the 'JIANGUO HIDDEN HOTEL' sign | <https://ak-d.tripcdn.com/images/1mc2912000eif41ob2B73.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-120461008/jianguo-hidden-hotel/> |
+| 9 | Shanghai | `images/hotels/the-yard-boutique-hotel/cover.jpg` | The Yard Boutique Hotel | Guest room at The Yard Boutique Hotel Shanghai with floor-to-ceiling sheer curtains, a low bed, warm wood furniture and a pendant lamp | <https://ak-d.tripcdn.com/images/1mc2112000kxuvspaE983.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-127607228/the-yard-hotel-shanghai/> |
+| 10 | Shanghai | `images/hotels/novotel-shanghai-clover/cover.jpg` | Novotel Shanghai Clover | Exterior of Novotel Shanghai Clover, a modern hotel block with 'NOVOTEL' signage facing a wide road | <https://ak-d.tripcdn.com/images/1mc0512000ccgswhp266C.jpg> | <https://www.trip.com/hotels/shanghai-hotel-detail-5256400/novotel-shanghai-clover/> |
+| 11 | Seoul | `images/hotels/hotel-gracery-seoul/cover.jpg` | Hotel Gracery Seoul | Street-level entrance of Hotel Gracery Seoul with its sign and a CU convenience store, Jung-gu, Seoul | <https://ak-d.tripcdn.com/images/200i10000000q1hes8FF0.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-20286662/hotel-gracery-seoul/> |
+| 12 | Seoul | `images/hotels/hotel-the-botanik-sewoon-myeongdong/cover.jpg` | Hotel The Botanik Sewoon | Exterior of Hotel The Botanik Sewoon Myeongdong twin towers in Euljiro, Seoul, in daylight | <https://ak-d.tripcdn.com/images/1mc5812000hki84s5464E.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-124449530/hotel-the-botanik-sewoon-myeongdong/> |
+| 13 | Seoul | `images/hotels/hotel-skypark-kingstown-dongdaemun/cover.jpg` | Skypark Kingstown Dongdaemun | Hotel Skypark Kingstown Dongdaemun at dusk beside the illuminated Heunginjimun Gate, Seoul | <https://ak-d.tripcdn.com/images/0221c12000l14x49t5890.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-5242733/hotel-skypark-kingstown-dongdaemun/> |
+| 14 | Seoul | `images/hotels/nine-tree-by-parnas-seoul-insadong/cover.jpg` | Nine Tree Insadong | Nine Tree by Parnas Seoul Insadong hotel building lit up at sunset, Jongno-gu, Seoul | <https://ak-d.tripcdn.com/images/1mc1q12000r6tetam15EA.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-45422158/nine-tree-by-parnas-seoul-insadong/> |
+| 15 | Seoul | `images/hotels/amanti-hotel-seoul/cover.jpg` | Amanti Hotel Seoul | Entrance of Amanti Hotel Seoul with its illuminated sign at night, Mapo-gu, Seoul | <https://ak-d.tripcdn.com/images/1mc6112000fjcb3knAD73.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-5276189/amanti-hotel-seoul/> |
+| 16 | Seoul | `images/hotels/shilla-stay-gangnam-yeoksam/cover.jpg` | Shilla Stay Yeoksam | Shilla Stay Gangnam Yeoksam hotel tower illuminated at night on Eonju-ro, Seoul | <https://ak-d.tripcdn.com/images/220m160000010lh4v37E0.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-1355454/shilla-stay-gangnam-yeoksam/> |
+| 17 | Seoul | `images/hotels/four-points-by-sheraton-seoul-station/cover.jpg` | Four Points Seoul Station | Four Points by Sheraton Seoul Station hotel entrance and illuminated sign at night | <https://ak-d.tripcdn.com/images/22050i0000009j1roF57B.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-1919822/four-points-by-sheraton-seoul-namsan/> |
+| 18 | Seoul | `images/hotels/imperial-palace-boutique-hotel-itaewon/cover.jpg` | Imperial Palace Boutique Hotel Itaewon | Entrance of Imperial Palace Boutique Hotel Itaewon with its sign and colourful facade, Itaewon-ro, Seoul | <https://ak-d.tripcdn.com/images/1mc0p12000k8gx53uF8AA.jpg> | <https://www.trip.com/hotels/seoul-hotel-detail-988563/imperial-palace-boutique-hotel-itaewon-renovated-in-2025/> |
+| 19 | Jeju | `images/hotels/hotel-whistlelark-jeju/cover.jpg` | Hotel Whistlelark Jeju | Rooftop pool and sun loungers overlooking the sea at sunset at Hotel Whistlelark Jeju | <https://www.trip.com/hotels/jeju-hotel-detail-6633704/hotel-whistlelark-jeju/> | <https://www.trip.com/hotels/jeju-hotel-detail-6633704/hotel-whistlelark-jeju/> |
+| 20 | Jeju | `images/hotels/jeju-bolton-hotel/cover.jpg` | Jeju Bolton Hotel | Guest room with floor-to-ceiling windows overlooking the city at sunset at Jeju Bolton Hotel | <https://www.trip.com/hotels/jeju-hotel-detail-114683087/jeju-bolton-hotel/> | <https://www.trip.com/hotels/jeju-hotel-detail-114683087/jeju-bolton-hotel/> |
+| 21 | Jeju | `images/hotels/lotte-city-hotel-jeju-airport/cover.jpg` | Lotte City Hotel Jeju Airport | Rooftop terrace with cabana loungers and sea view at Lotte City Hotel Jeju Airport | <https://www.trip.com/hotels/jeju-hotel-detail-1385458/lotte-city-hotel-jeju-airport/> | <https://www.trip.com/hotels/jeju-hotel-detail-1385458/lotte-city-hotel-jeju-airport/> |
+| 22 | Jeju | `images/hotels/hamdeok-beach-stay-jeju/cover.jpg` | Hamdeok Beach Stay Jeju | Exterior of Hamdeok Beach Stay Jeju, a white mid-rise hotel a short walk from Hamdeok Beach | <https://www.trip.com/hotels/jeju-hotel-detail-100054655/hamdeok-beach-stay-jeju/> | <https://www.trip.com/hotels/jeju-hotel-detail-100054655/hamdeok-beach-stay-jeju/> |
+| 23 | Jeju | `images/hotels/co-op-city-hotel-seongsan/cover.jpg` | Co-op City Hotel Seongsan | Seongsan Ilchulbong volcanic peak seen across the sea from Co-op City Hotel Seongsan | <https://www.trip.com/hotels/seogwipo-hotel-detail-6578760/co-op-city-hotel-seongsan/> | <https://www.trip.com/hotels/seogwipo-hotel-detail-6578760/co-op-city-hotel-seongsan/> |
+| 24 | Jeju | `images/hotels/dyne-oceano-hotel/cover.jpg` | Dyne Oceano Hotel | Indoor-outdoor heated pool and lounge seating at Dyne Oceano Hotel | <https://www.trip.com/hotels/jeju-hotel-detail-18047640/dyne-oceano-hotel/> | <https://www.trip.com/hotels/jeju-hotel-detail-18047640/dyne-oceano-hotel/> |
+| 25 | Jeju | `images/hotels/bloom-jeju-hotel/cover.jpg` | Bloom Jeju Hotel | Outdoor pool and hotel buildings lit up at dusk at Bloom Jeju Hotel in Jungmun | <https://www.trip.com/hotels/seogwipo-hotel-detail-988332/jeju-hana-hotel/> | <https://www.trip.com/hotels/seogwipo-hotel-detail-988332/jeju-hana-hotel/> |
+| 26 | Jeju | `images/hotels/hotel-bridge-seogwipo/cover.jpg` | Hotel Bridge Seogwipo | Bedroom with a large window and balcony overlooking the sea at Hotel Bridge Seogwipo | <https://www.trip.com/hotels/seogwipo-hotel-detail-80599761/hotel-bridge-seogwipo/> | <https://www.trip.com/hotels/seogwipo-hotel-detail-80599761/hotel-bridge-seogwipo/> |
+| 27 | Busan | `images/hotels/best-western-haeundae-hotel/cover.jpg` | Best Western Haeundae | Best Western Haeundae Hotel exterior with its sign on Gunam-ro, Haeundae, Busan | <https://ak-d.tripcdn.com/images/0221x12000ubfedte215D_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-3330161/best-western-haeundae-hotel/> |
+| 28 | Busan | `images/hotels/shilla-stay-busan-haeundae/cover.jpg` | Shilla Stay Haeundae | Rooftop infinity pool at Shilla Stay Busan Haeundae at sunset, overlooking the city and sea | <https://ak-d.tripcdn.com/images/1mc4h12000l9sb2l9509E_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-7074941/shilla-stay-busan-haeundae/> |
+| 29 | Busan | `images/hotels/gwanganli-hotel-1/cover.jpg` | Gwanganli Hotel 1 | Ocean-view room with floor-to-ceiling windows facing Gwangalli Beach and Gwangan Bridge at Gwanganli Hotel 1 | <https://ak-d.tripcdn.com/images/0581k12000u2h5gkt5943_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-11494968/gwanganli-hotel-1/> |
+| 30 | Busan | `images/hotels/kent-hotel-gwangalli-by-kensington/cover.jpg` | Kent Hotel Gwangalli | Kent Hotel Gwangalli by Kensington lit up at night, seen from Gwangalli Beach | <https://ak-d.tripcdn.com/images/1mc5g12000rbxdyf895B4_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-5215454/kent-hotel-gwangalli-by-kensington/> |
+| 31 | Busan | `images/hotels/arban-hotel/cover.jpg` | Arban Hotel | Arban Hotel exterior with its sign, Seomyeon, Busan | <https://ak-d.tripcdn.com/images/1mc4y12000o9mwwwm7C48_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-4396607/arban-hotel-busan/> |
+| 32 | Busan | `images/hotels/sota-suite-busan-seomyeon/cover.jpg` | SOTA SUITE Seomyeon | SOTA SUITE Busan Seomyeon tower exterior against a blue sky | <https://ak-d.tripcdn.com/images/0220i12000rcpm47mD1D1_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-126900751/sota-suite-busan-seomyeon/> |
+| 33 | Busan | `images/hotels/ramada-encore-by-wyndham-busan-station/cover.jpg` | Ramada Encore Busan Station | Ramada Encore by Wyndham Busan Station tower against a blue sky | <https://ak-d.tripcdn.com/images/200f1e000001fj1k1C378_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-45866597/ramada-encore-by-wyndham-busan-station/> |
+| 34 | Busan | `images/hotels/lavalse-hotel/cover.jpg` | Lavalse Hotel | Lavalse Hotel tower on Yeongdo with Busan harbour and Gwangan Bridge behind it | <https://ak-d.tripcdn.com/images/0205n120006oy3o99CD86_R_960_660_R5_D.jpg> | <https://www.trip.com/hotels/busan-hotel-detail-31099521/lavalse-hotel-busan/> |
+| 35 | Singapore | `images/hotels/hotel-waterloo-singapore/cover.jpg` | Hotel Waterloo Singapore | Superior twin room at Hotel Waterloo Singapore with a botanical wall mural, floor-to-ceiling windows and city views | <https://ak-d.tripcdn.com/images/1mc1812000qdvuo0m98AA.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-132176265/hotel-waterloo-singapore-handwritten-collection/> |
+| 36 | Singapore | `images/hotels/kinn-studios/cover.jpg` | KINN Studios | Heritage shophouse facade of KINN Studios on Keong Saik Road, Chinatown, Singapore, under a blue sky | <https://ak-d.tripcdn.com/images/0224312000cg5wlfcEDB6.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-113246958/kinn-studios/> |
+| 37 | Singapore | `images/hotels/paradox-singapore/cover.jpg` | Paradox Singapore | Paradox Singapore's outdoor pool with a water slide and the hotel facade lit up at dusk, Clarke Quay | <https://ak-d.tripcdn.com/images/1mc3u12000bd4c1hmFE6A.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-91074856/paradox-singapore/> |
+| 38 | Singapore | `images/hotels/yotel-singapore-orchard-road/cover.jpg` | Yotel Singapore Orchard Road | Premium Queen cabin room at Yotel Singapore Orchard Road with a SmartBed and a city-view window | <https://ak-d.tripcdn.com/images/0205d1200080wis6aB74C.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-8497129/yotel-singapore-orchard-road/> |
+| 39 | Singapore | `images/hotels/holiday-inn-singapore-little-india/cover.jpg` | Holiday Inn Singapore Little India | Holiday Inn Singapore Little India tower lit up at dusk on Farrer Park Station Road | <https://ak-d.tripcdn.com/images/02060120009d3w9glF696.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-80508014/holiday-inn-singapore-little-india-by-ihg/> |
+| 40 | Singapore | `images/hotels/travelodge-harbourfront/cover.jpg` | Travelodge Harbourfront | Travelodge Harbourfront Singapore hotel building with a facade of blue-framed windows against the sky on Telok Blangah Road | <https://ak-d.tripcdn.com/images/0206g120008t4t6x8E9EA.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-995010/bay-hotel-singapore/> |
+| 41 | Singapore | `images/hotels/carlton-hotel-singapore/cover.jpg` | Carlton Hotel Singapore | Aerial view of Carlton Hotel Singapore's high-rise towers in the Civic District, with the historic streets of Bras Basah around them | <https://ak-d.tripcdn.com/images/1mc6112000ccbxllh0156.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-687472/carlton-hotel-singapore/> |
+| 42 | Singapore | `images/hotels/holiday-inn-express-singapore-katong/cover.jpg` | Holiday Inn Express Singapore Katong | Holiday Inn Express Singapore Katong facade lit up at dusk on East Coast Road, with the hotel sign and greenery | <https://ak-d.tripcdn.com/images/0582e12000sg1mbhlE816.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-5683195/holiday-inn-express-singapore-katong-by-ihg/> |
 
-| # | 호텔 slug | 사진 내용 | 작가 (Pexels 프로필) | 사진 페이지 (Pexels) | 원본 |
-|---|---|---|---|---|---|
-| 1 | `sushi-light-luxury-hotel` | 예원(위위안) 야간 조명 전통 누각 (Yuyuan Garden) | Cem Gizep · <https://www.pexels.com/@cem-gizep-912970579/> | <https://www.pexels.com/photo/illuminated-traditional-chinese-pagoda-at-night-37604903/> | 7728×5152 |
-| 2 | `yitel-premium-nanjingdonglu` | 난징둥루(난징 로드) 야간 네온 거리 | Margo Evardson · <https://www.pexels.com/@margo-evardson-2158292018/> | <https://www.pexels.com/photo/vibrant-nightlife-on-nanjing-road-shanghai-40884900/> | 2475×3712 |
-| 3 | `central-hotel-shanghai` | 넓은 모던 호텔 로비 라운지 | Erik Mclean · <https://www.pexels.com/@introspectivedsgn/> | <https://www.pexels.com/photo/hotel-lobby-18426842/> | 4240×2832 |
-| 4 | `ji-hotel-people-square-fujian-middle` | 모던 호텔 객실 (더블 베드·책상·우드 플로어) | Pixabay · <https://www.pexels.com/@pixabay/> | <https://www.pexels.com/photo/black-laptop-placed-on-table-271618/> | 5616×3748 |
-| 5 | `bund-riverside-treasury-hotel` | 와이탄·황푸강 황혼 스카이라인 (노스 번드 콘셉트) | Olivia Cai · <https://www.pexels.com/@olivia-cai-2152171456/> | <https://www.pexels.com/photo/shanghai-skyline-at-dusk-with-bund-view-32062049/> | 6000×3368 |
-| 6 | `jinjiang-metropolo-xintiandi` | 톈쯔팡 골목의 컬러 등불 (신천지·톈쯔팡 권역) | ha ha · <https://www.pexels.com/@hhaa/> | <https://www.pexels.com/photo/tianzifang-shopping-area-in-shanghai-19907280/> | 7866×7409 |
-| 7 | `city-hotel-shanghai` | 징안사(징안 템플) 금빛 지붕과 마천루 (화이하이루·징안 권역) | Yudi Ding · <https://www.pexels.com/@yudi-ding-2155130552/> | <https://www.pexels.com/photo/golden-rooftops-of-jing-an-temple-in-shanghai-37238911/> | 3500×2334 |
-| 8 | `jianguo-hidden-hotel-lujiazui` | 루자쭈이 스카이라인 주간 (상하이 타워·황푸강) | yu wang · <https://www.pexels.com/@yu-wang-2162261960/> | <https://www.pexels.com/photo/skyline-of-lujiazui-financial-district-shanghai-38185635/> | 6192×4128 |
-| 9 | `the-yard-boutique-hotel` | 부티크 느낌의 모던 객실 (우드 헤드보드·데스크) | Pixabay · <https://www.pexels.com/@pixabay/> | <https://www.pexels.com/photo/person-showing-bedroom-interior-237371/> | 4000×2669 |
-| 10 | `novotel-shanghai-clover` | 상하이 디즈니랜드 성 (맑은 하늘) | Paloma Lian · <https://www.pexels.com/@paloma-lian-420899116/> | <https://www.pexels.com/photo/enchanted-castle-at-shanghai-disneyland-on-a-bright-day-34402837/> | 2686×4029 |
+## 3. 그 밖의 파일
 
-### 그 밖의 파일 (변경 없음)
+- `hotels/<slug>/cover.svg`, `hero-shanghai.svg` — 이전 자체 제작 SVG 일러스트. 사진이 없을 때만 쓰는 폴백(현재 어떤 페이지에서도 참조하지 않음).
+- `pins/<pin-id>.jpg` — 핀터레스트용 1000×1500(2:3) 핀 이미지 47장 (`tools/make_pins.py`로 생성; 도시별 그라디언트+스카이라인 일러스트, 사진 아님).
+- `../assets/img/favicon.svg`, `../assets/img/logo.svg` — 사이트 아이콘/로고.
 
-- `hotels/<slug>/cover.svg`, `hero-shanghai.svg` — 이전 자체 제작 SVG 일러스트. 사진이 없을 때 쓰는 **폴백**으로만 남겨 둠(현재 어떤 페이지에서도 참조하지 않음).
-- `pins/<pin-id>.jpg` — 핀터레스트용 1000×1500(2:3) 핀 이미지 11장 (`tools/make_pins.py`로 생성)
-- `../assets/img/favicon.svg`, `../assets/img/logo.svg` — 사이트 아이콘/로고
+## 4. 사진 교체·추가
 
-## 사진 교체·추가할 때
-
-`hotels/<slug>/` 폴더에 `cover.jpg`(대표, 1200×675 · 16:9) 또는 `photo-1.jpg`(대표) ~ `photo-6.jpg`(갤러리, 4:3으로 잘림)를 넣고 `python3 tools/build.py`를 실행하면 자동 반영됩니다. `build.py`가 사진 존재·가로 1200px 이하·hero 4:3 / cover 16:9 비율·크레딧 필드를 검증합니다.
-
-| 파일명 | 용도 | 규격 |
-|---|---|---|
-| `cover.jpg` (= `data/hotels/<slug>.json` → `cover.file`) | 카드 썸네일 + 호텔 글 대표 이미지 + og:image | **1200×675 (16:9)**, 가로 1200px 이하, JPG 250KB 이하 권장 |
-| `photo-1.jpg` (기존 자동 인식 슬롯) | `cover` 블록이 없을 때 대표 이미지로 사용 | 1200×675 권장, 가로 1200px 이하 |
-| `photo-2.jpg` ~ `photo-6.jpg` | 호텔 글 본문 갤러리 (4:3으로 잘림) | 1200×900 권장 |
-
-- 확장자는 `.jpg` 외 `.jpeg`, `.webp`, `.png`도 인식합니다(대표 이미지는 `cover.jpg` 우선).
-- 사진을 바꾸면 같은 호텔 JSON의 `cover.alt` / `cover.caption` / `photographer` / `photographer_url` / `source_url`도 함께 고쳐 주세요. `caption`에는 `not this property` 같은 예시 사진 안내를 유지합니다.
-- 히어로를 바꾸려면 `images/hero-shanghai.jpg`(1200×900)와 `site.config.json`의 `site.heroPhoto`를 고치고 다시 빌드합니다.
-- 공식 제휴 이미지(호텔 제공)나 직접 촬영한 사진만 넣어 주세요. 타인 SNS·트립 모먼트 사진은 장기적으로 삭제 요청(DMCA) 위험이 있습니다.
-- 10곳 slug: `sushi-light-luxury-hotel`, `yitel-premium-nanjingdonglu`, `central-hotel-shanghai`, `ji-hotel-people-square-fujian-middle`, `bund-riverside-treasury-hotel`, `jinjiang-metropolo-xintiandi`, `city-hotel-shanghai`, `jianguo-hidden-hotel-lujiazui`, `the-yard-boutique-hotel`, `novotel-shanghai-clover`
+- 호텔 대표 사진: `images/hotels/<slug>/cover.jpg`(1200×675) + `data/hotels/<slug>.json`의 `cover` 크레딧 → `python3 tools/build.py`.
+- 도시 히어로: `images/hero-<city>.jpg`(1200×900) + `data/cities/<city>.json`의 `heroPhoto` → `python3 tools/build.py`.
+- 원본 수집 폴더(`work-scm/city-hotels/`)에서 다시 반영하려면 `python3 tools/ingest_cities.py` → `python3 tools/build.py`.
+- `build.py`가 사진 존재·가로 1200px 이하·hero 4:3 / cover 16:9 비율·크레딧 필드 누락을 검증합니다.

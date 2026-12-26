@@ -1,0 +1,164 @@
+{
+  "rank": 3,
+  "slug": "gwanganli-hotel-1",
+  "name": "Gwanganli Hotel 1",
+  "short_name": "Gwanganli Hotel 1",
+  "agoda_name": "Gwanganli Hotel 1",
+  "trip_hotel_id": 11494968,
+  "trip_slug": "gwanganli-hotel-1",
+  "agoda_hid": "2962286",
+  "star": 1,
+  "area": "Gwangalli Beach",
+  "area_slug": "gwangalli",
+  "address": "203 Gwanganhaebyeon-ro, Suyeong-gu, Busan, 48303, South Korea",
+  "coords": [
+    35.1525,
+    129.117377
+  ],
+  "metro": {
+    "station": "Geumnyeonsan",
+    "lines": "Line 2",
+    "distance": "650 m",
+    "walk": "8 min",
+    "kind": "metro"
+  },
+  "alt_stations": [
+    {
+      "station": "Gwangan",
+      "lines": "Line 2",
+      "distance": "720 m",
+      "walk": "9 min"
+    }
+  ],
+  "checkin": "16:00",
+  "checkout": "11:00",
+  "score": 9.3,
+  "reviews": 111,
+  "price_krw": 72127,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 63381
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 87000
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 66000
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Gwangalli Beach",
+      "dist": "140 m"
+    },
+    {
+      "name": "Gwangalli M Drone Light Show",
+      "dist": "150 m"
+    },
+    {
+      "name": "Suyeong Cultural Center",
+      "dist": "180 m"
+    },
+    {
+      "name": "Olive Young (Millak)",
+      "dist": "320 m"
+    },
+    {
+      "name": "Geumnyeonsan Station (Line 2)",
+      "dist": "650 m"
+    },
+    {
+      "name": "Gwangan Station (Line 2)",
+      "dist": "720 m"
+    }
+  ],
+  "page_title": "Gwanganli Hotel 1 Review (2027): Gwangalli Ocean Views From ₩72,127",
+  "meta_description": "Gwanganli Hotel 1, Gwangalli Beach: ocean-view rooms facing Gwangan Bridge, beach 140 m, from ₩72,127 in winter. Capsule vs room tips, check-in 16:00, pros and cons.",
+  "h1": "Gwanganli Hotel 1 Review: The Cheapest Way to Wake Up to Gwangan Bridge",
+  "dek": "A bright white ocean-view hotel on Gwangalli Beach where the cheapest beds are female-only capsules and the best value is a private room with a bridge view.",
+  "kicker": "Gwangalli Beach · Best budget ocean-view stay",
+  "best_for": "Solo female travellers and couples who want a room (or capsule) facing Gwangan Bridge at a price close to a hostel.",
+  "verdict": "Gwanganli Hotel 1 is the highest-rated stay in this guide (9.3/10) and the cheapest on average (₩72,127), and it earns both with one thing: the view. Rooms have floor-to-ceiling windows facing Gwangan Bridge and Gwangalli Beach, the beach is 140 m away, and a simple breakfast kit is included. The catch is in the room types — Trip.com lists the property as a 1-star hotel, the cheapest beds are female-only capsules with shared bathrooms, and private rooms only start at 16:00.",
+  "highlights": [
+    "Gwangalli Beach is 140 m away — cross the road and you are on the sand.",
+    "Ocean-view rooms face Gwangan Bridge; guests say sunrise from bed is the highlight of the stay.",
+    "Cleanliness 9.3 and location 9.5 — the strongest scores of any hotel in this guide.",
+    "A simple breakfast kit (instant noodles, cereal, milk, fruit) is provided; the cafe serves à la carte 08:00–11:30.",
+    "Rooftop lounge for the nightly Gwangalli drone light show, 150 m away.",
+    "Cheapest winter rates here: ₩72,127 average for Jan–Mar weekdays."
+  ],
+  "rooms": [
+    "Opened in 2020 with 167 rooms, the hotel is a white, marble-toned building with two very different ways to stay. Capsules are single beds in a shared-bathroom setup and are female-only (Capsule Premium Ocean Single, Capsule Luxury Single). Private rooms include 'Premium Ocean' doubles with panoramic bridge views, corner ocean rooms and the cheapest 'Mountain View' rooms.",
+    "Check-in runs from 16:00 to 02:00 the next day — helpful for late flights — and check-out is 11:00. Guests praise the host and staff for carrying luggage and giving local tips; reviews mention free in-room snacks and drinks and a rooftop photo spot for the drone show."
+  ],
+  "downsides": [
+    "The cheapest beds are capsules — female-only, with shared bathrooms and a locker-room setup.",
+    "A few guests report a strong disinfectant smell and thinner walls between units.",
+    "Check-in does not start until 16:00.",
+    "Trip.com classifies it as a 1-star hotel — don't expect a pool, gym or 4-star services."
+  ],
+  "who_for": [
+    "Solo female travellers who want a clean capsule facing Gwangalli Beach.",
+    "Couples who want a private ocean-view room and a bridge sunrise for under ₩90,000.",
+    "Photographers who want the drone light show and Gwangan Bridge from their room."
+  ],
+  "who_not": [
+    "Families needing hotel services such as a pool, gym or room service.",
+    "Travellers who dislike shared bathroom facilities or capsule-style beds."
+  ],
+  "faq": [
+    {
+      "q": "Does every room face Gwangan Bridge?",
+      "a": "No. Mountain-view rooms are the cheapest; choose an 'Ocean' or 'Premium Ocean' category for the bridge view."
+    },
+    {
+      "q": "Are the capsule rooms mixed?",
+      "a": "No — capsule room types are female-only. Couples and male travellers should book a private room."
+    },
+    {
+      "q": "What time is check-in?",
+      "a": "From 16:00 (until 02:00 the next morning); check-out is by 11:00."
+    },
+    {
+      "q": "Is breakfast included?",
+      "a": "A simple breakfast kit is included. The on-site cafe also serves à la carte breakfast 08:00–11:30."
+    }
+  ],
+  "card_blurb": "Gwangalli ocean-view rooms from ₩72,127 — Gwangan Bridge view, beach 140 m, simple breakfast included.",
+  "tags": [
+    "gwangalli",
+    "gwangan bridge",
+    "ocean view",
+    "budget",
+    "hotel 1",
+    "couples",
+    "solo female"
+  ],
+  "pillar_blurb": "Gwangalli Beach ocean-view hotel where the cheapest beds are capsules (female-only) and private rooms face Gwangan Bridge.",
+  "pinterest": {
+    "title": "Gwanganli Hotel 1, Busan: Wake Up to Gwangalli Bridge for ₩72,000",
+    "description": "Gwanganli Hotel 1 sits 140 m from Gwangalli Beach with ocean-view rooms looking straight at Gwangan Bridge. Winter weekday rates average ₩72,127. Know which rooms are capsules (female-only), the 16:00 check-in and what breakfast includes. #Busan #Gwangalli #BusanHotels #KoreaTravel",
+    "board": "Busan Budget Hotels",
+    "angle": "Ocean view for cheap"
+  },
+  "city": "busan",
+  "area_short": "Gwangalli Beach",
+  "address_local": "부산광역시 수영구 광안해변로 203",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Ocean-view room with floor-to-ceiling windows facing Gwangalli Beach and Gwangan Bridge at Gwanganli Hotel 1",
+    "caption": "An ocean-view room at Gwanganli Hotel 1 facing Gwangalli Beach and Gwangan Bridge (photo: Trip.com hotel listing).",
+    "credit": "Gwanganli Hotel 1 / Trip.com listing gallery",
+    "source": "Trip.com hotel photo (hotel-supplied listing photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/0581k12000u2h5gkt5943_R_960_660_R5_D.jpg",
+    "page_url": "https://www.trip.com/hotels/busan-hotel-detail-11494968/gwanganli-hotel-1/",
+    "license": "Hotel-supplied photo published on the hotel's Trip.com listing (editorial/affiliate reference); confirm permission with the hotel or affiliate programme before republishing",
+    "actual_hotel_photo": true
+  }
+}

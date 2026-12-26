@@ -20,7 +20,8 @@
     "station": "Lancun Road",
     "lines": "Lines 4 & 6",
     "distance": "500 m",
-    "walk": "8 min"
+    "walk": "8 min",
+    "kind": "metro"
   },
   "checkin": "14:00",
   "checkout": "12:00",
@@ -134,13 +135,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Lujiazui skyscrapers, including Shanghai Tower, across the Huangpu River by day",
-    "caption": "Illustrative stock photo of the Lujiazui skyline (not the hotel itself).",
-    "photographer": "yu wang",
-    "photographer_url": "https://www.pexels.com/@yu-wang-2162261960/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/skyline-of-lujiazui-financial-district-shanghai-38185635/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Landscaped garden and entrance of Jianguo HIDDEN Hotel Lujiazui with the 'JIANGUO HIDDEN HOTEL' sign",
+    "caption": "Jianguo HIDDEN Hotel Shanghai Lujiazui Center — entrance garden and hotel sign on Dongfang Road (hotel-supplied photo via Trip.com).",
+    "credit": "Jianguo HIDDEN Hotel Shanghai Lujiazui Center / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/1mc2912000eif41ob2B73.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-120461008/jianguo-hidden-hotel/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "Lujiazui",
+  "address_local": "上海浦东新区东方路1277号"
 }

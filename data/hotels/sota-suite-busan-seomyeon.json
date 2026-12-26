@@ -1,0 +1,170 @@
+{
+  "rank": 6,
+  "slug": "sota-suite-busan-seomyeon",
+  "name": "SOTA SUITE Busan Seomyeon",
+  "short_name": "SOTA SUITE Seomyeon",
+  "agoda_name": "Sota suite busan seomyeon",
+  "trip_hotel_id": 126900751,
+  "trip_slug": "sota-suite-busan-seomyeon",
+  "agoda_hid": "67918629",
+  "star": 4,
+  "area": "Seomyeon",
+  "area_slug": "seomyeon",
+  "address": "654, Jungang-daero, Busanjin-gu, Busan, 47300, South Korea",
+  "coords": [
+    35.150918,
+    129.059585
+  ],
+  "metro": {
+    "station": "Beomnaegol",
+    "lines": "Line 1",
+    "distance": "410 m",
+    "walk": "5 min",
+    "kind": "metro"
+  },
+  "alt_stations": [
+    {
+      "station": "Jeonpo",
+      "lines": "Line 2",
+      "distance": "580 m",
+      "walk": "7 min"
+    },
+    {
+      "station": "Seomyeon",
+      "lines": "Lines 1 & 2",
+      "distance": "~740 m",
+      "walk": "~10 min"
+    }
+  ],
+  "checkin": "15:00",
+  "checkout": "11:00",
+  "score": 8.7,
+  "reviews": 1563,
+  "price_krw": 88508,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 87523
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 87000
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 91000
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Kyobo Book Centre, Busan",
+      "dist": "<100 m"
+    },
+    {
+      "name": "Running Man Busan",
+      "dist": "220 m"
+    },
+    {
+      "name": "Busan Esports Arena (BRENA)",
+      "dist": "230 m"
+    },
+    {
+      "name": "Samjung Tower",
+      "dist": "240 m"
+    },
+    {
+      "name": "Olive Young (Seomyeon)",
+      "dist": "240 m"
+    },
+    {
+      "name": "Beomnaegol Station (Line 1)",
+      "dist": "410 m"
+    }
+  ],
+  "page_title": "SOTA SUITE Busan Seomyeon Review (2027): New 2025 Suites From ₩88,508",
+  "meta_description": "SOTA SUITE Busan Seomyeon: 2025-built apartment-style suites with kitchenette, washing machine and gym, Beomnaegol station 5 min. Jan–Mar avg ₩88,508. Self check-in tips, cons.",
+  "h1": "SOTA SUITE Busan Seomyeon Review: Seomyeon's New 2025 Apartment Hotel With a Free Laundry Room",
+  "dek": "A 2025-built tower of apartment-style rooms with kitchenettes and self check-in kiosks — the newest, cleanest option in Seomyeon at about ₩88,500.",
+  "kicker": "Seomyeon · Best new hotel for longer stays",
+  "best_for": "Longer stays, families and remote workers who want a kitchenette, washing machine and gym — and don't mind kiosk check-in and a 5-minute walk to Beomnaegol Station.",
+  "verdict": "SOTA SUITE is the newest hotel in this guide — opened in 2025 — and it behaves more like a serviced apartment than a hotel. Rooms run from 27 m² to 56 m² suites with balconies, big fridges, microwaves and washing machines, plus a gym and a free laundry room. Cleanliness scores 9.1 and 280 reviews mention the size of the rooms. The trade-off: staff service is the weakest score (8.2), the lifts get busy, and guests complain about the breakfast spread and kiosk check-in.",
+  "highlights": [
+    "Built in 2025 — every room is new; cleanliness score 9.1.",
+    "Beomnaegol Station (Line 1) is 410 m away (5 minutes); Seomyeon Station is a 5–15 minute walk.",
+    "Apartment-style rooms with balcony, large fridge, microwave, induction hob and washing machine (suites); in-room safe and USB ports.",
+    "Free gym and free laundry room; 24-hour front desk plus self check-in kiosks (B5–1F) with mobile room keys.",
+    "Kyobo Book Centre is under 100 m away; Running Man Busan 220 m and the Busan Esports Arena 230 m.",
+    "Buffet breakfast (continental) 07:30–09:30; most Trip.com rates (e.g. Deluxe Queen) include breakfast for two."
+  ],
+  "rooms": [
+    "The 200-room tower offers four main types: Deluxe Queen (27 m², city view, balcony), Club Sota Queen (33 m²), Club Sota Twin (41 m²) and the two-bedroom Club Sota Suite (56 m²). Rooms are fitted out like a small apartment — microwave, big refrigerator, washing machine, dining table and a balcony — which is why long-stay guests rate it so highly.",
+    "Self check-in is done on a kiosk between floors B5 and 1; your phone becomes the room key and the lift pass. Housekeeping must be requested in advance, and a recent guest noted that conditioner, toothbrushes and toothpaste are not provided — bring your own. For the washing machine, buy detergent at the convenience store downstairs."
+  ],
+  "downsides": [
+    "Breakfast variety and organisation draw complaints (57 reviews) and the breakfast room can be crowded.",
+    "Lift waits at peak times — four lifts for 200 rooms (71 mentions).",
+    "Service is the lowest score (8.2): some guests found staff at the desk slow to respond.",
+    "Self check-in via kiosk: fine if you are comfortable with apps, awkward if you arrive without a phone signal."
+  ],
+  "who_for": [
+    "Longer stays and families who need a kitchenette and washing machine.",
+    "Remote workers who want a gym and a quiet, new room.",
+    "Travellers who like apartment-style hotels and mobile keys."
+  ],
+  "who_not": [
+    "Guests who want a full-service hotel with porters, daily housekeeping and a big breakfast.",
+    "Travellers who prefer a person at the desk rather than a check-in kiosk."
+  ],
+  "faq": [
+    {
+      "q": "Is SOTA SUITE a hotel or an apartment?",
+      "a": "It is an apartment-style hotel: rooms have kitchenettes (microwave, big fridge, washing machine in suites) and are served by a 24-hour front desk and kiosk check-in."
+    },
+    {
+      "q": "How far is Seomyeon Station?",
+      "a": "Beomnaegol Station (Line 1) is 410 m — about 5 minutes. Seomyeon Station (Lines 1 & 2) is a 5–15 minute walk."
+    },
+    {
+      "q": "Is breakfast included?",
+      "a": "A continental buffet runs 07:30–09:30; most Trip.com rates include breakfast for two — check your rate."
+    },
+    {
+      "q": "How much does a night cost?",
+      "a": "Our Jan–Mar 2027 weekday average is ₩88,508: ₩87,523 on Wed Jan 13, ₩87,000 on Wed Feb 10 and ₩91,000 on Wed Mar 10."
+    }
+  ],
+  "card_blurb": "2025-built Seomyeon suites with kitchenette, washing machine and gym from ₩88,508.",
+  "tags": [
+    "seomyeon",
+    "new hotel",
+    "suite",
+    "laundry",
+    "long stay",
+    "gym",
+    "2025"
+  ],
+  "pillar_blurb": "A 2025 apartment-style hotel in Seomyeon with kitchenettes, a free laundry room and a gym from about ₩88,000.",
+  "pinterest": {
+    "title": "SOTA SUITE Busan Seomyeon: New 2025 Apartment Hotel From ₩88,508",
+    "description": "SOTA SUITE Busan Seomyeon opened in 2025 with apartment-style rooms (kitchenette, washing machine, balcony) and a free laundry room. Winter weekday average ₩88,508 — kiosk check-in tips, the lift wait, and what to bring. #Busan #Seomyeon #BusanHotels #KoreaTravel",
+    "board": "Busan Budget Hotels",
+    "angle": "New hotel + apartment rooms"
+  },
+  "city": "busan",
+  "area_short": "Seomyeon",
+  "address_local": "부산광역시 부산진구 중앙대로 654",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "SOTA SUITE Busan Seomyeon tower exterior against a blue sky",
+    "caption": "SOTA SUITE Busan Seomyeon, opened 2025 (photo: Trip.com hotel listing).",
+    "credit": "SOTA SUITE Seomyeon / Trip.com listing gallery",
+    "source": "Trip.com hotel photo (hotel-supplied listing photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/0220i12000rcpm47mD1D1_R_960_660_R5_D.jpg",
+    "page_url": "https://www.trip.com/hotels/busan-hotel-detail-126900751/sota-suite-busan-seomyeon/",
+    "license": "Hotel-supplied photo published on the hotel's Trip.com listing (editorial/affiliate reference); confirm permission with the hotel or affiliate programme before republishing",
+    "actual_hotel_photo": true
+  }
+}

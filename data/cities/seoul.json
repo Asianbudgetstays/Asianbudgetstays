@@ -1,0 +1,374 @@
+{
+  "slug": "seoul",
+  "order": 2,
+  "name": "Seoul",
+  "name_local": "서울",
+  "country": "South Korea",
+  "countryCode": "KR",
+  "timezone": "Asia/Seoul",
+  "timezoneLabel": "Korea Standard Time (KST)",
+  "addressLang": "ko",
+  "addressLabel": "Address",
+  "currency": "KRW",
+  "transitLabel": "Subway",
+  "transitFactLabel": "Nearest subway",
+  "cardBlurb": "Palaces, street food and a subway stop within a 10-minute walk — 8 picks across Myeongdong, Insadong, Hongdae, Gangnam and more.",
+  "cardTagline": "Eight districts · palaces to Gangnam",
+  "heroImage": "images/hero-seoul.jpg",
+  "heroPhoto": {
+    "alt": "Seoul skyline at twilight with Namsan Seoul Tower on the hill above a red steel bridge over the Han River",
+    "caption": "Namsan Seoul Tower and the Han River at twilight — illustrative city photo (not a hotel).",
+    "photographer": "Hyeok Jang",
+    "photographer_url": "https://www.pexels.com/@hyeok-jang-426014270/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/seoul-skyline-with-namsan-tower-at-nightfall-31414671/"
+  },
+  "pillarSlug": "where-to-stay-in-seoul-on-a-budget",
+  "pillar": {
+    "title": "Where to Stay in Seoul on a Budget (2027): 8 Best Hotels From $115",
+    "metaDescription": "Where to stay in Seoul on a budget (2027): 8 areas — Myeongdong, Insadong, Hongdae, Gangnam and more — and 8 winter-checked hotels from $115 to $140 a night, with subway walk times, check-in times and honest downsides.",
+    "kicker": "Seoul · Budget hotel guide · 2027",
+    "h1": "Where to Stay in Seoul on a Budget (2027): Best Areas & 8 Tested Picks Under $150",
+    "dek": "Eight neighbourhoods, eight hotels, one question: where do you sleep so that Myeongdong, the palaces and Hongdae are a subway ride away — without paying more than $145 a night?",
+    "lead": [
+      "Seoul rewards a well-chosen base. Stay in Myeongdong and the street-food lanes, Namdaemun Market and two subway lines are on your doorstep; stay in Insadong and the palaces open before breakfast. Stay in the wrong corner of the city and you spend an hour a day on the subway instead.",
+      "We compared eight hotels across eight of Seoul's most useful visitor districts — Myeongdong, Euljiro & Sewoon, Dongdaemun, Jongno & Insadong, Hongdae & Mapo, Gangnam & Yeoksam, Seoul Station and Itaewon — using real winter prices: the average of weekday samples on January 13, February 10 and March 10, 2027, taxes included. All eight average between {min} and {max} a night, and every one is within a 9-minute walk of a subway station."
+    ],
+    "quickAnswers": [
+      {
+        "label": "Best overall",
+        "slug": "hotel-gracery-seoul",
+        "note": "Myeongdong edge: Hoehyeon Station 350 m, Namdaemun Market 270 m, Japanese-style tub-and-shower rooms."
+      },
+      {
+        "label": "Cheapest of the eight",
+        "slug": "hotel-the-botanik-sewoon-myeongdong",
+        "note": "From $85 on the January and February samples, with a washing machine in every room."
+      },
+      {
+        "label": "Best for palaces",
+        "slug": "nine-tree-by-parnas-seoul-insadong",
+        "note": "300 m from Anguk Station; Gyeongbokgung, Bukchon and Insa-dong on foot."
+      },
+      {
+        "label": "Best flat winter rate",
+        "slug": "amanti-hotel-seoul",
+        "note": "A quiet 4-star in Hongdae with the same $118–$119 price on all three sample dates."
+      },
+      {
+        "label": "Best for airport rail & KTX",
+        "slug": "four-points-by-sheraton-seoul-station",
+        "note": "Linked to Seoul Station by underground passage — AREX, KTX and two subway lines."
+      },
+      {
+        "label": "Best for business",
+        "slug": "shilla-stay-gangnam-yeoksam",
+        "note": "640 m from Yeoksam Station on Gangnam's Teheran-ro."
+      }
+    ],
+    "areas": {
+      "columns": "simple",
+      "rows": [
+        {
+          "slug": "myeongdong",
+          "name": "Myeongdong",
+          "ko": "명동",
+          "best": "First-timers who want shopping, street food and the airport bus on foot.",
+          "blurb": "Seoul's shopping and cosmetics heart, with Lotte and Shinsegae department stores, Namdaemun Market and the Myeongdong street-food lanes. Hoehyeon (Line 4) and City Hall (Lines 1 & 2) are the closest stations.",
+          "picks": [
+            "hotel-gracery-seoul"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "euljiro-sewoon",
+          "name": "Euljiro & Sewoon",
+          "ko": "을지로·세운",
+          "best": "Long stays, families and anyone who wants laundry facilities in the room.",
+          "blurb": "A fast-changing design district in the old Sewoon electronics arcade between Myeongdong and Dongdaemun — Gwangjang Market and the Euljiro cafe/bar alleys are a short walk away. Euljiro 3-ga (Lines 2 & 3) is the hub.",
+          "picks": [
+            "hotel-the-botanik-sewoon-myeongdong"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "dongdaemun",
+          "name": "Dongdaemun",
+          "ko": "동대문",
+          "best": "Late-night shopping, DDP and easy three-line subway access.",
+          "blurb": "Night-shopping malls (Doota, Apm, Migliore), the Dongdaemun Design Plaza (DDP) and Gwangjang Market. Dongdaemun History & Culture Park Station (Lines 2, 4 & 5) links you to the rest of the city.",
+          "picks": [
+            "hotel-skypark-kingstown-dongdaemun"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "insadong",
+          "name": "Jongno & Insadong",
+          "ko": "종로·인사동",
+          "best": "Palace sightseeing, hanok villages and slow mornings in Insa-dong.",
+          "blurb": "Traditional teahouses, galleries and hanok lanes, with Gyeongbokgung Palace, Bukchon Hanok Village and Gwanghwamun Square within a 10-minute walk. Anguk Station (Line 3) is the nearest stop.",
+          "picks": [
+            "nine-tree-by-parnas-seoul-insadong"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "hongdae",
+          "name": "Hongdae & Mapo",
+          "ko": "홍대·마포",
+          "best": "Cafes and nightlife, and travellers using the airport railroad.",
+          "blurb": "Cafes, indie music, street performers and youth shopping around Hongik University, plus a direct AREX airport-rail link at Hongik Univ. Station (Line 2, AREX, Gyeongui-Jungang Line).",
+          "picks": [
+            "amanti-hotel-seoul"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "gangnam",
+          "name": "Gangnam & Yeoksam",
+          "ko": "강남·역삼",
+          "best": "Business trips, clinic visits and COEX meetings.",
+          "blurb": "Seoul's business and beauty-clinic district along Teheran-ro, with COEX and Seolleung's royal tombs nearby. Yeoksam Station (Line 2) and Seonjeongneung (Line 9) serve the area.",
+          "picks": [
+            "shilla-stay-gangnam-yeoksam"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "seoul-station",
+          "name": "Seoul Station & Namdaemun",
+          "ko": "서울역·남대문",
+          "best": "Late airport arrivals, early KTX departures and day trips.",
+          "blurb": "The gateway: Seoul Station connects AREX airport trains, KTX high-speed rail, GTX-A and Lines 1 & 4. Seoullo 7017 skywalk and Namsan are close by.",
+          "picks": [
+            "four-points-by-sheraton-seoul-station"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "itaewon",
+          "name": "Itaewon & Yongsan",
+          "ko": "이태원·용산",
+          "best": "Restaurants, nightlife and gallery-hopping.",
+          "blurb": "An international dining and bar district beside Hannam-dong's galleries (Leeum Museum of Art) and the Seoul Central Mosque, served by Itaewon Station (Line 6).",
+          "picks": [
+            "imperial-palace-boutique-hotel-itaewon"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        }
+      ],
+      "intro": "**Short answer:** for a first trip, stay in **Myeongdong** or **Jongno & Insadong** — shopping, street food and the palaces are walkable, and Lines 1–4 do the rest. For nightlife and cafés pick **Hongdae & Mapo**; for business or clinics pick **Gangnam & Yeoksam**; for late airport trains pick **Seoul Station**. Here is how the eight districts in this guide compare.",
+      "note": "Distances are walking distances from each hotel's listing data (December 2026). Subway line numbers follow the Seoul Metro map.",
+      "pickHeading": "Which area should you pick?",
+      "pickBullets": [
+        "**First time in Seoul:** Myeongdong or Jongno & Insadong — the classic sights are walkable and the subway is 3–5 minutes away.",
+        "**Arriving late or leaving early:** Seoul Station for the AREX airport train and KTX, or Dongdaemun for airport-bus arrivals.",
+        "**Longer stays & families:** Euljiro & Sewoon — every room has a washing machine, dryer and kitchen sink.",
+        "**Nightlife & cafés:** Hongdae & Mapo, or Itaewon for restaurants and the Hannam-dong galleries.",
+        "**Business & clinics:** Gangnam & Yeoksam on Teheran-ro."
+      ],
+      "heading": "The best areas to stay in Seoul (compared)"
+    },
+    "picks": {
+      "heading": "The 8 picks at a glance (all under $150)",
+      "intro": "Prices below are the **January–March 2027 weekday average**, taxes included. “Sampled range” shows the cheapest and priciest of the three dates we checked (Jan 13, Feb 10 and Mar 10, 2027). USD amounts are converted from Korean won at ₩{fx} per dollar (December 25, 2026).",
+      "note": "Rates change daily — use the booking links in each review for today's price.",
+      "detailHeading": "The 8 Seoul hotels in detail"
+    },
+    "budget": {
+      "heading": "Where to stay in Seoul by budget",
+      "tiers": [
+        {
+          "title": "Under $120",
+          "sub": "Four picks",
+          "slugs": [
+            "hotel-the-botanik-sewoon-myeongdong",
+            "imperial-palace-boutique-hotel-itaewon",
+            "hotel-skypark-kingstown-dongdaemun",
+            "amanti-hotel-seoul"
+          ],
+          "note": "Four picks under $120: Euljiro's apartment-style hotel, a renovated Itaewon boutique, a Dongdaemun 4-star 390 m from a three-line station and Hongdae's flat-priced Amanti."
+        },
+        {
+          "title": "$120–$135",
+          "sub": "Three picks",
+          "slugs": [
+            "hotel-gracery-seoul",
+            "shilla-stay-gangnam-yeoksam",
+            "four-points-by-sheraton-seoul-station"
+          ],
+          "note": "The mid band: a Myeongdong bathtub hotel, a Gangnam corporate 4-star and the Marriott-branded hotel linked to Seoul Station."
+        },
+        {
+          "title": "$140 and up",
+          "sub": "One pick",
+          "slugs": [
+            "nine-tree-by-parnas-seoul-insadong"
+          ],
+          "note": "Pay a little more to sleep beside the palaces in Insadong — the highest winter average in this guide at $140."
+        }
+      ]
+    },
+    "prices": {
+      "heading": "What Seoul hotels cost in winter (Jan–Mar 2027)",
+      "intro": "Across our eight Seoul picks, winter weekdays averaged about **{jan} in January**, **{feb} in February** and **{mar} in March**. January was the cheapest month by a wide margin and March 10 was the priciest — late-winter demand climbs as spring approaches (Nine Tree Insadong jumped from $101 to $163 and Four Points Seoul Station from $104 to $180). If your dates are flexible, January is the month to book. Two samples — Hotel Gracery's Feb 10 price and Hotel The Botanik's Mar 10 price — come from the hotel's Trip.com detail page (“lowest with free cancellation”) because they were not shown in list results.",
+      "bookingTipsHeading": "Booking tips before you pay",
+      "bookingTips": [
+        "Compare Agoda and Trip.com for the same date: both list these hotels, and the cheaper site flips from hotel to hotel.",
+        "Mid-January is the cheapest sample month almost everywhere; March 10 jumped 30–50% higher for most hotels in this guide.",
+        "Rates include taxes and service fees on the screens we read, but breakfast is often not included.",
+        "Check whether a room type is 'assigned at check-in' — these cheaper rates cannot be changed on arrival.",
+        "Seoul's subway is the fastest way around; every hotel here is within a 10-minute walk of a station."
+      ]
+    },
+    "gettingAround": {
+      "heading": "Getting around Seoul",
+      "text": "Seoul's subway is fast, cheap and English-signed on every line — a T-money card (convenience stores) or a contactless card taps you through for about ₩1,400–₩1,550 a ride. Incheon Airport (ICN) is linked to Seoul Station by the AREX express train (about 43 minutes) and to Hongik Univ. (Hongdae) by the all-stop AREX; Gimpo Airport (GMP) is on Lines 5 and 9. Every hotel in this guide is within a 9-minute walk of a station.",
+      "list": []
+    },
+    "whenToGo": null,
+    "highlights": null,
+    "quickFacts": null,
+    "howPicked": {
+      "heading": "How we picked (and what we don't do)",
+      "intro": "We don't accept free stays or paid placements — no hotel pays to be on this list. Here's the method behind every pick:",
+      "items": [
+        {
+          "b": "Winter rates, sampled.",
+          "t": "For each hotel we recorded weekday nightly prices on January 13, February 10 and March 10, 2027 (checked in December 2026, taxes included) and averaged them. USD figures use ₩{fx} per $1 (December 25, 2026) and are rounded."
+        },
+        {
+          "b": "Subway walk times from map data.",
+          "t": "Every pick is within about a 9-minute walk of a subway station — and we print the metres and minutes."
+        },
+        {
+          "b": "Guest feedback, read critically.",
+          "t": "Guest scores and review counts come from Trip.com (December 2026). Every review names the weak points, from renovation noise to compact rooms."
+        },
+        {
+          "b": "Area by area.",
+          "t": "We compare eight neighbourhoods so you can choose a base before you choose a hotel."
+        }
+      ],
+      "outro": "The word “tested” in the title means each stay was checked against live listings, guest reviews, map distances and real 2027 winter rates — not that we slept in all eight beds. When we haven't stayed somewhere ourselves, we don't pretend we have."
+    },
+    "faqHeading": "Seoul hotel FAQ",
+    "faqs": [
+      {
+        "q": "Is $150 a night enough for a good hotel in Seoul?",
+        "a": "Yes. All eight hotels in this guide average between $115 and $140 a night for January–March weekdays — including a 4-star near Myeongdong (Hotel Gracery Seoul, $131) and a Gangnam 4-star (Shilla Stay Yeoksam, $133). The cheapest pick, Hotel The Botanik Sewoon, was $85 on the January and February samples."
+      },
+      {
+        "q": "Which area of Seoul is best for first-time visitors?",
+        "a": "Myeongdong and Jongno & Insadong. Myeongdong puts Namdaemun Market, the Myeongdong shopping street and Hoehyeon/City Hall stations on foot; Insadong puts Gyeongbokgung, Bukchon Hanok Village and Anguk Station within a 5–10 minute walk."
+      },
+      {
+        "q": "Where should I stay to be near the airport train or KTX?",
+        "a": "Seoul Station. Four Points by Sheraton Seoul Station is linked to the station by underground passage — AREX airport trains, KTX high-speed rail and subway Lines 1 and 4 without going outside."
+      },
+      {
+        "q": "Which Seoul hotel is best for longer stays or families?",
+        "a": "Hotel The Botanik Sewoon at Euljiro 3-ga — every room has a washing machine, dryer, kitchen sink and air dresser, and the average winter rate is $115."
+      },
+      {
+        "q": "What is the cheapest month to stay in Seoul?",
+        "a": "In our samples, January was cheapest: the eight picks averaged about $107 a night on January 13, against $115 on February 10 and $155 on March 10."
+      },
+      {
+        "q": "Should I book on Agoda or Trip.com?",
+        "a": "Compare both. The two sites draw from different room allotments and promotions, so the cheaper option changes by date and hotel. Every hotel review in this guide links to both — open them in two tabs and book whichever is lower."
+      }
+    ]
+  },
+  "cityGuide": {
+    "intro": "Seoul's hotel prices move with the seasons: January is the quiet, cheap month, February carries a post-Lunar New Year bump, and March climbs as cherry-blossom season approaches. The eight hotels below are spread across the districts international visitors use most, each within a 10-minute walk of a subway station, with a 2027 January–March weekday average between ₩153,000 and ₩186,000 (about $115–$140).",
+    "areas": [
+      {
+        "slug": "myeongdong",
+        "name": "Myeongdong",
+        "hotel_slug": "hotel-gracery-seoul",
+        "blurb": "Seoul's shopping and cosmetics heart, with Lotte and Shinsegae department stores, Namdaemun Market and the Myeongdong street-food lanes. Hoehyeon (Line 4) and City Hall (Lines 1 & 2) are the closest stations.",
+        "best_for": "First-timers who want shopping, street food and the airport bus on foot."
+      },
+      {
+        "slug": "euljiro-sewoon",
+        "name": "Euljiro & Sewoon",
+        "hotel_slug": "hotel-the-botanik-sewoon-myeongdong",
+        "blurb": "A fast-changing design district in the old Sewoon electronics arcade between Myeongdong and Dongdaemun — Gwangjang Market and the Euljiro cafe/bar alleys are a short walk away. Euljiro 3-ga (Lines 2 & 3) is the hub.",
+        "best_for": "Long stays, families and anyone who wants laundry facilities in the room."
+      },
+      {
+        "slug": "dongdaemun",
+        "name": "Dongdaemun",
+        "hotel_slug": "hotel-skypark-kingstown-dongdaemun",
+        "blurb": "Night-shopping malls (Doota, Apm, Migliore), the Dongdaemun Design Plaza (DDP) and Gwangjang Market. Dongdaemun History & Culture Park Station (Lines 2, 4 & 5) links you to the rest of the city.",
+        "best_for": "Late-night shopping, DDP and easy three-line subway access."
+      },
+      {
+        "slug": "insadong",
+        "name": "Jongno & Insadong",
+        "hotel_slug": "nine-tree-by-parnas-seoul-insadong",
+        "blurb": "Traditional teahouses, galleries and hanok lanes, with Gyeongbokgung Palace, Bukchon Hanok Village and Gwanghwamun Square within a 10-minute walk. Anguk Station (Line 3) is the nearest stop.",
+        "best_for": "Palace sightseeing, hanok villages and slow mornings in Insa-dong."
+      },
+      {
+        "slug": "hongdae",
+        "name": "Hongdae & Mapo",
+        "hotel_slug": "amanti-hotel-seoul",
+        "blurb": "Cafes, indie music, street performers and youth shopping around Hongik University, plus a direct AREX airport-rail link at Hongik Univ. Station (Line 2, AREX, Gyeongui-Jungang Line).",
+        "best_for": "Cafes and nightlife, and travellers using the airport railroad."
+      },
+      {
+        "slug": "gangnam",
+        "name": "Gangnam & Yeoksam",
+        "hotel_slug": "shilla-stay-gangnam-yeoksam",
+        "blurb": "Seoul's business and beauty-clinic district along Teheran-ro, with COEX and Seolleung's royal tombs nearby. Yeoksam Station (Line 2) and Seonjeongneung (Line 9) serve the area.",
+        "best_for": "Business trips, clinic visits and COEX meetings."
+      },
+      {
+        "slug": "seoul-station",
+        "name": "Seoul Station & Namdaemun",
+        "hotel_slug": "four-points-by-sheraton-seoul-station",
+        "blurb": "The gateway: Seoul Station connects AREX airport trains, KTX high-speed rail, GTX-A and Lines 1 & 4. Seoullo 7017 skywalk and Namsan are close by.",
+        "best_for": "Late airport arrivals, early KTX departures and day trips."
+      },
+      {
+        "slug": "itaewon",
+        "name": "Itaewon & Yongsan",
+        "hotel_slug": "imperial-palace-boutique-hotel-itaewon",
+        "blurb": "An international dining and bar district beside Hannam-dong's galleries (Leeum Museum of Art) and the Seoul Central Mosque, served by Itaewon Station (Line 6).",
+        "best_for": "Restaurants, nightlife and gallery-hopping."
+      }
+    ],
+    "gettingAround": null,
+    "whenToGo": null,
+    "tips": [
+      "Compare Agoda and Trip.com for the same date: both list these hotels, and the cheaper site flips from hotel to hotel.",
+      "Mid-January is the cheapest sample month almost everywhere; March 10 jumped 30–50% higher for most hotels in this guide.",
+      "Rates include taxes and service fees on the screens we read, but breakfast is often not included.",
+      "Check whether a room type is 'assigned at check-in' — these cheaper rates cannot be changed on arrival.",
+      "Seoul's subway is the fastest way around; every hotel here is within a 10-minute walk of a station."
+    ],
+    "quickFacts": null,
+    "whyGo": null,
+    "priceBasis": "All three sample prices are the lowest available room for 1 night / 2 adults, taxes and service fees included, read from Trip.com's public pages (kr.trip.com, Korean won) on 2026-12-26. Most dates come from the Trip.com Seoul hotel-list price (kr.trip.com/hotels/list?city=274 ...); two dates (Hotel Gracery Seoul Feb 10, Hotel The Botanik Sewoon Mar 10) were not shown in list results and were read from the hotel's Trip.com detail page ('lowest with free cancellation'). Rates change daily and by room type; treat them as a winter baseline, not a quote."
+  },
+  "source": "city-hotels/seoul/hotels.json"
+}

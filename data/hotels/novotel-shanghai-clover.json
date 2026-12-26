@@ -20,7 +20,8 @@
     "station": "Kangxin Highway",
     "lines": "Line 11",
     "distance": "510 m",
-    "walk": "8 min"
+    "walk": "8 min",
+    "kind": "metro"
   },
   "checkin": "14:00",
   "checkout": "12:00",
@@ -134,13 +135,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Shanghai Disneyland's Enchanted Storybook Castle under a bright blue sky",
-    "caption": "Illustrative stock photo of Shanghai Disneyland (not the hotel itself).",
-    "photographer": "Paloma Lian",
-    "photographer_url": "https://www.pexels.com/@paloma-lian-420899116/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/enchanted-castle-at-shanghai-disneyland-on-a-bright-day-34402837/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Exterior of Novotel Shanghai Clover, a modern hotel block with 'NOVOTEL' signage facing a wide road",
+    "caption": "Novotel Shanghai Clover — exterior of the hotel with NOVOTEL signage (hotel-supplied photo via Trip.com).",
+    "credit": "Novotel Shanghai Clover / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/1mc0512000ccgswhp266C.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-5256400/novotel-shanghai-clover/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "Shanghai Disney Resort",
+  "address_local": "上海浦东新区秀浦路3188弄1号楼"
 }

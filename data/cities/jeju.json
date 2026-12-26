@@ -1,0 +1,416 @@
+{
+  "slug": "jeju",
+  "order": 3,
+  "name": "Jeju",
+  "name_local": "제주",
+  "country": "South Korea",
+  "countryCode": "KR",
+  "timezone": "Asia/Seoul",
+  "timezoneLabel": "Korea Standard Time (KST)",
+  "addressLang": "ko",
+  "addressLabel": "Address",
+  "currency": "KRW",
+  "transitLabel": "Transit",
+  "transitFactLabel": "Nearest bus / airport",
+  "cardBlurb": "An island with no subway: sea-view balconies, sunrise craters and airport-close stays — 8 picks from $40.",
+  "cardTagline": "Eight areas around the island · from $40",
+  "heroImage": "images/hero-jeju.jpg",
+  "heroPhoto": {
+    "alt": "Seongsan Ilchulbong volcanic peak rising over a black-sand beach and calm turquoise sea on Jeju Island, South Korea",
+    "caption": "Illustrative photo of Seongsan Ilchulbong on Jeju Island (Pexels).",
+    "photographer": "현우 조",
+    "photographer_url": "https://www.pexels.com/@494689951/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/scenic-view-of-seongsan-ilchulbong-on-jeju-island-29134982/"
+  },
+  "pillarSlug": "where-to-stay-in-jeju-on-a-budget",
+  "pillar": {
+    "title": "Where to Stay in Jeju on a Budget (2027): 8 Best Hotels From $37",
+    "metaDescription": "Where to stay in Jeju on a budget (2027): 8 areas — Jeju City, Hamdeok, Seongsan, Aewol, Jungmun and Seogwipo — and 8 winter-checked hotels from $40 to $109 a night, with airport drive times and honest downsides.",
+    "kicker": "Jeju · Budget hotel guide · 2027",
+    "h1": "Where to Stay in Jeju on a Budget (2027): Best Areas & 8 Tested Picks From $40",
+    "dek": "Eight hotels around an island with no subway — Jeju City, Hamdeok, Seongsan, Aewol, Jungmun and Seogwipo — with airport drive times, winter prices from $40 and the room catches to check first.",
+    "lead": [
+      "Jeju is South Korea's honeymoon island: a volcanic coastline of black-rock beaches and waterfall cliffs within an hour of Jeju International Airport. Most visitors split a stay between Jeju City (airport, duty-free, Dongmun Market and the Tapdong seafront), the east (Hamdeok's turquoise bay and Seongsan Ilchulbong's sunrise crater), the west (Aewol's café coast and Hyeopjae) and the south (Jungmun's resort complex and Seogwipo's Olle Market).",
+      "We compared eight hotels across the island's main visitor areas — from old Jeju City and the airport strip to Hamdeok, Seongsan, Aewol, Jungmun and Seogwipo — using real winter prices: the average of weekday samples on January 13, February 10 and March 10, 2027, taxes included. All eight average between {min} and {max} a night. Because Jeju has no trains or subway, each review also shows the nearest bus stop and the drive time from Jeju International Airport."
+    ],
+    "quickAnswers": [
+      {
+        "label": "Best overall",
+        "slug": "hotel-whistlelark-jeju",
+        "note": "Old Jeju City seafront: Tapdong Plaza 140 m, Dongmun Market 670 m, airport 10–15 min by car."
+      },
+      {
+        "label": "Cheapest of the eight",
+        "slug": "hamdeok-beach-stay-jeju",
+        "note": "560 m from Hamdeok Beach from around $37–$43 a night."
+      },
+      {
+        "label": "Best for early flights",
+        "slug": "lotte-city-hotel-jeju-airport",
+        "note": "1.8 km from the terminal, Lotte Duty Free in the same building."
+      },
+      {
+        "label": "Best for sunrise & Udo",
+        "slug": "co-op-city-hotel-seongsan",
+        "note": "1.3 km from Seongsan Ilchulbong and 20 minutes from the Udo ferry."
+      },
+      {
+        "label": "Best for couples",
+        "slug": "dyne-oceano-hotel",
+        "note": "Heated rooftop infinity pool and a spa tub in every room on the Aewol coast."
+      },
+      {
+        "label": "Best value in the resort district",
+        "slug": "bloom-jeju-hotel",
+        "note": "Inside the Jungmun Tourist Complex from $52, 590 m from Saekdal Beach."
+      }
+    ],
+    "quickFacts": [
+      {
+        "k": "Airport",
+        "v": "Jeju International Airport (CJU) — 10–15 min from downtown Jeju City; 50–70 min to Seogwipo/Jungmun; 1 h 20–1 h 40 to Seongsan."
+      },
+      {
+        "k": "No trains or subway",
+        "v": "There are no trains or subways on Jeju — use the airport limousine 600 (south), coastal buses 201/202, express bus 101, taxis or a rental car."
+      },
+      {
+        "k": "Best value season",
+        "v": "January–March is low season: hotel rates drop far below summer, cherry blossoms and canola flowers arrive in late March, and winter sunsets over the west coast are spectacular."
+      },
+      {
+        "k": "Typical price",
+        "v": "Our 8 picks average ₩53,000–₩146,000 per weekday night (about $40–$110) for January–March 2027."
+      }
+    ],
+    "areas": {
+      "columns": "simple",
+      "rows": [
+        {
+          "slug": "hotel-whistlelark-jeju",
+          "name": "Tapdong & Dongmun Market (Jeju City old town)",
+          "ko": "탑동·동문시장",
+          "best": "First-timers and food travellers.",
+          "blurb": "Seafront promenade, Black Pork Street, Dongmun Market, Arario Museum.",
+          "picks": [
+            "hotel-whistlelark-jeju"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "jeju-bolton-hotel",
+          "name": "Yeondong & Nohyeong (new downtown)",
+          "ko": "연동·노형",
+          "best": "Shoppers and short city breaks.",
+          "blurb": "Duty-free shops, Nuwemaru Street restaurants, late-night cafés — 10 minutes from the airport.",
+          "picks": [
+            "jeju-bolton-hotel"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "lotte-city-hotel-jeju-airport",
+          "name": "Airport & Doryeong-ro",
+          "ko": "공항·도령로",
+          "best": "Early flights and late arrivals.",
+          "blurb": "Walkable to the terminal; Lotte Duty Free in the same building.",
+          "picks": [
+            "lotte-city-hotel-jeju-airport"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "hamdeok-beach-stay-jeju",
+          "name": "Hamdeok Beach (east)",
+          "ko": "함덕",
+          "best": "Beach-first budget stays.",
+          "blurb": "Turquoise bay, black sand and the Seoubong trail — 30 min from the airport.",
+          "picks": [
+            "hamdeok-beach-stay-jeju"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "co-op-city-hotel-seongsan",
+          "name": "Seongsan & Udo (east)",
+          "ko": "성산·우도",
+          "best": "Sunrise hikes and east-coast road trips.",
+          "blurb": "Sunrise at Seongsan Ilchulbong and the ferry to Udo.",
+          "picks": [
+            "co-op-city-hotel-seongsan"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "dyne-oceano-hotel",
+          "name": "Aewol (west)",
+          "ko": "애월",
+          "best": "Ocean-view staycations.",
+          "blurb": "Ocean-road cafés, galleries and sunset views.",
+          "picks": [
+            "dyne-oceano-hotel"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "bloom-jeju-hotel",
+          "name": "Jungmun Tourist Complex (south)",
+          "ko": "중문관광단지",
+          "best": "Families and resort-style days.",
+          "blurb": "Resort district: Saekdal Beach, Teddy Bear Museum, Cheonjeyeon Falls.",
+          "picks": [
+            "bloom-jeju-hotel"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "hotel-bridge-seogwipo",
+          "name": "Seogwipo Old Town (south)",
+          "ko": "서귀포 구도심",
+          "best": "Market food and coastal walks.",
+          "blurb": "Olle Market, Lee Jungseop Street, Jeongbang and Cheonjiyeon waterfalls.",
+          "picks": [
+            "hotel-bridge-seogwipo"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        }
+      ],
+      "intro": "**Short answer:** Jeju is not one neighbourhood but a ring around a volcano — where you stay decides how much driving you do. First-timers and food travellers should base in **Tapdong & Dongmun Market** or **Yeondong** in Jeju City; beach-first trips belong at **Hamdeok** or **Jungmun**; sunrise hikers should sleep in **Seongsan**; and ocean-view staycations fit **Aewol** or **Seogwipo Old Town**. Here is how the eight areas compare.",
+      "note": "Distances and drive times come from each hotel's listing data (December 2026). Jeju has no subway — use buses 101/201/202, the 600 airport limousine, taxis or a rental car.",
+      "pickHeading": "Which area should you pick?",
+      "pickBullets": [
+        "**First timers & food:** Tapdong & Dongmun Market — seafront walk, Black Pork Street and Dongmun Market on foot, 10–15 minutes from the airport.",
+        "**Early flight or late arrival:** Jeju Airport & Doryeong-ro, or Yeondong & Nohyeong — 5–10 minutes from the terminal.",
+        "**Beach-first trip:** Hamdeok Beach in the east, 25–30 minutes from the airport.",
+        "**Sunrise hike & Udo:** Seongsan — 1.3 km from Seongsan Ilchulbong and 20 minutes from the ferry.",
+        "**Ocean-view staycation:** Aewol on the west coast (20–25 minutes by car) or Jungmun in the south (50–60 minutes).",
+        "**Resort district or Olle Market:** Jungmun Tourist Complex, or Seogwipo Old Town for Olle Market and the waterfalls."
+      ],
+      "heading": "The best areas to stay in Jeju (compared)"
+    },
+    "picks": {
+      "heading": "The 8 picks at a glance (all under $115)",
+      "intro": "Prices below are the **January–March 2027 weekday average**, taxes included. “Sampled range” shows the cheapest and priciest of the three dates we checked (Jan 13, Feb 10 and Mar 10, 2027). USD amounts are converted from Korean won at ₩{fx} per dollar (December 25, 2026).",
+      "note": "Rates change daily — use the booking links in each review for today's price.",
+      "detailHeading": "The 8 Jeju hotels in detail"
+    },
+    "budget": {
+      "heading": "Where to stay in Jeju by budget",
+      "tiers": [
+        {
+          "title": "Under $50",
+          "sub": "Three picks",
+          "slugs": [
+            "hamdeok-beach-stay-jeju",
+            "hotel-bridge-seogwipo",
+            "co-op-city-hotel-seongsan"
+          ],
+          "note": "Three picks under $50: a beach stay at Hamdeok, ocean-view rooms in Seogwipo and the sunrise base at Seongsan."
+        },
+        {
+          "title": "$50–$90",
+          "sub": "Three picks",
+          "slugs": [
+            "bloom-jeju-hotel",
+            "hotel-whistlelark-jeju",
+            "dyne-oceano-hotel"
+          ],
+          "note": "The middle band: Jungmun's resort-district value, old-town sea views in Jeju City and the Aewol spa-tub hotel with a heated infinity pool."
+        },
+        {
+          "title": "$90 and up",
+          "sub": "Two picks",
+          "slugs": [
+            "jeju-bolton-hotel",
+            "lotte-city-hotel-jeju-airport"
+          ],
+          "note": "Pay for newness and convenience: a 2025-opened 4-star opposite Shilla Duty Free and the closest 4-star to the airport terminal."
+        }
+      ]
+    },
+    "prices": {
+      "heading": "What Jeju hotels cost in winter (Jan–Mar 2027)",
+      "intro": "Across our eight Jeju picks, winter weekdays averaged about **{jan} in January**, **{feb} in February** and **{mar} in March**. February 10 came out priciest — right after the Lunar New Year holiday — while January and March were almost level. Lotte City Hotel Jeju Airport was the priciest pick on all three dates ($100–$126) and Hamdeok Beach Stay the cheapest in January ($37).",
+      "bookingTipsHeading": "Money tips before you pay",
+      "bookingTips": [
+        "Book a weekday (Mon–Thu) for the lowest rates — all sample prices are Wednesday nights.",
+        "Breakfast is rarely included: Jeju hotel buffets run ₩19,000–₩43,000 per person; a convenience store or local bakery is much cheaper.",
+        "Outdoor pools at city hotels are seasonal; check pool-closure dates (e.g. Bloom Jeju) before booking for a winter pool.",
+        "Duty-free shoppers should stay in Yeondong/Yeondong 4-gil (Bolton) or Doryeong-ro (Lotte City) to walk to the shops.",
+        "If you stay in Seongsan or Hamdeok, plan around the 201/202 coastal buses or rent a car — taxis across the island are expensive."
+      ]
+    },
+    "gettingAround": {
+      "heading": "Getting around Jeju",
+      "text": "There are no trains or subway lines in Jeju. From CJU: the 600 airport limousine runs to Jungmun and Seogwipo (50–70 min); buses 201/202 hug the east and west coasts; the 101 express links Jeju City with Seongsan. Within Jeju City, a taxi to either the airport, Yeondong or Tapdong is 5–15 minutes. For the west coast (Aewol, Hyeopjae) and Seongsan, a rental car is far more convenient.",
+      "list": []
+    },
+    "whenToGo": {
+      "heading": "When to go & what winter is like",
+      "text": "December–March is cool and quiet with the lowest hotel rates of the year. Winter brings clear skies, dramatic sunsets and empty beaches; January–February can be windy and cold (0–10°C), so a heated pool or in-room spa tub (Dyne Oceano) is worth paying for. Canola flower fields bloom in March; summer (July–August) is peak season with prices 1.5–2× higher."
+    },
+    "highlights": null,
+    "howPicked": {
+      "heading": "How we picked (and what we don't do)",
+      "intro": "We don't accept free stays or paid placements — no hotel pays to be on this list. Here's the method behind every pick:",
+      "items": [
+        {
+          "b": "Winter rates, sampled.",
+          "t": "For each hotel we recorded weekday nightly prices on January 13, February 10 and March 10, 2027 (checked in December 2026, taxes included) and averaged them. USD figures use ₩{fx} per $1 (December 25, 2026) and are rounded."
+        },
+        {
+          "b": "Airport drive times from map data.",
+          "t": "Jeju has no subway, so each hotel shows its nearest bus stop, the distance from Jeju International Airport and the drive time — from 5–10 minutes near the terminal to 70–90 minutes in Seongsan."
+        },
+        {
+          "b": "Guest feedback, read critically.",
+          "t": "Guest scores and review counts come from Trip.com (December 2026). Every review names the weak points, from seasonal pools to thin walls."
+        },
+        {
+          "b": "Area by area.",
+          "t": "We compare eight areas around the island so you can choose a base before you choose a hotel."
+        }
+      ],
+      "outro": "The word “tested” in the title means each stay was checked against live listings, guest reviews, map distances and real 2027 winter rates — not that we slept in all eight beds. When we haven't stayed somewhere ourselves, we don't pretend we have."
+    },
+    "faqHeading": "Jeju hotel FAQ",
+    "faqs": [
+      {
+        "q": "Is $120 a night enough for a good hotel in Jeju?",
+        "a": "Yes. All eight hotels in this guide average between $40 and $109 a night for January–March weekdays — including a sea-view 4-star in Jeju City (Hotel Whistlelark Jeju, $65) and the closest 4-star to the airport (Lotte City Hotel Jeju Airport, $109)."
+      },
+      {
+        "q": "Where should I stay in Jeju without a car?",
+        "a": "Jeju City — Tapdong & Dongmun Market, Yeondong or the airport strip — where eateries, duty-free shops and the airport are close and buses run frequently. Elsewhere, the 600 airport limousine reaches Jungmun and Seogwipo and buses 201/202 hug the coasts; a rental car is far more convenient for Aewol, Hyeopjae and Seongsan."
+      },
+      {
+        "q": "Which area is best for a beach trip?",
+        "a": "Hamdeok Beach (turquoise bay, 25–30 minutes from the airport) or Jungmun's Saekdal Beach in the south — both are walkable from our picks."
+      },
+      {
+        "q": "What is the cheapest month to stay in Jeju?",
+        "a": "In our samples, January was cheapest: the eight picks averaged about $63 a night on January 13, against $70 on February 10 and $64 on March 10."
+      },
+      {
+        "q": "Which Jeju hotel has a pool in winter?",
+        "a": "Dyne Oceano Hotel has a heated rooftop infinity pool. City hotels' outdoor pools are seasonal and closed in mid-winter (Hotel Whistlelark Jeju's rooftop pool, for example), so check pool-closure dates before booking a winter pool stay."
+      },
+      {
+        "q": "Should I book on Agoda or Trip.com?",
+        "a": "Compare both. The two sites draw from different room allotments and promotions, so the cheaper option changes by date and hotel. Every hotel review in this guide links to both — open them in two tabs and book whichever is lower."
+      }
+    ]
+  },
+  "cityGuide": {
+    "intro": "Jeju is South Korea's honeymoon island: a volcanic coastline of black-rock beaches and waterfall cliffs within an hour of Jeju International Airport. Most visitors split a stay between Jeju City (airport, duty-free, Dongmun Market and the Tapdong seafront), the east (Hamdeok's turquoise bay and Seongsan Ilchulbong's sunrise crater), the west (Aewol's café coast and Hyeopjae) and the south (Jungmun's resort complex and Seogwipo's Olle Market).",
+    "areas": [
+      {
+        "name": "Tapdong & Dongmun Market (Jeju City old town)",
+        "korean": "탑동·동문시장",
+        "vibe": "Seafront promenade, Black Pork Street, Dongmun Market, Arario Museum.",
+        "best_for": "First-timers and food travellers.",
+        "hotels": [
+          "hotel-whistlelark-jeju"
+        ]
+      },
+      {
+        "name": "Yeondong & Nohyeong (new downtown)",
+        "korean": "연동·노형",
+        "vibe": "Duty-free shops, Nuwemaru Street restaurants, late-night cafés — 10 minutes from the airport.",
+        "best_for": "Shoppers and short city breaks.",
+        "hotels": [
+          "jeju-bolton-hotel"
+        ]
+      },
+      {
+        "name": "Airport & Doryeong-ro",
+        "korean": "공항·도령로",
+        "vibe": "Walkable to the terminal; Lotte Duty Free in the same building.",
+        "best_for": "Early flights and late arrivals.",
+        "hotels": [
+          "lotte-city-hotel-jeju-airport"
+        ]
+      },
+      {
+        "name": "Hamdeok Beach (east)",
+        "korean": "함덕",
+        "vibe": "Turquoise bay, black sand and the Seoubong trail — 30 min from the airport.",
+        "best_for": "Beach-first budget stays.",
+        "hotels": [
+          "hamdeok-beach-stay-jeju"
+        ]
+      },
+      {
+        "name": "Seongsan & Udo (east)",
+        "korean": "성산·우도",
+        "vibe": "Sunrise at Seongsan Ilchulbong and the ferry to Udo.",
+        "best_for": "Sunrise hikes and east-coast road trips.",
+        "hotels": [
+          "co-op-city-hotel-seongsan"
+        ]
+      },
+      {
+        "name": "Aewol (west)",
+        "korean": "애월",
+        "vibe": "Ocean-road cafés, galleries and sunset views.",
+        "best_for": "Ocean-view staycations.",
+        "hotels": [
+          "dyne-oceano-hotel"
+        ]
+      },
+      {
+        "name": "Jungmun Tourist Complex (south)",
+        "korean": "중문관광단지",
+        "vibe": "Resort district: Saekdal Beach, Teddy Bear Museum, Cheonjeyeon Falls.",
+        "best_for": "Families and resort-style days.",
+        "hotels": [
+          "bloom-jeju-hotel"
+        ]
+      },
+      {
+        "name": "Seogwipo Old Town (south)",
+        "korean": "서귀포 구도심",
+        "vibe": "Olle Market, Lee Jungseop Street, Jeongbang and Cheonjiyeon waterfalls.",
+        "best_for": "Market food and coastal walks.",
+        "hotels": [
+          "hotel-bridge-seogwipo"
+        ]
+      }
+    ],
+    "gettingAround": "There are no trains or subway lines in Jeju. From CJU: the 600 airport limousine runs to Jungmun and Seogwipo (50–70 min); buses 201/202 hug the east and west coasts; the 101 express links Jeju City with Seongsan. Within Jeju City, a taxi to either the airport, Yeondong or Tapdong is 5–15 minutes. For the west coast (Aewol, Hyeopjae) and Seongsan, a rental car is far more convenient.",
+    "whenToGo": "December–March is cool and quiet with the lowest hotel rates of the year. Winter brings clear skies, dramatic sunsets and empty beaches; January–February can be windy and cold (0–10°C), so a heated pool or in-room spa tub (Dyne Oceano) is worth paying for. Canola flower fields bloom in March; summer (July–August) is peak season with prices 1.5–2× higher.",
+    "tips": [
+      "Book a weekday (Mon–Thu) for the lowest rates — all sample prices are Wednesday nights.",
+      "Breakfast is rarely included: Jeju hotel buffets run ₩19,000–₩43,000 per person; a convenience store or local bakery is much cheaper.",
+      "Outdoor pools at city hotels are seasonal; check pool-closure dates (e.g. Bloom Jeju) before booking for a winter pool.",
+      "Duty-free shoppers should stay in Yeondong/Yeondong 4-gil (Bolton) or Doryeong-ro (Lotte City) to walk to the shops.",
+      "If you stay in Seongsan or Hamdeok, plan around the 201/202 coastal buses or rent a car — taxis across the island are expensive."
+    ],
+    "quickFacts": {
+      "airport": "Jeju International Airport (CJU) — 10–15 min from downtown Jeju City; 50–70 min to Seogwipo/Jungmun; 1 h 20–1 h 40 to Seongsan.",
+      "no_trains": "There are no trains or subways on Jeju — use the airport limousine 600 (south), coastal buses 201/202, express bus 101, taxis or a rental car.",
+      "best_season_for_value": "January–March is low season: hotel rates drop far below summer, cherry blossoms and canola flowers arrive in late March, and winter sunsets over the west coast are spectacular.",
+      "typical_price": "Our 8 picks average ₩53,000–₩146,000 per weekday night (about $40–$110) for January–March 2027."
+    },
+    "whyGo": null,
+    "priceBasis": ""
+  },
+  "source": "city-hotels/jeju/hotels.json"
+}

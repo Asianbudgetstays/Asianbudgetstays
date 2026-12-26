@@ -1,0 +1,175 @@
+{
+  "rank": 3,
+  "slug": "hotel-skypark-kingstown-dongdaemun",
+  "name": "Hotel Skypark Kingstown Dongdaemun",
+  "short_name": "Skypark Kingstown Dongdaemun",
+  "agoda_name": "Hotel Skypark Kingstown Dongdaemun",
+  "trip_hotel_id": 5242733,
+  "trip_slug": "hotel-skypark-kingstown-dongdaemun",
+  "agoda_hid": "1242580",
+  "area": "Dongdaemun",
+  "area_slug": "dongdaemun",
+  "address": "20 Jangchungdan-ro 13-gil, Jung-gu, Seoul, 04563, South Korea",
+  "coords": [
+    37.568933,
+    127.0074
+  ],
+  "star": 4,
+  "metro": {
+    "station": "Dongdaemun History & Culture Park",
+    "lines": "Lines 2, 4 & 5",
+    "distance": "390 m",
+    "walk": "5 min",
+    "alt": [
+      {
+        "station": "Dongdaemun",
+        "lines": "Lines 1 & 4",
+        "distance": "450 m",
+        "walk": "6 min"
+      }
+    ],
+    "kind": "metro"
+  },
+  "checkin": "15:00",
+  "checkout": "12:00",
+  "score": 9.1,
+  "reviews": 3163,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 136630
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 140977
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 195280
+    }
+  ],
+  "nearby": [
+    {
+      "name": "SPAREX Jjimjilbang (Good Morning City)",
+      "dist": "230 m"
+    },
+    {
+      "name": "Heunginjimun Gate (Dongdaemun)",
+      "dist": "310 m"
+    },
+    {
+      "name": "Dongdaemun Design Plaza (DDP)",
+      "dist": "320 m"
+    },
+    {
+      "name": "Dongdaemun History & Culture Park Station",
+      "dist": "390 m"
+    },
+    {
+      "name": "Seoul City Wall (Hanyangdoseong)",
+      "dist": "420 m"
+    },
+    {
+      "name": "Apm Place Shopping Centre",
+      "dist": "420 m"
+    },
+    {
+      "name": "Gwangjang Market",
+      "dist": "700 m"
+    },
+    {
+      "name": "Chungmu Arts Center",
+      "dist": "740 m"
+    },
+    {
+      "name": "Insa-dong",
+      "dist": "1.9 km"
+    }
+  ],
+  "page_title": "Hotel Skypark Kingstown Dongdaemun Review (2027): $118 Shopping-District Base Next to DDP",
+  "meta_description": "Hotel Skypark Kingstown Dongdaemun: 390 m from Dongdaemun History & Culture Park Station, 320 m from DDP. Jan–Mar avg ₩157,629 ($118). Pros, cons, communal kitchens, tips.",
+  "h1": "Hotel Skypark Kingstown Dongdaemun Review: A $118 Base Next to DDP and the Dongdaemun Malls",
+  "dek": "A 4-star workhorse beside Dongdaemun's malls and the DDP, with communal kitchens on every floor and a convenience store in the lobby.",
+  "kicker": "Dongdaemun · Best for late-night shopping and airport-bus arrivals",
+  "best_for": "Travellers who want to shop Dongdaemun's malls after dark and still be 5 minutes from a three-line subway station — plus a kitchen on every floor.",
+  "verdict": "Hotel Skypark Kingstown Dongdaemun is the most practical 4-star in the Dongdaemun cluster: 390 m from Dongdaemun History & Culture Park Station (Lines 2, 4 and 5), 320 m from the DDP, and ringed by malls that stay open until dawn. It scores 9.1 from 3,163 reviews, with location at 9.3 and cleanliness at 9.3. At about ₩157,600 ($118) for Jan–Mar weekdays it undercuts Myeongdong by a noticeable margin. The trade-off is a big, busy hotel: some guests complain about cleanliness and long check-in queues, and March rates jump to ₩195,280.",
+  "highlights": [
+    "Dongdaemun History & Culture Park Station (Lines 2, 4 & 5) is 390 m away — a 5-minute walk.",
+    "DDP is 320 m and Heunginjimun Gate 310 m; Gwangjang Market is 700 m for a food-court dinner.",
+    "A communal kitchen (microwave, sink, water) on every floor, a CU convenience store in the lobby and a gym.",
+    "Free international check-in kiosks speed up arrival; private check-in/out is available.",
+    "Free downtown shuttle bus (Thu–Sun) to Myeongdong, Sinchon, Yeouido and Gimpo outlet for hotel guests."
+  ],
+  "rooms": [
+    "Rooms run from Standard Double/Twin to Family rooms and suites; some have city views and balconies or terraces. Rooms are on the larger side for this price bracket and fit multiple large suitcases.",
+    "Rooms have modern air conditioning, free Wi-Fi, a flat-screen TV and a private bathroom. The hotel holds a Seoul Metropolitan Government 'bed bug free facility' certification (CESCO).",
+    "Breakfast is a buffet (07:00–10:00) with Western, Chinese and Asian dishes; a convenience store in the building covers late-night snacks."
+  ],
+  "downsides": [
+    "It is a large, busy hotel — reviews mention check-in queues and occasional cleanliness misses (68 lower-score reviews).",
+    "Dongdaemun is a 25–30 minute walk from Myeongdong; you will use the subway (Line 2 or 4) for the rest of central Seoul.",
+    "March prices climb to ₩195,280 — if you can travel in January or February the same room is about ₩137,000–141,000."
+  ],
+  "who_for": [
+    "Shoppers who want the Dongdaemun malls and DDP on the doorstep.",
+    "Travellers arriving on the airport bus who want a straightforward, well-rated 4-star.",
+    "Families who value a communal kitchen on the floor."
+  ],
+  "who_not": [
+    "Travellers who want to step out into Myeongdong or Insadong.",
+    "Anyone who dislikes big, busy hotels with high turnover."
+  ],
+  "faq": [
+    {
+      "q": "How far is Hotel Skypark Kingstown Dongdaemun from the subway?",
+      "a": "Dongdaemun History & Culture Park Station (Lines 2, 4 and 5) is about 390 m — a 5-minute walk. Dongdaemun Station (Lines 1 and 4) is 450 m."
+    },
+    {
+      "q": "Is there a kitchen at Hotel Skypark Kingstown Dongdaemun?",
+      "a": "Yes. Each floor has a communal kitchenette with a microwave, sink and drinking water, and there is a CU convenience store in the lobby."
+    },
+    {
+      "q": "How much does a night cost in January–March 2027?",
+      "a": "Our three weekday samples average ₩157,629 (about $118): ₩136,630 on Jan 13, ₩140,977 on Feb 10 and ₩195,280 on Mar 10, taxes and fees included for 2 adults."
+    },
+    {
+      "q": "Does the hotel run a shuttle bus?",
+      "a": "Yes — a free downtown shuttle for guests operates Thursday to Sunday to Myeongdong, Sinchon, Yeouido and the Gimpo Hyundai Premium Outlet; check the timetable at the desk."
+    }
+  ],
+  "card_blurb": "4-star Dongdaemun base: DDP 320 m, three subway lines in 5 minutes, kitchen on every floor.",
+  "tags": [
+    "dongdaemun",
+    "ddp",
+    "shopping",
+    "gwangkjang market",
+    "kitchen",
+    "shuttle",
+    "4-star"
+  ],
+  "pillar_blurb": "Dongdaemun's practical 4-star: 390 m from a three-line station, DDP 320 m, communal kitchens, about $118 a night in winter.",
+  "pinterest": {
+    "title": "Hotel Skypark Kingstown Dongdaemun: $118 Stay 5 Min From DDP & Three Subway Lines",
+    "description": "The practical 4-star in Dongdaemun: Dongdaemun History & Culture Park Station 390 m, DDP 320 m, Gwangjang Market 700 m, a kitchen on every floor. See Jan–Mar 2027 price samples, downsides and guest review summary in this full Seoul hotel review. #SeoulHotels #Dongdaemun #SeoulBudget #SeoulTravel",
+    "board": "Seoul Budget Hotels",
+    "angle": "Dongdaemun shopping + 4-star value"
+  },
+  "price_krw": 157629,
+  "city": "seoul",
+  "area_short": "Dongdaemun",
+  "address_local": "서울특별시 중구 장충단로13길 20",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Hotel Skypark Kingstown Dongdaemun at dusk beside the illuminated Heunginjimun Gate, Seoul",
+    "caption": "Hotel Skypark Kingstown Dongdaemun beside the illuminated Heunginjimun Gate (hotel-supplied photo via Trip.com).",
+    "credit": "Hotel Skypark Kingstown Dongdaemun / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/0221c12000l14x49t5890.jpg",
+    "page_url": "https://www.trip.com/hotels/seoul-hotel-detail-5242733/hotel-skypark-kingstown-dongdaemun/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  }
+}

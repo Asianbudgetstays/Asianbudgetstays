@@ -1,6 +1,6 @@
-# Pinterest 핀 세트 — Shanghai (2027)
+# Pinterest 핀 세트 — Asia Budget Stays (5개 도시, 2027)
 
-생성일: 2026-12-26 · 총 핀 11개 (필라 1 + 호텔 10) · 사이트: Asia Budget Stays
+생성일: 2026-12-26 · 총 핀 47개 (도시 필라 5 + 호텔 42) · 사이트: Asia Budget Stays
 
 - 데이터 파일: `pinterest-pins.json` (제목·설명·보드·URL·이미지 경로·글자수)
 - 핀 이미지: `images/pins/*.jpg` — 1000×1500px(2:3) 세로형, 바로 업로드 가능
@@ -14,6 +14,14 @@
 - **Shanghai Boutique & River View Hotels** — 핀 1개
 - **Shanghai Airport & Layover Hotels** — 핀 1개
 - **Shanghai Disney Travel & Hotels** — 핀 1개
+- **Seoul Travel Guide – Budget Hotels** — 핀 1개
+- **Seoul Budget Hotels** — 핀 8개
+- **Jeju Travel Guide – Budget Hotels** — 핀 1개
+- **Jeju Budget Hotels** — 핀 8개
+- **Busan Travel Guide – Budget Hotels** — 핀 1개
+- **Busan Budget Hotels** — 핀 8개
+- **Singapore Travel Guide – Budget Hotels** — 핀 1개
+- **Singapore Budget Hotels** — 핀 8개
 
 ## 핀 목록 한눈에 보기
 
@@ -30,14 +38,50 @@
 | 9 | hotel-08-jianguo-hidden-hotel-lujiazui | Shanghai Budget Hotels | Jianguo HIDDEN Hotel Lujiazui Review: New-Build Shanghai 4-Star From $73 | 72자 | 376자 |
 | 10 | hotel-09-the-yard-boutique-hotel | Shanghai Airport & Layover Hotels | The Yard Boutique Hotel Shanghai Review: $53 Stay Near Hongqiao Airport | 71자 | 356자 |
 | 11 | hotel-10-novotel-shanghai-clover | Shanghai Disney Travel & Hotels | Novotel Shanghai Clover Review: 5-Star Stay Near Shanghai Disneyland From $101 | 78자 | 380자 |
+| 12 | pillar-seoul-where-to-stay | Seoul Travel Guide – Budget Hotels | Where to Stay in Seoul on a Budget (2027): 8 Best Hotels From $115 | 66자 | 349자 |
+| 13 | hotel-seoul-01-hotel-gracery-seoul | Seoul Budget Hotels | Hotel Gracery Seoul: $131 Myeongdong Stay With a Japanese-Style Bathtub | 71자 | 381자 |
+| 14 | hotel-seoul-02-hotel-the-botanik-sewoon-myeongdong | Seoul Budget Hotels | Hotel The Botanik Sewoon Myeongdong: $115 Euljiro Rooms With a Washing Machine | 78자 | 312자 |
+| 15 | hotel-seoul-03-hotel-skypark-kingstown-dongdaemun | Seoul Budget Hotels | Hotel Skypark Kingstown Dongdaemun: $118 Stay 5 Min From DDP & Three Subway Lines | 81자 | 296자 |
+| 16 | hotel-seoul-04-nine-tree-by-parnas-seoul-insadong | Seoul Budget Hotels | Nine Tree by Parnas Seoul Insadong: $140 Stay 300 m From Anguk Station | 70자 | 323자 |
+| 17 | hotel-seoul-05-amanti-hotel-seoul | Seoul Budget Hotels | Amanti Hotel Seoul: Quiet $119 Hongdae 4-Star With Flat Winter Rates | 68자 | 305자 |
+| 18 | hotel-seoul-06-shilla-stay-gangnam-yeoksam | Seoul Budget Hotels | Shilla Stay Gangnam Yeoksam: $133 Clean 4-Star in Seoul's Business District | 75자 | 294자 |
+| 19 | hotel-seoul-07-four-points-by-sheraton-seoul-station | Seoul Budget Hotels | Four Points by Sheraton Seoul Station: $133 Hotel Connected to the Airport Train | 80자 | 314자 |
+| 20 | hotel-seoul-08-imperial-palace-boutique-hotel-itaewon | Seoul Budget Hotels | Imperial Palace Boutique Hotel Itaewon: $117 Stay 5 Min From Itaewon Station | 76자 | 296자 |
+| 21 | pillar-jeju-where-to-stay | Jeju Travel Guide – Budget Hotels | Where to Stay in Jeju on a Budget (2027): 8 Best Hotels From $40 | 64자 | 377자 |
+| 22 | hotel-jeju-01-hotel-whistlelark-jeju | Jeju Budget Hotels | Hotel Whistlelark Jeju: $65 Sea-View Stay by Tapdong & Dongmun Market | 69자 | 388자 |
+| 23 | hotel-jeju-02-jeju-bolton-hotel | Jeju Budget Hotels | Jeju Bolton Hotel: $91 New Stay Opposite Shilla Duty Free, 10 Min From Airport | 78자 | 391자 |
+| 24 | hotel-jeju-03-lotte-city-hotel-jeju-airport | Jeju Budget Hotels | Lotte City Hotel Jeju Airport: $109 Runway-View Stay 5 Min From the Terminal | 76자 | 381자 |
+| 25 | hotel-jeju-04-hamdeok-beach-stay-jeju | Jeju Budget Hotels | Hamdeok Beach Stay Jeju: $40 Ocean-View Stay 560 m From Hamdeok Beach | 69자 | 398자 |
+| 26 | hotel-jeju-05-co-op-city-hotel-seongsan | Jeju Budget Hotels | Co-op City Hotel Seongsan: $43 Sunrise Stay 1.3 km From Seongsan Ilchulbong | 75자 | 369자 |
+| 27 | hotel-jeju-06-dyne-oceano-hotel | Jeju Budget Hotels | Dyne Oceano Hotel Aewol: $85 Ocean-View Room With a Heated Infinity Pool | 72자 | 381자 |
+| 28 | hotel-jeju-07-bloom-jeju-hotel | Jeju Budget Hotels | Bloom Jeju Hotel: $52 Jungmun Stay Sharing a 5-Star Pool Next Door | 66자 | 397자 |
+| 29 | hotel-jeju-08-hotel-bridge-seogwipo | Jeju Budget Hotels | Hotel Bridge Seogwipo: $40 Ocean-View Stay 430 m From Olle Market | 65자 | 388자 |
+| 30 | pillar-busan-where-to-stay | Busan Travel Guide – Budget Hotels | Where to Stay in Busan on a Budget (2027): 8 Best Hotels From $54 | 65자 | 328자 |
+| 31 | hotel-busan-01-best-western-haeundae-hotel | Busan Budget Hotels | Best Western Haeundae Hotel, Busan: ₩79,909 a Night by Haeundae Beach | 69자 | 305자 |
+| 32 | hotel-busan-02-shilla-stay-busan-haeundae | Busan Budget Hotels | Shilla Stay Busan Haeundae: Rooftop Pool 4-Star by the Beach (from ₩150,800) | 76자 | 259자 |
+| 33 | hotel-busan-03-gwanganli-hotel-1 | Busan Budget Hotels | Gwanganli Hotel 1, Busan: Wake Up to Gwangalli Bridge for ₩72,000 | 65자 | 282자 |
+| 34 | hotel-busan-04-kent-hotel-gwangalli-by-kensington | Busan Budget Hotels | Kent Hotel Gwangalli, Busan: Beachfront 4-Star With Gwangan Bridge Views | 72자 | 294자 |
+| 35 | hotel-busan-05-arban-hotel | Busan Budget Hotels | Arban Hotel, Seomyeon Busan: Big 4-Star Rooms From ₩85,185 | 58자 | 265자 |
+| 36 | hotel-busan-06-sota-suite-busan-seomyeon | Busan Budget Hotels | SOTA SUITE Busan Seomyeon: New 2025 Apartment Hotel From ₩88,508 | 64자 | 263자 |
+| 37 | hotel-busan-07-ramada-encore-by-wyndham-busan-station | Busan Budget Hotels | Ramada Encore Busan Station: 4-Star Hotel 100 m From KTX (from ₩111,667) | 72자 | 281자 |
+| 38 | hotel-busan-08-lavalse-hotel | Busan Budget Hotels | Lavalse Hotel Busan: Harbour-View 4-Star in Yeongdo From ₩101,304 | 65자 | 268자 |
+| 39 | pillar-singapore-where-to-stay | Singapore Travel Guide – Budget Hotels | Where to Stay in Singapore on a Budget (2027): 8 Best Hotels From $132 | 70자 | 383자 |
+| 40 | hotel-singapore-01-hotel-waterloo-singapore | Singapore Budget Hotels | Hotel Waterloo Singapore: New $181 Smart Hotel Near Bras Basah MRT | 66자 | 352자 |
+| 41 | hotel-singapore-02-kinn-studios | Singapore Budget Hotels | KINN Studios Singapore: A $132 Boutique Stay on Keong Saik Road | 63자 | 355자 |
+| 42 | hotel-singapore-03-paradox-singapore | Singapore Budget Hotels | Paradox Singapore: A $200 Clarke Quay 5-Star 2 Minutes From the MRT | 67자 | 337자 |
+| 43 | hotel-singapore-04-yotel-singapore-orchard-road | Singapore Budget Hotels | Yotel Singapore Orchard Road: $165 Orchard 4-Star With a Rooftop Pool | 69자 | 348자 |
+| 44 | hotel-singapore-05-holiday-inn-singapore-little-india | Singapore Budget Hotels | Holiday Inn Singapore Little India: New 4-Star With a Pool From $207 | 68자 | 320자 |
+| 45 | hotel-singapore-06-travelodge-harbourfront | Singapore Budget Hotels | Travelodge Harbourfront Singapore: $156 Base for Sentosa With a Pool | 68자 | 355자 |
+| 46 | hotel-singapore-07-carlton-hotel-singapore | Singapore Budget Hotels | Carlton Hotel Singapore: Renovated 5-Star From $225 Near City Hall MRT | 70자 | 345자 |
+| 47 | hotel-singapore-08-holiday-inn-express-singapore-katong | Singapore Budget Hotels | Holiday Inn Express Singapore Katong: $168 East Coast Hotel With Free Breakfast | 79자 | 346자 |
 
 ## 운영 가이드 (짧게)
 
-1. **계정·보드 먼저:** Pinterest 비즈니스 계정으로 전환 → 위 보드 5개를 만듭니다. 보드 설명에 "Where to stay in Shanghai on a budget, 2027 prices, metro walk times" 같은 키워드 문장을 넣어 주세요.
-2. **업로드 순서:** 1~2주차에 핀 1(필라 글) → 핀 2~6(호텔 1~5번) → 3~4주차에 나머지. 하루 1~2개, 주 3~5개가 안전합니다.
-3. **링크는 반드시 내 블로그 글:** 핀에 아고다·트립닷컴 제휴 링크를 직접 넣지 말고, 위 `url`(내 글)만 연결합니다. (Pinterest는 리다이렉트·단축 URL을 차단할 수 있고, 제휴 링크는 글 본문을 거쳐야 추적이 깔끔합니다.)
-4. **제목·설명은 그대로 붙여넣기:** 제목은 100자, 설명은 500자 이내로 검증된 값입니다. 설명 끝의 해시태그는 그대로 둬도 됩니다.
-5. **핀 3개 이상 돌리기:** 반응이 좋은 글은 같은 URL로 다른 이미지·문구(가격형 "From $50", 비교형 "Agoda vs Trip.com")를 만들어 추가 핀을 올리면 좋습니다. 첫 2주는 1글 1핀으로 시작해도 됩니다.
+1. **계정·보드 먼저:** Pinterest 비즈니스 계정으로 전환 → 위 보드를 만듭니다. 보드 설명에 "Where to stay in Shanghai on a budget, 2027 prices, metro walk times" 같은 키워드 문장을 넣어 주세요.
+2. **업로드 순서:** 도시별로 필라 핀 1개 → 호텔 핀 순서로, 하루 1~2개·주 3~5개가 안전합니다.
+3. **링크는 반드시 내 블로그 글:** 핀에 아고다·트립닷컴 제휴 링크를 직접 넣지 말고, 위 `url`(내 글)만 연결합니다.
+4. **제목·설명은 그대로 붙여넣기:** 제목은 100자, 설명은 500자 이내로 검증된 값입니다.
+5. **핀 3개 이상 돌리기:** 반응이 좋은 글은 같은 URL로 다른 이미지·문구를 만들어 추가 핀을 올리면 좋습니다.
 6. **리치 핀(Rich Pins):** 도메인 인증 후 켜면 글 제목·설명이 자동으로 핀에 붙습니다. (GitHub Pages 도메인 `Asianbudgetstays.github.io` 인증 필요)
 7. **글자수 확인:** 수정할 때는 `python3 tools/build.py`를 다시 실행하세요. 100자·500자를 넘으면 빌드가 에러로 멈춥니다.
 
@@ -152,4 +196,364 @@
 - 설명(380/500자):
 
 > Going to Shanghai Disneyland on a budget? Novotel Shanghai Clover is a 5-star hotel about 15 minutes by car from the park, with free airport and Disney shuttles, an outdoor pool and big twin rooms — from about $101 a night in winter. See the shuttle booking caveat, winter room tip and booking links in this full review. #ShanghaiDisney #ShanghaiHotels #DisneyTravel #FamilyTravel
+
+### 12. pillar-seoul-where-to-stay — Where to Stay in Seoul on a Budget (2027): 8 Best Hotels From $115
+
+- 보드: **Seoul Travel Guide – Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-seoul-on-a-budget.html`
+- 이미지: `images/pins/pillar-seoul-where-to-stay.jpg` (1000×1500)
+- 제목(66/100자): `Where to Stay in Seoul on a Budget (2027): 8 Best Hotels From $115`
+- 설명(349/500자):
+
+> Planning a budget trip to Seoul? Compare 8 districts — Myeongdong, Insadong, Hongdae, Gangnam, Seoul Station, Itaewon and more — plus 8 researched hotels from $115 to $140 a night. Subway walk times, check-in times, honest downsides and Jan–Mar 2027 weekday prices. Save this Seoul hotel guide before you book! #SeoulTravel #SeoulHotels #SeoulBudget
+
+### 13. hotel-seoul-01-hotel-gracery-seoul — Hotel Gracery Seoul: $131 Myeongdong Stay With a Japanese-Style Bathtub
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hotel-gracery-seoul.html`
+- 이미지: `images/pins/hotel-seoul-01-hotel-gracery-seoul.jpg` (1000×1500)
+- 제목(71/100자): `Hotel Gracery Seoul: $131 Myeongdong Stay With a Japanese-Style Bathtub`
+- 설명(381/500자):
+
+> Looking for a reliable hotel between Myeongdong and Seoul Station? Hotel Gracery Seoul puts Hoehyeon Station 350 m from the door, Namdaemun Market 270 m and Myeongdong Shopping Street a 10-minute walk. See the 2027 winter price samples, room sizes, renovation-noise warning and what 1,909 guests actually said in this full review. #SeoulHotels #Myeongdong #SeoulBudget #SeoulTravel
+
+### 14. hotel-seoul-02-hotel-the-botanik-sewoon-myeongdong — Hotel The Botanik Sewoon Myeongdong: $115 Euljiro Rooms With a Washing Machine
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hotel-the-botanik-sewoon-myeongdong.html`
+- 이미지: `images/pins/hotel-seoul-02-hotel-the-botanik-sewoon-myeongdong.jpg` (1000×1500)
+- 제목(78/100자): `Hotel The Botanik Sewoon Myeongdong: $115 Euljiro Rooms With a Washing Machine`
+- 설명(312/500자):
+
+> A 2024-built hotel in Euljiro where every room has a washing machine, dryer, air dresser and kitchen sink. Euljiro 3-ga Station 320 m, Gwangjang Market 550 m. See Jan–Mar 2027 prices, the A/B tower catch, and what 3,036 guests said in this full Seoul hotel review. #SeoulHotels #Euljiro #SeoulBudget #SeoulTravel
+
+### 15. hotel-seoul-03-hotel-skypark-kingstown-dongdaemun — Hotel Skypark Kingstown Dongdaemun: $118 Stay 5 Min From DDP & Three Subway Lines
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hotel-skypark-kingstown-dongdaemun.html`
+- 이미지: `images/pins/hotel-seoul-03-hotel-skypark-kingstown-dongdaemun.jpg` (1000×1500)
+- 제목(81/100자): `Hotel Skypark Kingstown Dongdaemun: $118 Stay 5 Min From DDP & Three Subway Lines`
+- 설명(296/500자):
+
+> The practical 4-star in Dongdaemun: Dongdaemun History & Culture Park Station 390 m, DDP 320 m, Gwangjang Market 700 m, a kitchen on every floor. See Jan–Mar 2027 price samples, downsides and guest review summary in this full Seoul hotel review. #SeoulHotels #Dongdaemun #SeoulBudget #SeoulTravel
+
+### 16. hotel-seoul-04-nine-tree-by-parnas-seoul-insadong — Nine Tree by Parnas Seoul Insadong: $140 Stay 300 m From Anguk Station
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/nine-tree-by-parnas-seoul-insadong.html`
+- 이미지: `images/pins/hotel-seoul-04-nine-tree-by-parnas-seoul-insadong.jpg` (1000×1500)
+- 제목(70/100자): `Nine Tree by Parnas Seoul Insadong: $140 Stay 300 m From Anguk Station`
+- 설명(323/500자):
+
+> The best-located hotel for Seoul's palaces and hanok lanes: Anguk Station 300 m, Insa-dong 420 m, Gyeongbokgung Palace and Bukchon Hanok Village 780 m. See Jan–Mar 2027 price samples (from $102 in January), guest review summary and room tips in this full Seoul hotel review. #SeoulHotels #Insadong #SeoulBudget #SeoulTravel
+
+### 17. hotel-seoul-05-amanti-hotel-seoul — Amanti Hotel Seoul: Quiet $119 Hongdae 4-Star With Flat Winter Rates
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/amanti-hotel-seoul.html`
+- 이미지: `images/pins/hotel-seoul-05-amanti-hotel-seoul.jpg` (1000×1500)
+- 제목(68/100자): `Amanti Hotel Seoul: Quiet $119 Hongdae 4-Star With Flat Winter Rates`
+- 설명(305/500자):
+
+> A quiet 4-star on the edge of Hongdae: 680 m from Hongik Univ. Station, Hongdae Shopping Street 480 m, fitness centre and seasonal outdoor pool. Winter prices barely move — see the three sample dates and what 595 guests said in this full Seoul hotel review. #SeoulHotels #Hongdae #SeoulBudget #SeoulTravel
+
+### 18. hotel-seoul-06-shilla-stay-gangnam-yeoksam — Shilla Stay Gangnam Yeoksam: $133 Clean 4-Star in Seoul's Business District
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/shilla-stay-gangnam-yeoksam.html`
+- 이미지: `images/pins/hotel-seoul-06-shilla-stay-gangnam-yeoksam.jpg` (1000×1500)
+- 제목(75/100자): `Shilla Stay Gangnam Yeoksam: $133 Clean 4-Star in Seoul's Business District`
+- 설명(294/500자):
+
+> A 306-room Shilla Stay 8 minutes from Yeoksam Station and 3 minutes from Teheran-ro — 9.3 cleanliness, gym, airport luggage service. See Jan–Mar 2027 price samples, the soundproofing catch and what 667 guests said in this full Seoul hotel review. #SeoulHotels #Gangnam #SeoulBudget #SeoulTravel
+
+### 19. hotel-seoul-07-four-points-by-sheraton-seoul-station — Four Points by Sheraton Seoul Station: $133 Hotel Connected to the Airport Train
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/four-points-by-sheraton-seoul-station.html`
+- 이미지: `images/pins/hotel-seoul-07-four-points-by-sheraton-seoul-station.jpg` (1000×1500)
+- 제목(80/100자): `Four Points by Sheraton Seoul Station: $133 Hotel Connected to the Airport Train`
+- 설명(314/500자):
+
+> The 4-star hotel linked to Seoul Station by underground passage from Exit 12 — AREX airport railroad, KTX, GTX-A and Lines 1 & 4 without going outside. See Jan–Mar 2027 price samples, room-size warning and what 1,097 guests said in this full Seoul hotel review. #SeoulHotels #SeoulStation #SeoulBudget #SeoulTravel
+
+### 20. hotel-seoul-08-imperial-palace-boutique-hotel-itaewon — Imperial Palace Boutique Hotel Itaewon: $117 Stay 5 Min From Itaewon Station
+
+- 보드: **Seoul Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/imperial-palace-boutique-hotel-itaewon.html`
+- 이미지: `images/pins/hotel-seoul-08-imperial-palace-boutique-hotel-itaewon.jpg` (1000×1500)
+- 제목(76/100자): `Imperial Palace Boutique Hotel Itaewon: $117 Stay 5 Min From Itaewon Station`
+- 설명(296/500자):
+
+> A 128-room Itaewon boutique hotel renovated in 2025: Itaewon Station 340 m, Seoul Central Mosque 210 m, Leeum Museum of Art 320 m, capsule coffee machine in every room. See Jan–Mar 2027 price samples, soundproofing warning and guest review summary. #SeoulHotels #Itaewon #SeoulBudget #SeoulTravel
+
+### 21. pillar-jeju-where-to-stay — Where to Stay in Jeju on a Budget (2027): 8 Best Hotels From $40
+
+- 보드: **Jeju Travel Guide – Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-jeju-on-a-budget.html`
+- 이미지: `images/pins/pillar-jeju-where-to-stay.jpg` (1000×1500)
+- 제목(64/100자): `Where to Stay in Jeju on a Budget (2027): 8 Best Hotels From $40`
+- 설명(377/500자):
+
+> Planning a budget trip to Jeju Island? Compare 8 areas — Jeju City (Tapdong & Dongmun Market), Yeondong, the airport strip, Hamdeok Beach, Seongsan, Aewol, Jungmun and Seogwipo — plus 8 researched hotels from $40 to $109 a night. Airport drive times, winter prices, honest downsides and room tips. Save this Jeju hotel guide before you book! #JejuTravel #JejuHotels #JejuBudget
+
+### 22. hotel-jeju-01-hotel-whistlelark-jeju — Hotel Whistlelark Jeju: $65 Sea-View Stay by Tapdong & Dongmun Market
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hotel-whistlelark-jeju.html`
+- 이미지: `images/pins/hotel-jeju-01-hotel-whistlelark-jeju.jpg` (1000×1500)
+- 제목(69/100자): `Hotel Whistlelark Jeju: $65 Sea-View Stay by Tapdong & Dongmun Market`
+- 설명(388/500자):
+
+> Looking for a hotel near Dongmun Market in Jeju City? Hotel Whistlelark Jeju sits 140 m from Tapdong Plaza, 670 m from Dongmun Market and 3.4 km from the airport, with sea-view balconies and a rooftop pool. See Jan–Mar 2027 rates (avg ₩86,753 / $65), room types, guest pros and cons, and which view to book in this full hotel review. #JejuHotels #JejuCity #JejuBudget #JejuTravel #Tapdong
+
+### 23. hotel-jeju-02-jeju-bolton-hotel — Jeju Bolton Hotel: $91 New Stay Opposite Shilla Duty Free, 10 Min From Airport
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/jeju-bolton-hotel.html`
+- 이미지: `images/pins/hotel-jeju-02-jeju-bolton-hotel.jpg` (1000×1500)
+- 제목(78/100자): `Jeju Bolton Hotel: $91 New Stay Opposite Shilla Duty Free, 10 Min From Airport`
+- 설명(391/500자):
+
+> Planning a Jeju city break? Jeju Bolton Hotel is a 2025-opened 4-star tower directly opposite Shilla Duty Free, 270 m from Nuwemaru Street and 2.4 km from Jeju airport. See Jan–Mar 2027 weekday rates (avg ₩121,695 / $91), room types including ondol rooms to avoid, guest pros and cons, and booking links in this full hotel review. #JejuHotels #JejuCity #BoltonHotel #JejuShopping #JejuTravel
+
+### 24. hotel-jeju-03-lotte-city-hotel-jeju-airport — Lotte City Hotel Jeju Airport: $109 Runway-View Stay 5 Min From the Terminal
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/lotte-city-hotel-jeju-airport.html`
+- 이미지: `images/pins/hotel-jeju-03-lotte-city-hotel-jeju-airport.jpg` (1000×1500)
+- 제목(76/100자): `Lotte City Hotel Jeju Airport: $109 Runway-View Stay 5 Min From the Terminal`
+- 설명(381/500자):
+
+> Flying in late or out early? LOTTE CITY HOTEL JEJU AIRPORT sits 1.8 km from Jeju International Airport with a free shuttle, rooftop infinity pool (closed Nov–Mar) and Lotte Duty Free in the same building. See Jan–Mar 2027 rates (avg ₩145,713 / $109), room types, guest pros and cons, and booking links in this full hotel review. #JejuHotels #JejuAirport #JejuTravel #LotteCityHotel
+
+### 25. hotel-jeju-04-hamdeok-beach-stay-jeju — Hamdeok Beach Stay Jeju: $40 Ocean-View Stay 560 m From Hamdeok Beach
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hamdeok-beach-stay-jeju.html`
+- 이미지: `images/pins/hotel-jeju-04-hamdeok-beach-stay-jeju.jpg` (1000×1500)
+- 제목(69/100자): `Hamdeok Beach Stay Jeju: $40 Ocean-View Stay 560 m From Hamdeok Beach`
+- 설명(398/500자):
+
+> Want to sleep by Jeju's prettiest turquoise bay without paying resort prices? Hamdeok Beach Stay Jeju is 560 m from Hamdeok Beach and the Seoubong trail, with ocean-view balconies from about ₩49,000. See Jan–Mar 2027 rates (avg ₩53,400 / $40), room rules (ocean rooms max 2 guests), guest pros and cons, and booking links in this full hotel review. #JejuHotels #HamdeokBeach #JejuBudget #JejuTravel
+
+### 26. hotel-jeju-05-co-op-city-hotel-seongsan — Co-op City Hotel Seongsan: $43 Sunrise Stay 1.3 km From Seongsan Ilchulbong
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/co-op-city-hotel-seongsan.html`
+- 이미지: `images/pins/hotel-jeju-05-co-op-city-hotel-seongsan.jpg` (1000×1500)
+- 제목(75/100자): `Co-op City Hotel Seongsan: $43 Sunrise Stay 1.3 km From Seongsan Ilchulbong`
+- 설명(369/500자):
+
+> Chasing the sunrise at Seongsan Ilchulbong? Co-op City Hotel Seongsan puts you 1.3 km from the crater, a rooftop terrace facing it, and the Udo ferry 20 minutes away — for about ₩56,700 ($43) a night in Jan–Mar. See rates, room types, guest pros and cons, and booking links in this full hotel review. #JejuHotels #Seongsan #JejuTravel #JejuEastCoast #SeongsanIlchulbong
+
+### 27. hotel-jeju-06-dyne-oceano-hotel — Dyne Oceano Hotel Aewol: $85 Ocean-View Room With a Heated Infinity Pool
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/dyne-oceano-hotel.html`
+- 이미지: `images/pins/hotel-jeju-06-dyne-oceano-hotel.jpg` (1000×1500)
+- 제목(72/100자): `Dyne Oceano Hotel Aewol: $85 Ocean-View Room With a Heated Infinity Pool`
+- 설명(381/500자):
+
+> Looking for an ocean-view staycation in Aewol, Jeju? Dyne Oceano Hotel has a heated rooftop infinity pool, a whirlpool spa tub in every room and sea-view balconies just 20 minutes from the airport. See Jan–Mar 2027 rates (avg ₩113,193 / $85), room types, guest pros and cons, and booking links in this full hotel review. #JejuHotels #Aewol #JejuOceanView #JejuTravel #JejuWestCoast
+
+### 28. hotel-jeju-07-bloom-jeju-hotel — Bloom Jeju Hotel: $52 Jungmun Stay Sharing a 5-Star Pool Next Door
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/bloom-jeju-hotel.html`
+- 이미지: `images/pins/hotel-jeju-07-bloom-jeju-hotel.jpg` (1000×1500)
+- 제목(66/100자): `Bloom Jeju Hotel: $52 Jungmun Stay Sharing a 5-Star Pool Next Door`
+- 설명(397/500자):
+
+> Staying in Jungmun on a budget? Bloom Jeju Hotel is a 3-star hotel inside the Jungmun Tourist Complex that shares The Suites Hotel's outdoor pool, 590 m from Saekdal Beach and with the 600 airport bus at the door. See Jan–Mar 2027 rates (avg ₩68,731 / $52), pool closure dates to avoid, room types and booking links in this full hotel review. #JejuHotels #Jungmun #JejuBudget #Seogwipo #JejuTravel
+
+### 29. hotel-jeju-08-hotel-bridge-seogwipo — Hotel Bridge Seogwipo: $40 Ocean-View Stay 430 m From Olle Market
+
+- 보드: **Jeju Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hotel-bridge-seogwipo.html`
+- 이미지: `images/pins/hotel-jeju-08-hotel-bridge-seogwipo.jpg` (1000×1500)
+- 제목(65/100자): `Hotel Bridge Seogwipo: $40 Ocean-View Stay 430 m From Olle Market`
+- 설명(388/500자):
+
+> Exploring Seogwipo old town? Hotel Bridge Seogwipo puts Olle Market 430 m away, Jeongbang Waterfall 500 m away and Lee Jungseop Street 220 m away, with ocean-view balconies and a rooftop jacuzzi from about ₩53,000 ($40) a night. See Jan–Mar 2027 rates, room types, guest pros and cons, and booking links in this full hotel review. #JejuHotels #Seogwipo #JejuBudget #JejuTravel #OlleMarket
+
+### 30. pillar-busan-where-to-stay — Where to Stay in Busan on a Budget (2027): 8 Best Hotels From $54
+
+- 보드: **Busan Travel Guide – Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-busan-on-a-budget.html`
+- 이미지: `images/pins/pillar-busan-where-to-stay.jpg` (1000×1500)
+- 제목(65/100자): `Where to Stay in Busan on a Budget (2027): 8 Best Hotels From $54`
+- 설명(328/500자):
+
+> Planning a budget trip to Busan? Compare 5 districts — Haeundae Beach, Gwangalli Beach, Seomyeon, Busan Station and Nampo-dong — plus 8 researched hotels from $54 to $113 a night. Metro walk times, winter prices, honest downsides and room tips. Save this Busan hotel guide before you book! #BusanTravel #BusanHotels #BusanBudget
+
+### 31. hotel-busan-01-best-western-haeundae-hotel — Best Western Haeundae Hotel, Busan: ₩79,909 a Night by Haeundae Beach
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/best-western-haeundae-hotel.html`
+- 이미지: `images/pins/hotel-busan-01-best-western-haeundae-hotel.jpg` (1000×1500)
+- 제목(69/100자): `Best Western Haeundae Hotel, Busan: ₩79,909 a Night by Haeundae Beach`
+- 설명(305/500자):
+
+> Planning a budget trip to Busan? Best Western Haeundae Hotel puts Haeundae Beach 210 m from the door and Haeundae metro 6 minutes away. Winter weekday rates average ₩79,909 — here are the room types to book, the street-noise warning and what's nearby. #BusanHotels #HaeundaeBeach #BusanBudget #KoreaTravel
+
+### 32. hotel-busan-02-shilla-stay-busan-haeundae — Shilla Stay Busan Haeundae: Rooftop Pool 4-Star by the Beach (from ₩150,800)
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/shilla-stay-busan-haeundae.html`
+- 이미지: `images/pins/hotel-busan-02-shilla-stay-busan-haeundae.jpg` (1000×1500)
+- 제목(76/100자): `Shilla Stay Busan Haeundae: Rooftop Pool 4-Star by the Beach (from ₩150,800)`
+- 설명(259/500자):
+
+> Shilla Stay Busan Haeundae review: rooftop infinity pool, sea-view rooms and Haeundae Beach 210 m away. Winter weekday average ₩150,800 — see the sound-insulation warning, breakfast times and room types to book. #Haeundae #BusanHotels #BusanBeach #KoreaTravel
+
+### 33. hotel-busan-03-gwanganli-hotel-1 — Gwanganli Hotel 1, Busan: Wake Up to Gwangalli Bridge for ₩72,000
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/gwanganli-hotel-1.html`
+- 이미지: `images/pins/hotel-busan-03-gwanganli-hotel-1.jpg` (1000×1500)
+- 제목(65/100자): `Gwanganli Hotel 1, Busan: Wake Up to Gwangalli Bridge for ₩72,000`
+- 설명(282/500자):
+
+> Gwanganli Hotel 1 sits 140 m from Gwangalli Beach with ocean-view rooms looking straight at Gwangan Bridge. Winter weekday rates average ₩72,127. Know which rooms are capsules (female-only), the 16:00 check-in and what breakfast includes. #Busan #Gwangalli #BusanHotels #KoreaTravel
+
+### 34. hotel-busan-04-kent-hotel-gwangalli-by-kensington — Kent Hotel Gwangalli, Busan: Beachfront 4-Star With Gwangan Bridge Views
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/kent-hotel-gwangalli-by-kensington.html`
+- 이미지: `images/pins/hotel-busan-04-kent-hotel-gwangalli-by-kensington.jpg` (1000×1500)
+- 제목(72/100자): `Kent Hotel Gwangalli, Busan: Beachfront 4-Star With Gwangan Bridge Views`
+- 설명(294/500자):
+
+> Kent Hotel Gwangalli by Kensington sits right across from Gwangalli Beach (140 m) with ocean-view rooms and a rooftop lounge facing Gwangan Bridge. Winter weekday average ₩106,787 — room types with the view, breakfast info and the noise warning here. #Busan #Gwangalli #BusanHotels #KoreaTravel
+
+### 35. hotel-busan-05-arban-hotel — Arban Hotel, Seomyeon Busan: Big 4-Star Rooms From ₩85,185
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/arban-hotel.html`
+- 이미지: `images/pins/hotel-busan-05-arban-hotel.jpg` (1000×1500)
+- 제목(58/100자): `Arban Hotel, Seomyeon Busan: Big 4-Star Rooms From ₩85,185`
+- 설명(265/500자):
+
+> Arban Hotel in Seomyeon: 6 minutes from Lines 1 & 2, Lotte mall 270 m, rooms with bathtubs and a 13th-floor lobby. Winter weekday average ₩85,185 — which room types have windows, the soundproofing caveat and what's nearby. #Busan #Seomyeon #BusanHotels #KoreaTravel
+
+### 36. hotel-busan-06-sota-suite-busan-seomyeon — SOTA SUITE Busan Seomyeon: New 2025 Apartment Hotel From ₩88,508
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/sota-suite-busan-seomyeon.html`
+- 이미지: `images/pins/hotel-busan-06-sota-suite-busan-seomyeon.jpg` (1000×1500)
+- 제목(64/100자): `SOTA SUITE Busan Seomyeon: New 2025 Apartment Hotel From ₩88,508`
+- 설명(263/500자):
+
+> SOTA SUITE Busan Seomyeon opened in 2025 with apartment-style rooms (kitchenette, washing machine, balcony) and a free laundry room. Winter weekday average ₩88,508 — kiosk check-in tips, the lift wait, and what to bring. #Busan #Seomyeon #BusanHotels #KoreaTravel
+
+### 37. hotel-busan-07-ramada-encore-by-wyndham-busan-station — Ramada Encore Busan Station: 4-Star Hotel 100 m From KTX (from ₩111,667)
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/ramada-encore-by-wyndham-busan-station.html`
+- 이미지: `images/pins/hotel-busan-07-ramada-encore-by-wyndham-busan-station.jpg` (1000×1500)
+- 제목(72/100자): `Ramada Encore Busan Station: 4-Star Hotel 100 m From KTX (from ₩111,667)`
+- 설명(281/500자):
+
+> Staying near Busan Station? Ramada Encore by Wyndham Busan Station is 100 m from the KTX and Line 1, with a rooftop restaurant and harbour views from high floors. Winter weekday average ₩111,667 — small-room warning and check-in rules inside. #Busan #BusanStation #KTX #BusanHotels
+
+### 38. hotel-busan-08-lavalse-hotel — Lavalse Hotel Busan: Harbour-View 4-Star in Yeongdo From ₩101,304
+
+- 보드: **Busan Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/lavalse-hotel.html`
+- 이미지: `images/pins/hotel-busan-08-lavalse-hotel.jpg` (1000×1500)
+- 제목(65/100자): `Lavalse Hotel Busan: Harbour-View 4-Star in Yeongdo From ₩101,304`
+- 설명(268/500자):
+
+> Lavalse Hotel on Yeongdo looks across Busan's harbour and bridges, with a rooftop sky lounge and Jagalchi Market a short walk away. Winter weekday average ₩101,304 — ocean-view room types, the ₩150,000 deposit and the noise warning. #Busan #Nampo #Yeongdo #BusanHotels
+
+### 39. pillar-singapore-where-to-stay — Where to Stay in Singapore on a Budget (2027): 8 Best Hotels From $132
+
+- 보드: **Singapore Travel Guide – Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-singapore-on-a-budget.html`
+- 이미지: `images/pins/pillar-singapore-where-to-stay.jpg` (1000×1500)
+- 제목(70/100자): `Where to Stay in Singapore on a Budget (2027): 8 Best Hotels From $132`
+- 설명(383/500자):
+
+> Planning a budget trip to Singapore? Compare 8 districts — Bugis & Bras Basah, Chinatown, Clarke Quay, Orchard Road, Little India, HarbourFront, Marina Bay and Katong — plus 8 researched hotels from $132 to $225 a night. MRT walk times, winter prices, honest downsides and room tips. Save this Singapore hotel guide before you book! #SingaporeTravel #SingaporeHotels #SingaporeBudget
+
+### 40. hotel-singapore-01-hotel-waterloo-singapore — Hotel Waterloo Singapore: New $181 Smart Hotel Near Bras Basah MRT
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hotel-waterloo-singapore.html`
+- 이미지: `images/pins/hotel-singapore-01-hotel-waterloo-singapore.jpg` (1000×1500)
+- 제목(66/100자): `Hotel Waterloo Singapore: New $181 Smart Hotel Near Bras Basah MRT`
+- 설명(352/500자):
+
+> A brand-new 4-star in Singapore opened in 2026: 260 m from Bras Basah MRT, Fort Canning Park 490 m, a rooftop pool and an AI assistant in every room. Winter rates average $181 (Jan–Mar weekdays) — see room sizes, what guests complained about (15 m² rooms!) and who it suits in this full review. #SingaporeHotels #SingaporeBudget #Bugis #SingaporeTravel
+
+### 41. hotel-singapore-02-kinn-studios — KINN Studios Singapore: A $132 Boutique Stay on Keong Saik Road
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/kinn-studios.html`
+- 이미지: `images/pins/hotel-singapore-02-kinn-studios.jpg` (1000×1500)
+- 제목(63/100자): `KINN Studios Singapore: A $132 Boutique Stay on Keong Saik Road`
+- 설명(355/500자):
+
+> Singapore's best-reviewed budget boutique: KINN Studios has 23 rooms on Keong Saik Road, 290 m from Maxwell MRT and a short walk to Chinatown and Maxwell Food Centre. Winter rates average $132 — but the cheapest rooms have no window! See room types, guest scores and booking tips in this review. #SingaporeHotels #Chinatown #SingaporeBudget #BoutiqueHotel
+
+### 42. hotel-singapore-03-paradox-singapore — Paradox Singapore: A $200 Clarke Quay 5-Star 2 Minutes From the MRT
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/paradox-singapore.html`
+- 이미지: `images/pins/hotel-singapore-03-paradox-singapore.jpg` (1000×1500)
+- 제목(67/100자): `Paradox Singapore: A $200 Clarke Quay 5-Star 2 Minutes From the MRT`
+- 설명(337/500자):
+
+> A 5-star on the Singapore River with 30 m² rooms, a big pool with a water slide and Clarke Quay MRT 100 m away — for around $200 a night in Jan–Mar. See which rooms to book, the SGD 100 deposit, what guests complain about (dated parts) and how it compares in this full review. #SingaporeHotels #ClarkeQuay #SingaporeTravel #LuxuryForLess
+
+### 43. hotel-singapore-04-yotel-singapore-orchard-road — Yotel Singapore Orchard Road: $165 Orchard 4-Star With a Rooftop Pool
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/yotel-singapore-orchard-road.html`
+- 이미지: `images/pins/hotel-singapore-04-yotel-singapore-orchard-road.jpg` (1000×1500)
+- 제목(69/100자): `Yotel Singapore Orchard Road: $165 Orchard 4-Star With a Rooftop Pool`
+- 설명(348/500자):
+
+> Staying on Orchard Road without the usual price tag: Yotel Singapore Orchard Road is 330 m from Orchard MRT, with a rooftop pool, a smart adjustable bed and a 14 m² cabin. Winter rates average $165 — see the room-size warning (444 reviews!) and which room to book in this full review. #SingaporeHotels #OrchardRoad #SingaporeTravel #SingaporeBudget
+
+### 44. hotel-singapore-05-holiday-inn-singapore-little-india — Holiday Inn Singapore Little India: New 4-Star With a Pool From $207
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/holiday-inn-singapore-little-india.html`
+- 이미지: `images/pins/hotel-singapore-05-holiday-inn-singapore-little-india.jpg` (1000×1500)
+- 제목(68/100자): `Holiday Inn Singapore Little India: New 4-Star With a Pool From $207`
+- 설명(320/500자):
+
+> A 2022-built 4-star right beside Farrer Park MRT: 22 m² rooms, a fifth-floor pool with views and Little India's temples and food streets at the door. Winter rates average $207 — see pros, cons, the SGD 50 deposit and which room to book in this full review. #SingaporeHotels #LittleIndia #SingaporeTravel #SingaporeBudget
+
+### 45. hotel-singapore-06-travelodge-harbourfront — Travelodge Harbourfront Singapore: $156 Base for Sentosa With a Pool
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/travelodge-harbourfront.html`
+- 이미지: `images/pins/hotel-singapore-06-travelodge-harbourfront.jpg` (1000×1500)
+- 제목(68/100자): `Travelodge Harbourfront Singapore: $156 Base for Sentosa With a Pool`
+- 설명(355/500자):
+
+> The best-value 4-star for Sentosa: Travelodge Harbourfront is across the road from VivoCity and the Sentosa Express, 460 m from HarbourFront MRT, with a palm-lined pool and a rooftop sky bar. Winter rates average $156 — see the room-size warning (10–15 m² basics!) and tips in this full review. #SingaporeHotels #Sentosa #UniversalStudios #SingaporeTravel
+
+### 46. hotel-singapore-07-carlton-hotel-singapore — Carlton Hotel Singapore: Renovated 5-Star From $225 Near City Hall MRT
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/carlton-hotel-singapore.html`
+- 이미지: `images/pins/hotel-singapore-07-carlton-hotel-singapore.jpg` (1000×1500)
+- 제목(70/100자): `Carlton Hotel Singapore: Renovated 5-Star From $225 Near City Hall MRT`
+- 설명(345/500자):
+
+> A 940-room 5-star in Singapore's Civic District, renovated in 2026: 30 m² Deluxe rooms, an outdoor pool and a big gym, with City Hall MRT 280 m and the National Gallery 750 m away. Winter rates average $225 — see the March price jump, the deposit and which room to book in this full review. #SingaporeHotels #MarinaBay #CityHall #SingaporeTravel
+
+### 47. hotel-singapore-08-holiday-inn-express-singapore-katong — Holiday Inn Express Singapore Katong: $168 East Coast Hotel With Free Breakfast
+
+- 보드: **Singapore Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/holiday-inn-express-singapore-katong.html`
+- 이미지: `images/pins/hotel-singapore-08-holiday-inn-express-singapore-katong.jpg` (1000×1500)
+- 제목(79/100자): `Holiday Inn Express Singapore Katong: $168 East Coast Hotel With Free Breakfast`
+- 설명(346/500자):
+
+> A different side of Singapore: stay in Katong's Peranakan shophouse district at Holiday Inn Express Katong — free buffet breakfast, 470 m from Marine Parade MRT, East Coast Park 890 m and 328 Katong Laksa 390 m away. Winter rates average $168. See room sizes, pros and cons in this full review. #SingaporeHotels #Katong #JooChiat #SingaporeTravel
 

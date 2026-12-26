@@ -20,7 +20,8 @@
     "station": "Tilanqiao",
     "lines": "Line 12",
     "distance": "220 m",
-    "walk": "4 min"
+    "walk": "4 min",
+    "kind": "metro"
   },
   "checkin": "15:00",
   "checkout": "12:00",
@@ -133,13 +134,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Shanghai skyline and Huangpu River at twilight seen from the Bund",
-    "caption": "Illustrative stock photo of the Huangpu River and Bund skyline at dusk (not the hotel itself).",
-    "photographer": "Olivia Cai",
-    "photographer_url": "https://www.pexels.com/@olivia-cai-2152171456/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/shanghai-skyline-at-dusk-with-bund-view-32062049/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Entrance of Shanghai Bund Riverside Treasury Hotel with the hotel's 'THE TREASURY HOTEL' signage above the doors",
+    "caption": "Shanghai Bund Riverside Treasury Hotel — street-level entrance on Dongdaming Road, North Bund (hotel-supplied photo via Trip.com).",
+    "credit": "Shanghai Bund Riverside Treasury Hotel / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/0203812000azw3vcx8308.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-106876528/the-treasury-hotel/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "North Bund",
+  "address_local": "上海虹口区东大名路988号"
 }

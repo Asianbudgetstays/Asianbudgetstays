@@ -1,0 +1,336 @@
+{
+  "slug": "busan",
+  "order": 4,
+  "name": "Busan",
+  "name_local": "부산",
+  "country": "South Korea",
+  "countryCode": "KR",
+  "timezone": "Asia/Seoul",
+  "timezoneLabel": "Korea Standard Time (KST)",
+  "addressLang": "ko",
+  "addressLabel": "Address",
+  "currency": "KRW",
+  "transitLabel": "Metro",
+  "transitFactLabel": "Nearest metro",
+  "cardBlurb": "Beach towers, Gwangan Bridge views and the KTX gateway — 8 picks across Haeundae, Gwangalli, Seomyeon, Busan Station and Nampo.",
+  "cardTagline": "Five districts · beaches to harbour",
+  "heroImage": "images/hero-busan.jpg",
+  "heroPhoto": {
+    "alt": "Golden-hour view of Busan's Marine City skyline and Gwangan Bridge across the water",
+    "caption": "Busan's skyline and Gwangan Bridge at sunset (Pexels, Nezaket).",
+    "photographer": "Nezaket",
+    "photographer_url": "https://www.pexels.com/@nezaket-2150013581/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/sunlit-skyline-of-busan-with-bridge-view-30907125/"
+  },
+  "pillarSlug": "where-to-stay-in-busan-on-a-budget",
+  "pillar": {
+    "title": "Where to Stay in Busan on a Budget (2027): 8 Best Hotels From $54",
+    "metaDescription": "Where to stay in Busan on a budget (2027): 5 areas — Haeundae, Gwangalli, Seomyeon, Busan Station and Nampo — and 8 winter-checked hotels from $54 to $113 a night, with metro walk times, check-in times and honest downsides.",
+    "kicker": "Busan · Budget hotel guide · 2027",
+    "h1": "Where to Stay in Busan on a Budget (2027): Best Areas & 8 Tested Picks From $54",
+    "dek": "Five districts, eight hotels, one question: do you sleep by Haeundae's beach, Gwangalli's bridge view or Seomyeon's metro hub — without paying more than $115 a night?",
+    "lead": [
+      "Busan packs beaches, a working harbour, mountain views and Korea's best seafood into a city that is easy to cross by metro. For travellers paying in won, the winter months from January to March are the sweet spot: hotel rates drop to their lowest of the year, the Haeundae crowds thin out, and the sea still looks its best seen from a warm room.",
+      "We compared eight hotels across five Busan districts — Haeundae Beach, Gwangalli Beach, Seomyeon, Busan Station and Nampo-dong — using real winter prices: the average of weekday samples on January 13, February 10 and March 10, 2027, taxes included. All eight average between {min} and {max} a night, and every one is within a 9-minute walk of a metro station."
+    ],
+    "highlights": {
+      "heading": "Why go to Busan",
+      "items": [
+        "Haeundae Beach and the city's tallest skyline, plus SEALIFE aquarium and the Haeundae Blueline Park beach train.",
+        "Gwangalli Beach: a curved bay facing Gwangan Bridge, with weekend drone light shows and a cafe-and-pub strip.",
+        "Seomyeon: the Lines 1 & 2 interchange, Lotte Department Store, food alleys and the gateway to Jeonpo Cafe Street.",
+        "Nampo-dong, Jagalchi Market and Yeongdo: Busan's old port, street food, and the harbour bridge lights.",
+        "Busan Station: KTX and SRT trains to Seoul (about 2.5 hours) and the onward link to Gyeongju and Ulsan."
+      ]
+    },
+    "quickAnswers": [
+      {
+        "label": "Best overall",
+        "slug": "best-western-haeundae-hotel",
+        "note": "Haeundae Beach 210 m, aquarium 130 m, metro 6 minutes — from about $60 a night."
+      },
+      {
+        "label": "Best ocean-view value",
+        "slug": "gwanganli-hotel-1",
+        "note": "Rooms facing Gwangan Bridge from about $54; the cheapest beds are female-only capsules."
+      },
+      {
+        "label": "Best 4-star on the sand",
+        "slug": "kent-hotel-gwangalli-by-kensington",
+        "note": "Bridge views from the room and the rooftop lounge, around $80."
+      },
+      {
+        "label": "Best for KTX",
+        "slug": "ramada-encore-by-wyndham-busan-station",
+        "note": "Busan Station is 100 m from the lobby; high floors look over the harbour."
+      },
+      {
+        "label": "Best for shopping & transit",
+        "slug": "arban-hotel",
+        "note": "Seomyeon's Lines 1 & 2 interchange 6 minutes away, with some of the biggest rooms in the district."
+      },
+      {
+        "label": "Best views for the price",
+        "slug": "lavalse-hotel",
+        "note": "A 381-room tower on Yeongdo with harbour-and-bridge views, 7 minutes from Nampo Station."
+      }
+    ],
+    "areas": {
+      "columns": "simple",
+      "rows": [
+        {
+          "slug": "haeundae",
+          "name": "Haeundae Beach",
+          "ko": "해운대",
+          "best": "Best for first-timers and families",
+          "blurb": "Busan's postcard beach: resort towers, the aquarium, a traditional market and the start of the coastal train.",
+          "picks": [
+            "best-western-haeundae-hotel",
+            "shilla-stay-busan-haeundae"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "gwangalli",
+          "name": "Gwangalli Beach",
+          "ko": "광안리",
+          "best": "Best for couples and photographers",
+          "blurb": "A crescent beach facing Gwangan Bridge — night views, drone shows, cafes and seafood.",
+          "picks": [
+            "gwanganli-hotel-1",
+            "kent-hotel-gwangalli-by-kensington"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "seomyeon",
+          "name": "Seomyeon",
+          "ko": "서면",
+          "best": "Best for shopping, late-night food and moving around the city cheaply",
+          "blurb": "The city's commercial heart and metro hub (Lines 1 & 2).",
+          "picks": [
+            "arban-hotel",
+            "sota-suite-busan-seomyeon"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "busan-station",
+          "name": "Busan Station (KTX)",
+          "ko": "부산역",
+          "best": "Best for one-night stopovers and day trips",
+          "blurb": "The rail gateway: KTX/SRT, metro Line 1, Chinatown, Texas Street and the harbour park.",
+          "picks": [
+            "ramada-encore-by-wyndham-busan-station"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "nampo",
+          "name": "Nampo-dong & Yeongdo Harbor",
+          "ko": "남포동·영도",
+          "best": "Best for views and street food",
+          "blurb": "Old Busan: Jagalchi Market, BIFF Square, Busan Tower and the harbour bridges, plus Yeongdo's coastal walks.",
+          "picks": [
+            "lavalse-hotel"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        }
+      ],
+      "intro": "**Short answer:** for a first trip, stay at **Haeundae Beach** for the beach and aquarium, or **Seomyeon** for the Lines 1 & 2 interchange and food alleys. For night views pick **Gwangalli**; for KTX and day trips pick **Busan Station**; for old Busan's markets and harbour views pick **Nampo-dong**. Here is how the five districts in this guide compare.",
+      "note": "Distances are walking distances from each hotel's listing data (December 2026). Metro line numbers follow the Busan Metro map.",
+      "pickHeading": "Which area should you pick?",
+      "pickBullets": [
+        "**First time in Busan:** Haeundae Beach — 210 m to the sand from Best Western, with the aquarium and food streets on foot.",
+        "**Night views & couples:** Gwangalli Beach for Gwangan Bridge views, drone shows and the café strip.",
+        "**Shopping & cheap transit:** Seomyeon, the Lines 1 & 2 interchange with food alleys and department stores.",
+        "**KTX / SRT stopover:** Busan Station — Ramada Encore is 100 m from the lobby.",
+        "**Old Busan & street food:** Nampo-dong & Yeongdo Harbor — Jagalchi Market, BIFF Square and Busan Tower."
+      ],
+      "heading": "The best areas to stay in Busan (compared)"
+    },
+    "picks": {
+      "heading": "The 8 picks at a glance (all under $115)",
+      "intro": "Prices below are the **January–March 2027 weekday average**, taxes included. “Sampled range” shows the cheapest and priciest of the three dates we checked (Jan 13, Feb 10 and Mar 10, 2027). USD amounts are converted from Korean won at ₩{fx} per dollar (December 25, 2026).",
+      "note": "Rates change daily — use the booking links in each review for today's price.",
+      "detailHeading": "The 8 Busan hotels in detail"
+    },
+    "budget": {
+      "heading": "Where to stay in Busan by budget",
+      "tiers": [
+        {
+          "title": "Under $65",
+          "sub": "Three picks",
+          "slugs": [
+            "gwanganli-hotel-1",
+            "best-western-haeundae-hotel",
+            "arban-hotel"
+          ],
+          "note": "Three picks under $65: Gwangalli's bridge-view budget hotel, the Best Western one block from Haeundae's sand and Seomyeon's big-room 4-star."
+        },
+        {
+          "title": "$65–$85",
+          "sub": "Four picks",
+          "slugs": [
+            "sota-suite-busan-seomyeon",
+            "lavalse-hotel",
+            "kent-hotel-gwangalli-by-kensington",
+            "ramada-encore-by-wyndham-busan-station"
+          ],
+          "note": "The middle band: a 2025 apartment-style Seomyeon hotel, Yeongdo's harbour views, a full-service 4-star on Gwangalli Beach and the KTX hotel at Busan Station."
+        },
+        {
+          "title": "$85 and up",
+          "sub": "One pick",
+          "slugs": [
+            "shilla-stay-busan-haeundae"
+          ],
+          "note": "Shilla Stay Haeundae is the one brand-name 4-star with a rooftop infinity pool right on the beach — and the only pick above $85."
+        }
+      ]
+    },
+    "prices": {
+      "heading": "What Busan hotels cost in winter (Jan–Mar 2027)",
+      "intro": "Across our eight Busan picks, winter weekdays averaged about **{jan} in January**, **{feb} in February** and **{mar} in March** — rates barely move between the three months. Busan's Lunar New Year holiday (Seollal) falls on February 6–9, 2027, just before our February 10 sample, so expect a spike on the holiday dates themselves. The February 10 and March 10 prices come from Trip.com's price calendar, which rounds to the nearest ₩10,000, so treat them as close estimates.",
+      "bookingTipsHeading": "Money tips & booking checkpoints",
+      "bookingTips": [
+        "All hotels in this guide are priced in Korean won (₩); card payment is accepted everywhere.",
+        "Breakfast is included only at some hotels (Gwanganli Hotel 1 provides a simple kit; SOTA SUITE lists free breakfast for guests) — check each review for details.",
+        "A deposit may be asked at check-in (Lavalse Hotel: ₩150,000 per room, refunded at check-out)."
+      ]
+    },
+    "gettingAround": {
+      "heading": "Getting around Busan",
+      "text": "Busan Metro has four lines and a T-money card (convenience stores) covers the metro and buses for about ₩1,400–₩1,700 a ride. Line 2 links Haeundae and Gwangan with Seomyeon; Line 1 links Busan Station, Nampo and Seomyeon. Gimhae International Airport (PUS) is about 10–20 km from every hotel here — use the airport limousine bus or the light rail to Sasang, then Line 2.",
+      "list": [
+        "Buy a T-money card (convenience stores) for the metro and buses; Busan Metro has 4 lines and single rides cost about ₩1,400–₩1,700.",
+        "Line 2 links Haeundae and Gwangan with Seomyeon; Line 1 links Busan Station, Nampo and Seomyeon.",
+        "Gimhae International Airport (PUS) is about 10–20 km from every hotel in this guide — take the airport limousine bus or the light rail to Sasang then Line 2.",
+        "Taxis are cheap by international standards; Kakao T works with a foreign card registered to the app."
+      ]
+    },
+    "whenToGo": {
+      "heading": "When to go & what winter is like",
+      "text": "January to March is Busan's quiet, cheap season: daytime highs are roughly 5–10°C and beaches are for walking, not swimming. In 2027 the Lunar New Year (Seollal) holiday falls on February 6–9 — hotel prices jump on those dates (our Feb 10 samples are after the holiday). On weekdays outside holidays, Haeundae and Gwangalli 4-stars stay around ₩70,000–₩150,000 a night."
+    },
+    "quickFacts": null,
+    "howPicked": {
+      "heading": "How we picked (and what we don't do)",
+      "intro": "We don't accept free stays or paid placements — no hotel pays to be on this list. Here's the method behind every pick:",
+      "items": [
+        {
+          "b": "Winter rates, sampled.",
+          "t": "For each hotel we recorded weekday nightly prices on January 13, February 10 and March 10, 2027 (checked in December 2026, taxes included) and averaged them. USD figures use ₩{fx} per $1 (December 25, 2026) and are rounded."
+        },
+        {
+          "b": "Metro walk times from map data.",
+          "t": "Every pick is within about a 9-minute walk of a Busan Metro station — and we print the metres and minutes."
+        },
+        {
+          "b": "Guest feedback, read critically.",
+          "t": "Guest scores and review counts come from Trip.com (December 2026). Every review names the weak points, from street noise to dated bathrooms."
+        },
+        {
+          "b": "Area by area.",
+          "t": "We compare five districts so you can choose a base before you choose a hotel."
+        }
+      ],
+      "outro": "The word “tested” in the title means each stay was checked against live listings, guest reviews, map distances and real 2027 winter rates — not that we slept in all eight beds. When we haven't stayed somewhere ourselves, we don't pretend we have."
+    },
+    "faqHeading": "Busan hotel FAQ",
+    "faqs": [
+      {
+        "q": "Is $120 a night enough for a good hotel in Busan?",
+        "a": "Yes. All eight hotels average between $54 and $113 a night for January–March weekdays. Best Western Haeundae is around $60, a Gwangalli bridge-view room around $54, and only Shilla Stay Haeundae tops $100."
+      },
+      {
+        "q": "Where should I stay in Busan for a first visit?",
+        "a": "Haeundae Beach for the beach, aquarium and food streets, or Seomyeon for the Lines 1 & 2 interchange, shopping and late-night food alleys — both are within a few minutes of a metro station."
+      },
+      {
+        "q": "Which area has the best views?",
+        "a": "Gwangalli Beach faces Gwangan Bridge — Gwanganli Hotel 1 and Kent Hotel Gwangalli put the bridge in view — and Lavalse Hotel on Yeongdo has harbour-and-bridge panoramas from its tower."
+      },
+      {
+        "q": "Where should I stay if I arrive by KTX?",
+        "a": "Busan Station: Ramada Encore Busan Station is 100 m from the lobby, with high floors looking over the harbour."
+      },
+      {
+        "q": "What is the cheapest month to stay in Busan?",
+        "a": "Rates were nearly flat across our samples: about $74 on January 13, $77 on February 10 and $74 on March 10."
+      },
+      {
+        "q": "Should I book on Agoda or Trip.com?",
+        "a": "Compare both. The two sites draw from different room allotments and promotions, so the cheaper option changes by date and hotel. Every hotel review in this guide links to both — open them in two tabs and book whichever is lower."
+      }
+    ]
+  },
+  "cityGuide": {
+    "intro": "Busan packs beaches, a working harbour, mountain views and Korea's best seafood into a city that is easy to cross by metro. For travellers paying in won, the winter months from January to March are the sweet spot: hotel rates drop to their lowest of the year, the Haeundae crowds thin out, and the sea still looks its best seen from a warm room.",
+    "areas": [
+      {
+        "slug": "haeundae",
+        "name": "Haeundae Beach",
+        "hotels": 2,
+        "blurb": "Busan's postcard beach: resort towers, the aquarium, a traditional market and the start of the coastal train. Best for first-timers and families."
+      },
+      {
+        "slug": "gwangalli",
+        "name": "Gwangalli Beach",
+        "hotels": 2,
+        "blurb": "A crescent beach facing Gwangan Bridge — night views, drone shows, cafes and seafood. Best for couples and photographers."
+      },
+      {
+        "slug": "seomyeon",
+        "name": "Seomyeon",
+        "hotels": 2,
+        "blurb": "The city's commercial heart and metro hub (Lines 1 & 2). Best for shopping, late-night food and moving around the city cheaply."
+      },
+      {
+        "slug": "busan-station",
+        "name": "Busan Station (KTX)",
+        "hotels": 1,
+        "blurb": "The rail gateway: KTX/SRT, metro Line 1, Chinatown, Texas Street and the harbour park. Best for one-night stopovers and day trips."
+      },
+      {
+        "slug": "nampo",
+        "name": "Nampo-dong & Yeongdo Harbor",
+        "hotels": 1,
+        "blurb": "Old Busan: Jagalchi Market, BIFF Square, Busan Tower and the harbour bridges, plus Yeongdo's coastal walks. Best for views and street food."
+      }
+    ],
+    "gettingAround": [
+      "Buy a T-money card (convenience stores) for the metro and buses; Busan Metro has 4 lines and single rides cost about ₩1,400–₩1,700.",
+      "Line 2 links Haeundae and Gwangan with Seomyeon; Line 1 links Busan Station, Nampo and Seomyeon.",
+      "Gimhae International Airport (PUS) is about 10–20 km from every hotel in this guide — take the airport limousine bus or the light rail to Sasang then Line 2.",
+      "Taxis are cheap by international standards; Kakao T works with a foreign card registered to the app."
+    ],
+    "whenToGo": "January to March is Busan's quiet, cheap season: daytime highs are roughly 5–10°C and beaches are for walking, not swimming. In 2027 the Lunar New Year (Seollal) holiday falls on February 6–9 — hotel prices jump on those dates (our Feb 10 samples are after the holiday). On weekdays outside holidays, Haeundae and Gwangalli 4-stars stay around ₩70,000–₩150,000 a night.",
+    "tips": [
+      "All hotels in this guide are priced in Korean won (₩); card payment is accepted everywhere.",
+      "Breakfast is included only at some hotels (Gwanganli Hotel 1 provides a simple kit; SOTA SUITE lists free breakfast for guests) — check each review for details.",
+      "A deposit may be asked at check-in (Lavalse Hotel: ₩150,000 per room, refunded at check-out)."
+    ],
+    "quickFacts": null,
+    "whyGo": [
+      "Haeundae Beach and the city's tallest skyline, plus SEALIFE aquarium and the Haeundae Blueline Park beach train.",
+      "Gwangalli Beach: a curved bay facing Gwangan Bridge, with weekend drone light shows and a cafe-and-pub strip.",
+      "Seomyeon: the Lines 1 & 2 interchange, Lotte Department Store, food alleys and the gateway to Jeonpo Cafe Street.",
+      "Nampo-dong, Jagalchi Market and Yeongdo: Busan's old port, street food, and the harbour bridge lights.",
+      "Busan Station: KTX and SRT trains to Seoul (about 2.5 hours) and the onward link to Gyeongju and Ulsan."
+    ],
+    "priceBasis": "Prices shown are for a weekday night, 2 adults, 1 room, taxes and fees included, on three sample dates in 2027: Wednesday Jan 13, Wednesday Feb 10 and Wednesday Mar 10."
+  },
+  "source": "city-hotels/busan/hotels.json"
+}

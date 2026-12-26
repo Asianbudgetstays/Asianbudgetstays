@@ -1,0 +1,182 @@
+{
+  "rank": 2,
+  "slug": "hotel-the-botanik-sewoon-myeongdong",
+  "name": "Hotel The Botanik Sewoon Myeongdong",
+  "short_name": "Hotel The Botanik Sewoon",
+  "agoda_name": "HOTEL THE BOTANIK SEWOON MYEONGDONG",
+  "trip_hotel_id": 124449530,
+  "trip_slug": "hotel-the-botanik-sewoon-myeongdong",
+  "agoda_hid": "63312639",
+  "area": "Euljiro & Sewoon",
+  "area_slug": "euljiro-sewoon",
+  "address": "23-1, Eulji-ro 19-gil, Jung-gu, Seoul, 04544, South Korea",
+  "coords": [
+    37.56752,
+    126.994297
+  ],
+  "star": 4,
+  "metro": {
+    "station": "Euljiro 3-ga",
+    "lines": "Lines 2 & 3",
+    "distance": "320 m",
+    "walk": "5 min",
+    "alt": [
+      {
+        "station": "Euljiro 4-ga",
+        "lines": "Lines 2 & 5",
+        "distance": "320 m",
+        "walk": "5 min"
+      },
+      {
+        "station": "Jongno 3-ga",
+        "lines": "Lines 1, 3 & 5",
+        "distance": "380 m",
+        "walk": "5 min"
+      }
+    ],
+    "kind": "metro"
+  },
+  "checkin": "15:00",
+  "checkout": "12:00",
+  "score": 8.8,
+  "reviews": 3036,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 113883
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 113883
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 231880
+    }
+  ],
+  "nearby": [
+    {
+      "name": "<Jump> Comic Martial Arts Performance",
+      "dist": "340 m"
+    },
+    {
+      "name": "Jongno 3-ga Station",
+      "dist": "380 m"
+    },
+    {
+      "name": "Gwangjang Market",
+      "dist": "550 m"
+    },
+    {
+      "name": "Insa-dong",
+      "dist": "850 m"
+    },
+    {
+      "name": "Myeongdong Shopping Street",
+      "dist": "970 m"
+    },
+    {
+      "name": "Lotte Department Store (Myeongdong Main)",
+      "dist": "1.2 km"
+    },
+    {
+      "name": "Apm Place Shopping Centre",
+      "dist": "1.3 km"
+    },
+    {
+      "name": "Dongdaemun Design Plaza (DDP)",
+      "dist": "1.3 km"
+    },
+    {
+      "name": "Heunginjimun Gate (Dongdaemun)",
+      "dist": "1.4 km"
+    }
+  ],
+  "page_title": "Hotel The Botanik Sewoon Myeongdong Review (2027): $115 Residence-Style Rooms in Euljiro",
+  "meta_description": "Hotel The Botanik Sewoon Myeongdong: 320 m from Euljiro 3-ga Station, washer-dryer in every room. Jan–Mar avg ₩153,215 ($115). Real pros, cons (2 towers, paid luggage), tips.",
+  "h1": "Hotel The Botanik Sewoon Myeongdong Review: Apartment-Style Rooms From $115 in Euljiro",
+  "dek": "A 2024-built 756-room tower with a washing machine, kitchen sink and air dresser in the room — as long as you can live with the walk to Tower B.",
+  "kicker": "Euljiro · Best for longer stays and families who want a washing machine",
+  "best_for": "Travellers staying four nights or more, families, and anyone who wants a washing machine, kitchen sink and air dresser in the room without paying apartment prices.",
+  "verdict": "The Botanik Sewoon opened in 2024 on the old Sewoon electronics district at Euljiro 3-ga, five minutes from two subway lines. Its unique selling point is the in-room kit: a washing machine, dryer, air dresser, induction hob and a full-size fridge — rare at this price in Seoul. Winter rates are excellent (₩113,883 on both Jan 13 and Feb 10), though the March 10 sample jumped to ₩231,880. The catch is the layout: the hotel is split into A and B towers, rooms in Tower B involve a long walk from the front desk, and the neighbourhood is still part-construction site.",
+  "highlights": [
+    "Euljiro 3-ga (Lines 2 & 3) and Euljiro 4-ga (Lines 2 & 5) are both 320 m away; Jongno 3-ga (Lines 1, 3 & 5) is 380 m.",
+    "Every room has a washing machine, dryer, air dresser, kitchen sink, induction hob and a large fridge-freezer.",
+    "Some rooms have balconies or terraces facing Namsan; the building has a large gym, wine library, co-working studio and screening room.",
+    "Gwangjang Market is 550 m away — a 7-minute walk for dinner — and Myeongdong Street is 970 m.",
+    "A CU convenience store and a GS25 sit in or beside the building; airport limousine bus 6015 stops at Euljiro 4-ga (5-minute walk)."
+  ],
+  "rooms": [
+    "Superior Double and Superior Twin (23 m²) have a city view and a balcony or terrace. Premier Deluxe Twin and Premier Family Twin (31 m²) are the ones to book for families — the family twin sleeps three.",
+    "Rooms are built for long stays: washing machine, dryer, air dresser (styler), kitchen sink and small hob, big fridge-freezer, smart TV and extra storage.",
+    "Breakfast is a buffet (06:30–10:00, ₩33,000 per adult, ₩15,000 for ages 3–12); the 2nd-floor lounge has natural light and there is a rooftop garden."
+  ],
+  "downsides": [
+    "Two towers (A and B): rooms in Tower B are a long walk from reception, and guests report getting lost on the way to their room.",
+    "It is a mixed-use district — reviews mention construction noise and dust nearby, and the hotel's own location score is 8.6, its lowest sub-score.",
+    "Luggage storage is now paid (first 2 hours free from Dec 14, 2026) and reviews criticise the cost.",
+    "Housekeeping gets mixed reviews (114 lower-score reviews mention cleanliness and missed items)."
+  ],
+  "who_for": [
+    "Long-stay travellers who want laundry and a kitchenette in the room.",
+    "Families who can use the 31 m² Premier Family Twin.",
+    "Budget-conscious travellers visiting in January–February, when rates stay around ₩114,000."
+  ],
+  "who_not": [
+    "Travellers who want to be right on Myeongdong Street — it is a 10–12 minute walk.",
+    "Light sleepers who cannot tolerate construction noise from the neighbourhood."
+  ],
+  "faq": [
+    {
+      "q": "Does Hotel The Botanik Sewoon Myeongdong have washing machines in the rooms?",
+      "a": "Yes. Every room has a washing machine, a dryer and an air dresser, plus a kitchen sink and a small induction hob."
+    },
+    {
+      "q": "How far is the hotel from Myeongdong?",
+      "a": "Myeongdong Shopping Street is about 970 m away (12–15 minutes on foot). Euljiro 3-ga Station is 320 m, and Jongno 3-ga 380 m."
+    },
+    {
+      "q": "How much does a night cost in January–March 2027?",
+      "a": "Our samples average ₩153,215 (about $115): ₩113,883 on Jan 13, ₩113,883 on Feb 10 and ₩231,880 on Mar 10, taxes and fees included for 2 adults."
+    },
+    {
+      "q": "Is parking available at Hotel The Botanik Sewoon Myeongdong?",
+      "a": "Yes — one car per room can park free; extra cars are charged (parking is charged at ₩6,000 per hour for additional cars)."
+    }
+  ],
+  "card_blurb": "2024-built Euljiro tower with a washer, dryer and air dresser in every room — 320 m to two subway lines.",
+  "tags": [
+    "euljiro",
+    "sewoon",
+    "gwangkjang market",
+    "laundry",
+    "family",
+    "long stay",
+    "new build"
+  ],
+  "pillar_blurb": "Euljiro 3-ga's 2024 apartment-style hotel: washing machine, dryer and air dresser in every room, from about $115 a night in winter.",
+  "pinterest": {
+    "title": "Hotel The Botanik Sewoon Myeongdong: $115 Euljiro Rooms With a Washing Machine",
+    "description": "A 2024-built hotel in Euljiro where every room has a washing machine, dryer, air dresser and kitchen sink. Euljiro 3-ga Station 320 m, Gwangjang Market 550 m. See Jan–Mar 2027 prices, the A/B tower catch, and what 3,036 guests said in this full Seoul hotel review. #SeoulHotels #Euljiro #SeoulBudget #SeoulTravel",
+    "board": "Seoul Budget Hotels",
+    "angle": "In-room laundry + new build"
+  },
+  "price_krw": 153215,
+  "city": "seoul",
+  "area_short": "Euljiro & Sewoon",
+  "address_local": "서울특별시 중구 을지로19길 23-1",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Exterior of Hotel The Botanik Sewoon Myeongdong twin towers in Euljiro, Seoul, in daylight",
+    "caption": "Hotel The Botanik Sewoon Myeongdong — the twin towers on Eulji-ro 19-gil (hotel-supplied photo via Trip.com).",
+    "credit": "Hotel The Botanik Sewoon Myeongdong / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/1mc5812000hki84s5464E.jpg",
+    "page_url": "https://www.trip.com/hotels/seoul-hotel-detail-124449530/hotel-the-botanik-sewoon-myeongdong/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  }
+}

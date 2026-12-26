@@ -20,7 +20,8 @@
     "station": "Nanjing East Road",
     "lines": "Lines 2 & 10",
     "distance": "360 m",
-    "walk": "6 min"
+    "walk": "6 min",
+    "kind": "metro"
   },
   "checkin": "16:00",
   "checkout": "12:00",
@@ -137,13 +138,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Modern hotel room with a double bed, desk and warm wooden floor",
-    "caption": "Illustrative stock photo of a hotel room (not this property).",
-    "photographer": "Pixabay",
-    "photographer_url": "https://www.pexels.com/@pixabay/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/black-laptop-placed-on-table-271618/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Street entrance of JI Hotel (Shanghai People's Square Fujian Middle Road) with the 'JI HOTEL' canopy and 全季酒店 sign",
+    "caption": "JI Hotel (Shanghai People's Square Fujian Middle Road) — street entrance with JI Hotel canopy signage (hotel-supplied photo via Trip.com).",
+    "credit": "JI Hotel (Shanghai People's Square Fujian Middle Road) / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/0200s12000t5czck90995.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-44466080/ji-hotel/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "People's Square",
+  "address_local": "上海黄浦区福建中路225号8-18层"
 }

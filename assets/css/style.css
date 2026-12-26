@@ -346,6 +346,42 @@ button, input, select { font: inherit; color: inherit; }
 .area-card p { margin: 0; font-size: 0.9rem; color: var(--muted); line-height: 1.5; flex: 1; }
 .area-card .area-from { font-size: 0.82rem; font-weight: 650; color: var(--accent); }
 
+/* ---------- City strip (home, multi-city) ---------- */
+
+.city-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.city-card {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.city-card:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow); }
+.city-media { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--fill); overflow: hidden; }
+.city-media img { width: 100%; height: 100%; object-fit: cover; }
+.city-body { display: flex; flex-direction: column; gap: 7px; padding: 18px 18px 16px; flex: 1; }
+.city-meta { margin: 0; font-size: 0.7rem; font-weight: 750; letter-spacing: 0.09em; text-transform: uppercase; color: var(--accent); }
+.city-name { font-family: var(--font-serif); font-size: 1.5rem; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+.city-name a { color: var(--ink); text-decoration: none; }
+.city-name a:hover { color: var(--accent); }
+.city-local { font-family: var(--font-sans); font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+.city-blurb { margin: 0; font-size: 0.92rem; line-height: 1.5; color: var(--muted); flex: 1; }
+.city-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-top: 4px; }
+.city-filter-link { font-size: 0.84rem; font-weight: 600; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.city-filter-link:hover { border-bottom-color: var(--ink); }
+.city-card-all {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  background: var(--accent-soft); border-style: dashed; border-color: var(--line-strong);
+  box-shadow: none; text-decoration: none; min-height: 190px; padding: 26px 22px;
+}
+.city-card-all .city-all-body { display: flex; flex-direction: column; gap: 8px; }
+.city-card-all .city-name { color: var(--accent); }
+.city-card-all .city-blurb { flex: 0; }
+
+/* City / area chip rows in the hotel finder */
+.city-chips, .area-chips { flex: 1 1 100%; }
+.chips[hidden], .chip[hidden] { display: none; }
+
+
 /* ---------- How we pick ---------- */
 
 .how-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
@@ -607,6 +643,7 @@ button, input, select { font: inherit; color: inherit; }
   .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 40px; }
   .hero-art, .hero-art-wrap { max-width: 640px; }
   .area-grid { grid-template-columns: repeat(2, 1fr); }
+  .city-grid { grid-template-columns: repeat(2, 1fr); }
   .quick-grid { grid-template-columns: repeat(2, 1fr); }
   .tier-grid { grid-template-columns: 1fr; }
   .related-grid { grid-template-columns: repeat(3, 1fr); }
@@ -639,6 +676,7 @@ button, input, select { font: inherit; color: inherit; }
   .sort-box select { width: 100%; }
   .cards-grid { grid-template-columns: 1fr; }
   .area-grid { grid-template-columns: 1fr; }
+  .city-grid { grid-template-columns: 1fr; }
   .quick-grid { grid-template-columns: 1fr; }
   .pick { grid-template-columns: 40px 1fr; }
   .pick .num { width: 36px; height: 36px; font-size: 1.05rem; }

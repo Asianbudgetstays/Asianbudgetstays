@@ -1,0 +1,157 @@
+{
+  "rank": 5,
+  "slug": "arban-hotel",
+  "name": "Arban Hotel",
+  "short_name": "Arban Hotel",
+  "agoda_name": "Arban Hotel",
+  "trip_hotel_id": 4396607,
+  "trip_slug": "arban-hotel-busan",
+  "agoda_hid": "1144349",
+  "star": 4,
+  "area": "Seomyeon",
+  "area_slug": "seomyeon",
+  "address": "32 Jungang-daero 691beon-gil, Busanjin-gu, Busan, 47287, South Korea",
+  "coords": [
+    35.154577,
+    129.057361
+  ],
+  "metro": {
+    "station": "Seomyeon",
+    "lines": "Lines 1 & 2",
+    "distance": "440 m",
+    "walk": "6 min",
+    "kind": "metro"
+  },
+  "checkin": "15:00",
+  "checkout": "11:00",
+  "score": 8.9,
+  "reviews": 1630,
+  "price_krw": 85185,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 85555
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 100000
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 70000
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Seomyeon Market",
+      "dist": "150 m"
+    },
+    {
+      "name": "Seomyeon Meokja Golmok (food alley)",
+      "dist": "180 m"
+    },
+    {
+      "name": "LOTTE Department Store Busan Main",
+      "dist": "270 m"
+    },
+    {
+      "name": "Olive Young (Seomyeon)",
+      "dist": "<100 m"
+    },
+    {
+      "name": "Seomyeon Station (Lines 1 & 2)",
+      "dist": "440 m"
+    },
+    {
+      "name": "Busan Shooting Range",
+      "dist": "170 m"
+    }
+  ],
+  "renovated": 2020,
+  "page_title": "Arban Hotel Review (2027): Big Seomyeon Rooms From ₩85,185",
+  "meta_description": "Arban Hotel, Seomyeon: 4-star 6 min from Lines 1 & 2, Lotte mall 270 m, big rooms with bathtubs. Jan–Mar avg ₩85,185. Room types to avoid, noise notes, tips.",
+  "h1": "Arban Hotel Review: The Seomyeon Sleeper With Bathtubs and a 13th-Floor Lobby",
+  "dek": "A 159-room 4-star in the middle of Seomyeon — 6 minutes from the Lines 1 & 2 interchange, with some of the biggest rooms in the district for about ₩85,000 a night.",
+  "kicker": "Seomyeon · Best value 4-star for shopping and transit",
+  "best_for": "Travellers who want Seomyeon's shopping, food alleys and metro hub at their doorstep, and rooms big enough to spread out two suitcases.",
+  "verdict": "Arban Hotel is Seomyeon's value 4-star: 440 m from the Lines 1 & 2 interchange, 270 m from Lotte Department Store and 180 m from the Seomyeon food alley. Guests consistently praise the size of the rooms (281 review mentions) and the tubs in many categories, and the lobby and restaurant sit up on the 13th floor with city views. Negative reviews cluster on two things: thin soundproofing and the cheap windowless Studio Double rate — so pick your room category carefully.",
+  "highlights": [
+    "Seomyeon Station (Lines 1 & 2) is 440 m — about 6 minutes on foot from Exit 7 (take the lift beside Exit 5 if you have luggage).",
+    "LOTTE Department Store Busan Main is 270 m; Seomyeon Market 150 m and the food alley (Meokja Golmok) 180 m.",
+    "Rooms are large by Korean standards; 102 reviews mention a bathtub.",
+    "Front desk, sky lounge and restaurant are on the 13th floor — guests like the city views.",
+    "Buffet breakfast 07:00–10:00 (₩15,000) with Western and Asian dishes; self-service laundry on site.",
+    "Walkable to Jeonpo Cafe Street (about 900 m) and Running Man Busan (290 m)."
+  ],
+  "rooms": [
+    "The 159-room hotel opened in 2015 and was renovated in 2020. Room types run from the windowless Studio Double (about 21 m²) and the windowless Private Cinema room to Deluxe Double/Twin, Superior Double/Twin ('ventilation window only'), Modern Deluxe and Premier categories, Junior and Royal Suites. The Deluxe rooms (about 28 m²) with a tub are the ones guests call the sweet spot.",
+    "The floor is split: cheaper categories sit on lower floors (the Studio Double was listed on the 3rd floor). Reviews also note that the hotel can get warm in winter and that hallway scents can linger — ask for a high floor with a proper window if that bothers you."
+  ],
+  "downsides": [
+    "Soundproofing is the biggest complaint (40 reviews) — street-facing rooms are near a busy road and some guests report noise from outside plant units.",
+    "'Average lighting' (31 mentions) — rooms are on the dim side.",
+    "Some cheap categories (Studio Double, Private Cinema) have no windows at all.",
+    "The amenities score is a modest 8.2 — no pool or gym, and the breakfast has a limited spread."
+  ],
+  "who_for": [
+    "Shoppers and night owls who want Seomyeon's food alleys and Lotte mall within a few minutes' walk.",
+    "Travellers using Seomyeon as a base for day trips on Lines 1 and 2.",
+    "Guests who want a big room with a bathtub for under ₩100,000."
+  ],
+  "who_not": [
+    "Very light sleepers who need guaranteed quiet.",
+    "Guests who want a pool, gym or a bright, modern design."
+  ],
+  "faq": [
+    {
+      "q": "How far is Arban Hotel from Seomyeon Station?",
+      "a": "About 440 m from the Lines 1 & 2 interchange — a 6-minute walk. Guests suggest using the lift by Exit 5 if you have a suitcase."
+    },
+    {
+      "q": "Which rooms have windows?",
+      "a": "Deluxe, Superior and Premier categories have windows (Superior has a ventilation-only window). The Studio Double and Private Cinema rooms have none."
+    },
+    {
+      "q": "Is breakfast included?",
+      "a": "Breakfast is a buffet served 07:00–10:00 and costs ₩15,000 per person, paid at the hotel."
+    },
+    {
+      "q": "How much does a night cost?",
+      "a": "Our Jan–Mar 2027 weekday average is ₩85,185: ₩85,555 on Wed Jan 13, ₩100,000 on Wed Feb 10 and ₩70,000 on Wed Mar 10."
+    }
+  ],
+  "card_blurb": "Seomyeon 4-star: Lines 1 & 2 in 6 minutes, Lotte mall 270 m, big rooms from ₩85,185.",
+  "tags": [
+    "seomyeon",
+    "arban hotel",
+    "shopping",
+    "4 star",
+    "value",
+    "lotte",
+    "transit"
+  ],
+  "pillar_blurb": "Seomyeon 4-star with some of the biggest rooms in the district and the Lines 1 & 2 interchange 6 minutes away.",
+  "pinterest": {
+    "title": "Arban Hotel, Seomyeon Busan: Big 4-Star Rooms From ₩85,185",
+    "description": "Arban Hotel in Seomyeon: 6 minutes from Lines 1 & 2, Lotte mall 270 m, rooms with bathtubs and a 13th-floor lobby. Winter weekday average ₩85,185 — which room types have windows, the soundproofing caveat and what's nearby. #Busan #Seomyeon #BusanHotels #KoreaTravel",
+    "board": "Busan Budget Hotels",
+    "angle": "Seomyeon value + big rooms"
+  },
+  "city": "busan",
+  "area_short": "Seomyeon",
+  "address_local": "부산광역시 부산진구 중앙대로691번길 32",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Arban Hotel exterior with its sign, Seomyeon, Busan",
+    "caption": "Arban Hotel, Seomyeon (photo: Trip.com hotel listing).",
+    "credit": "Arban Hotel / Trip.com listing gallery",
+    "source": "Trip.com hotel photo (hotel-supplied listing photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/1mc4y12000o9mwwwm7C48_R_960_660_R5_D.jpg",
+    "page_url": "https://www.trip.com/hotels/busan-hotel-detail-4396607/arban-hotel-busan/",
+    "license": "Hotel-supplied photo published on the hotel's Trip.com listing (editorial/affiliate reference); confirm permission with the hotel or affiliate programme before republishing",
+    "actual_hotel_photo": true
+  }
+}

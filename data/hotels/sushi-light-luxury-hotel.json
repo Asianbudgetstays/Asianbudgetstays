@@ -20,7 +20,8 @@
     "station": "Yuyuan Garden",
     "lines": "Lines 10 & 14",
     "distance": "150 m",
-    "walk": "3 min"
+    "walk": "3 min",
+    "kind": "metro"
   },
   "checkin": "14:00",
   "checkout": "12:00",
@@ -142,13 +143,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Lantern-lit traditional Chinese gate in Yu Garden at night, Shanghai",
-    "caption": "Illustrative stock photo of Yu Garden at night (not the hotel itself).",
-    "photographer": "Cem Gizep",
-    "photographer_url": "https://www.pexels.com/@cem-gizep-912970579/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/illuminated-traditional-chinese-pagoda-at-night-37604903/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Illuminated evening exterior of Sushi Light Luxury Hotel near Shanghai's City God Temple, with Chinese signage on the facade",
+    "caption": "Sushi Light Luxury Hotel (Shanghai Bund City God Temple) — evening view of the hotel building (hotel-supplied photo via Trip.com).",
+    "credit": "Sushi Light Luxury Hotel (Shanghai Bund City God Temple) / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/1mc4f12000uiy3ldt1733.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-22273655/sushi-light-luxury-hotel/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "Yuyuan Garden & Old City",
+  "address_local": "上海黄浦区丽水路1号（人民路交叉口）"
 }

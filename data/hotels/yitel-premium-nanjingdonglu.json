@@ -20,7 +20,8 @@
     "station": "People's Square",
     "lines": "Lines 1, 2 & 8",
     "distance": "490 m",
-    "walk": "8 min"
+    "walk": "8 min",
+    "kind": "metro"
   },
   "checkin": "14:00",
   "checkout": "12:00",
@@ -130,13 +131,16 @@
   },
   "cover": {
     "file": "cover.jpg",
-    "alt": "Neon signs and crowds on Nanjing Road at night, Shanghai",
-    "caption": "Illustrative stock photo of Nanjing Road at night (not the hotel itself).",
-    "photographer": "Margo Evardson",
-    "photographer_url": "https://www.pexels.com/@margo-evardson-2158292018/",
-    "source": "Pexels",
-    "source_url": "https://www.pexels.com/photo/vibrant-nightlife-on-nanjing-road-shanghai-40884900/",
-    "license": "Pexels License (free for commercial use, attribution not required)",
-    "license_url": "https://www.pexels.com/license/"
-  }
+    "alt": "Evening street view of the Yitel Premium (和颐至尊酒店) building near Nanjing Road with its illuminated entrance sign",
+    "caption": "Yitel Premium (Shanghai People's Square Nanjing Road Pedestrian Street) — building exterior and entrance on Nanjing Road at dusk (hotel-supplied photo via Trip.com).",
+    "credit": "Yitel Premium (Shanghai People's Square Nanjing Road Pedestrian Street) / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/02053120008whtqp29D16.jpg",
+    "page_url": "https://www.trip.com/hotels/shanghai-hotel-detail-16197084/yitel-premium/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing. Rights belong to the hotel and Trip.com; used to illustrate this hotel listing. Not a Pexels stock photo.",
+    "actual_hotel_photo": true
+  },
+  "city": "shanghai",
+  "area_short": "Nanjing Road",
+  "address_local": "上海黄浦区浙江中路379号4楼"
 }

@@ -1,0 +1,158 @@
+{
+  "rank": 7,
+  "slug": "bloom-jeju-hotel",
+  "name": "Bloom Jeju Hotel",
+  "short_name": "Bloom Jeju Hotel",
+  "agoda_name": "Bloom Hotel",
+  "trip_hotel_id": 988332,
+  "trip_slug": "jeju-hana-hotel",
+  "agoda_hid": "24115230",
+  "area": "Jungmun Tourist Complex (Seogwipo, south Jeju)",
+  "area_slug": "jungmun",
+  "address": "53 Jungmungwangwang-ro 72beon-gil, Seogwipo, Jeju Province, 63535, South Korea",
+  "coords": [
+    33.249899,
+    126.408288
+  ],
+  "checkin": "15:00",
+  "checkout": "11:00",
+  "star": 3,
+  "score": 9.1,
+  "reviews": 229,
+  "price_krw": 68731,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 64076
+    },
+    {
+      "date": "2027-02-10",
+      "label": "Wed, Feb 10",
+      "krw": 61512
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 80605
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Teddy Bear Museum",
+      "dist": "370 m"
+    },
+    {
+      "name": "Little Prince Museum",
+      "dist": "470 m"
+    },
+    {
+      "name": "Chocolate Land",
+      "dist": "480 m"
+    },
+    {
+      "name": "Jungmun Saekdal Beach",
+      "dist": "590 m"
+    },
+    {
+      "name": "Jungmun Tourist Complex",
+      "dist": "on the doorstep"
+    },
+    {
+      "name": "Cheonjeyeon Waterfall",
+      "dist": "about 1.5 km"
+    },
+    {
+      "name": "Jusangjeolli Cliff",
+      "dist": "about 2 km"
+    }
+  ],
+  "page_title": "Bloom Jeju Hotel Review (2027): From $46 in Jungmun With a 5-Star Pool Next Door",
+  "meta_description": "Bloom Jeju Hotel, Jungmun: 3-star prices, outdoor pool shared with The Suites Hotel, 590 m from Saekdal Beach. Jan–Mar avg ₩68,731 ($52). Pool closure dates, room tips, booking links.",
+  "h1": "Bloom Jeju Hotel Review: A $52 Jungmun Base That Shares a 5-Star Pool",
+  "dek": "The cheapest way to sleep inside the Jungmun Tourist Complex — with pool access next door and one catch: check the pool-closure dates.",
+  "kicker": "Jungmun Tourist Complex · Best value inside the resort district",
+  "best_for": "Families and couples who want to stay inside the Jungmun Tourist Complex (Teddy Bear Museum, Saekdal Beach, Cheonjeyeon) without paying 5-star rates.",
+  "verdict": "Bloom is the budget loophole in Jungmun's resort row: a simple 3-star hotel beside The Suites Hotel Jeju, sharing its outdoor pool and breakfast room for about ₩68,731 ($52) a night in winter. Cleanliness scores 9.4 and the location 9.4 — Saekdal Beach is 590 m and the Teddy Bear Museum 370 m. Rooms are basic and small (the hotel dates from 1989), and the pool is closed on specific maintenance dates.",
+  "highlights": [
+    "Shares The Suites Hotel Jeju's outdoor pool, restaurant and facilities next door.",
+    "590 m from Jungmun Saekdal Beach, 370 m from the Teddy Bear Museum, 470 m from the Little Prince Museum.",
+    "Airport limousine bus 600 stops right in front of the hotel.",
+    "Cleanliness 9.4 — one of the highest scores on this list.",
+    "Family rooms with two beds or two connected rooms — good for 4–5 people."
+  ],
+  "rooms": [
+    "Room types: Deluxe Double (23 m²), Deluxe Twin (23 m²), Deluxe Ocean-View (33 m²), Junior Suite (43 m²), Family Corner (46 m²) and Family Complex (46 m², connecting-style layout). Rooms come with air-conditioning, a fridge, tea/coffee tray, flat-screen TV and free Wi-Fi; some have a terrace with sea or pool views.",
+    "The family rooms are the value: they sleep 4–5 with extra beds and up to two bathrooms. The hotel is a refurbished 1989 building, so expect dated corridors, not glass-and-marble."
+  ],
+  "downsides": [
+    "Pool closes for maintenance on several 2027 dates — including 13 Jan, 22–26 Feb and 17 Mar — right inside our sampling window.",
+    "Rooms are small and dated (opened 1989); guests mention bathroom quirks (door frame, slippery floor, no slippers), and the front desk is not 24-hour (07:00–01:00)."
+  ],
+  "who_for": [
+    "Families who want the Jungmun Tourist Complex on foot.",
+    "Budget travellers who still want a pool and a beach nearby.",
+    "Travellers without a car — the 600 airport bus stops outside."
+  ],
+  "who_not": [
+    "Anyone booking a pool-focused winter trip during the maintenance dates.",
+    "Guests who want a modern, spacious 4-star room."
+  ],
+  "faq": [
+    {
+      "q": "Can Bloom Jeju Hotel guests use the pool at The Suites Hotel?",
+      "a": "Yes. Bloom shares the outdoor pool (heated in some seasons) and dining facilities with The Suites Hotel Jeju next door."
+    },
+    {
+      "q": "When is the pool closed for maintenance?",
+      "a": "The hotel lists closures on several dates in 2027, including 13 Jan, 22–26 Feb and 17 Mar — check your dates before booking."
+    },
+    {
+      "q": "How do I get there from the airport?",
+      "a": "Airport limousine bus 600 stops right in front of the hotel (about 50–60 minutes)."
+    },
+    {
+      "q": "How much does a night cost in January–March?",
+      "a": "Our weekday samples for 2027 were ₩64,076 (Jan 13), ₩61,512 (Feb 10) and ₩80,605 (Mar 10) — a ₩68,731 average, about $52."
+    }
+  ],
+  "card_blurb": "Jungmun value: shares The Suites Hotel pool, Saekdal Beach 590 m, 600 bus at the door.",
+  "tags": [
+    "jungmun",
+    "jungmun tourist complex",
+    "seogwipo",
+    "saekdal beach",
+    "pool",
+    "family",
+    "budget",
+    "teddy bear museum"
+  ],
+  "pillar_blurb": "A 3-star price inside the Jungmun Tourist Complex with shared access to The Suites Hotel's pool — Jan–Mar average ₩68,731 ($52), 590 m from Saekdal Beach.",
+  "pinterest": {
+    "title": "Bloom Jeju Hotel: $52 Jungmun Stay Sharing a 5-Star Pool Next Door",
+    "description": "Staying in Jungmun on a budget? Bloom Jeju Hotel is a 3-star hotel inside the Jungmun Tourist Complex that shares The Suites Hotel's outdoor pool, 590 m from Saekdal Beach and with the 600 airport bus at the door. See Jan–Mar 2027 rates (avg ₩68,731 / $52), pool closure dates to avoid, room types and booking links in this full hotel review. #JejuHotels #Jungmun #JejuBudget #Seogwipo #JejuTravel",
+    "board": "Jeju Budget Hotels",
+    "angle": "Cheap room + 5-star pool access"
+  },
+  "city": "jeju",
+  "area_short": "Jungmun",
+  "address_local": "제주특별자치도 서귀포시 중문관광로72번길 53",
+  "metro": {
+    "station": "Jungmun bus stop",
+    "lines": "Airport limousine 600",
+    "distance": "29.5 km to CJU airport",
+    "walk": "50–60 min by car",
+    "kind": "bus"
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Outdoor pool and hotel buildings lit up at dusk at Bloom Jeju Hotel in Jungmun",
+    "caption": "Actual hotel photo — pool and exterior of Bloom Jeju Hotel (Trip.com property gallery).",
+    "credit": "Bloom Jeju Hotel (property photo, via Trip.com)",
+    "source": "Trip.com hotel photo",
+    "source_url": "https://www.trip.com/hotels/seogwipo-hotel-detail-988332/jeju-hana-hotel/",
+    "page_url": "https://www.trip.com/hotels/seogwipo-hotel-detail-988332/jeju-hana-hotel/",
+    "license": "Hotel property photo from the hotel's Trip.com listing — not a free stock photo; credit the hotel / Trip.com and confirm reuse permission before commercial republication.",
+    "actual_hotel_photo": true
+  }
+}
