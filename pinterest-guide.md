@@ -4,7 +4,7 @@
 
 - 데이터 파일: `pinterest-pins.json` (제목·설명·보드·URL·이미지 경로·글자수)
 - 핀 이미지: `images/pins/*.jpg` — 1000×1500px(2:3) 세로형, 바로 업로드 가능
-- 연결 URL 규칙: `https://gyounghomin-bot.github.io/en-travel-blog/...` (GitHub Pages 주소 기준)
+- 연결 URL 규칙: `https://asianbudgetstays.github.io/Asianbudgetstays/...` (GitHub Pages 주소 기준)
 - ⚠️ 리포지토리 이름이 바뀌면 `site.config.json`의 `githubRepo`를 고치고 `python3 tools/build.py`를 다시 실행하면 모든 URL·핀·가이드가 한 번에 갱신됩니다.
 
 ## 추천 보드
@@ -38,7 +38,7 @@
 3. **링크는 반드시 내 블로그 글:** 핀에 아고다·트립닷컴 제휴 링크를 직접 넣지 말고, 위 `url`(내 글)만 연결합니다. (Pinterest는 리다이렉트·단축 URL을 차단할 수 있고, 제휴 링크는 글 본문을 거쳐야 추적이 깔끔합니다.)
 4. **제목·설명은 그대로 붙여넣기:** 제목은 100자, 설명은 500자 이내로 검증된 값입니다. 설명 끝의 해시태그는 그대로 둬도 됩니다.
 5. **핀 3개 이상 돌리기:** 반응이 좋은 글은 같은 URL로 다른 이미지·문구(가격형 "From $50", 비교형 "Agoda vs Trip.com")를 만들어 추가 핀을 올리면 좋습니다. 첫 2주는 1글 1핀으로 시작해도 됩니다.
-6. **리치 핀(Rich Pins):** 도메인 인증 후 켜면 글 제목·설명이 자동으로 핀에 붙습니다. (GitHub Pages 도메인 `gyounghomin-bot.github.io` 인증 필요)
+6. **리치 핀(Rich Pins):** 도메인 인증 후 켜면 글 제목·설명이 자동으로 핀에 붙습니다. (GitHub Pages 도메인 `Asianbudgetstays.github.io` 인증 필요)
 7. **글자수 확인:** 수정할 때는 `python3 tools/build.py`를 다시 실행하세요. 100자·500자를 넘으면 빌드가 에러로 멈춥니다.
 
 ## 핀별 상세 (복사용)
@@ -46,7 +46,7 @@
 ### 1. pillar-shanghai-where-to-stay — Where to Stay in Shanghai on a Budget (2027): 10 Best Hotels Under $150
 
 - 보드: **Shanghai Travel Guide – Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/pillars/where-to-stay-in-shanghai-on-a-budget.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-shanghai-on-a-budget.html`
 - 이미지: `images/pins/pillar-shanghai-where-to-stay.jpg` (1000×1500)
 - 제목(71/100자): `Where to Stay in Shanghai on a Budget (2027): 10 Best Hotels Under $150`
 - 설명(351/500자):
@@ -56,7 +56,7 @@
 ### 2. hotel-01-sushi-light-luxury-hotel — Sushi Light Luxury Hotel Shanghai: $69 Stay 3 Min From Yuyuan Garden
 
 - 보드: **Shanghai Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/sushi-light-luxury-hotel.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/sushi-light-luxury-hotel.html`
 - 이미지: `images/pins/hotel-01-sushi-light-luxury-hotel.jpg` (1000×1500)
 - 제목(68/100자): `Sushi Light Luxury Hotel Shanghai: $69 Stay 3 Min From Yuyuan Garden`
 - 설명(407/500자):
@@ -66,7 +66,7 @@
 ### 3. hotel-02-yitel-premium-nanjingdonglu — Yitel Premium Nanjing Road Review: 4-Star Shanghai Hotel From $79
 
 - 보드: **Shanghai Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/yitel-premium-nanjingdonglu.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/yitel-premium-nanjingdonglu.html`
 - 이미지: `images/pins/hotel-02-yitel-premium-nanjingdonglu.jpg` (1000×1500)
 - 제목(65/100자): `Yitel Premium Nanjing Road Review: 4-Star Shanghai Hotel From $79`
 - 설명(432/500자):
@@ -76,7 +76,7 @@
 ### 4. hotel-03-central-hotel-shanghai — Central Hotel Shanghai Review: Spacious Classic 4-Star From $116
 
 - 보드: **Shanghai Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/central-hotel-shanghai.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/central-hotel-shanghai.html`
 - 이미지: `images/pins/hotel-03-central-hotel-shanghai.jpg` (1000×1500)
 - 제목(64/100자): `Central Hotel Shanghai Review: Spacious Classic 4-Star From $116`
 - 설명(370/500자):
@@ -86,7 +86,7 @@
 ### 5. hotel-04-ji-hotel-people-square-fujian-middle — JI Hotel People's Square Shanghai Review: Clean Chain Stay From $90
 
 - 보드: **Shanghai Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/ji-hotel-people-square-fujian-middle.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/ji-hotel-people-square-fujian-middle.html`
 - 이미지: `images/pins/hotel-04-ji-hotel-people-square-fujian-middle.jpg` (1000×1500)
 - 제목(67/100자): `JI Hotel People's Square Shanghai Review: Clean Chain Stay From $90`
 - 설명(376/500자):
@@ -96,7 +96,7 @@
 ### 6. hotel-05-bund-riverside-treasury-hotel — Shanghai Bund Riverside Treasury Hotel Review: North Bund From $96
 
 - 보드: **Shanghai Boutique & River View Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/bund-riverside-treasury-hotel.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/bund-riverside-treasury-hotel.html`
 - 이미지: `images/pins/hotel-05-bund-riverside-treasury-hotel.jpg` (1000×1500)
 - 제목(66/100자): `Shanghai Bund Riverside Treasury Hotel Review: North Bund From $96`
 - 설명(350/500자):
@@ -106,7 +106,7 @@
 ### 7. hotel-06-jinjiang-metropolo-xintiandi — Jinjiang Metropolo Xintiandi Review: Quiet 4-Star Shanghai Hotel From $50
 
 - 보드: **Shanghai Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/jinjiang-metropolo-xintiandi.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/jinjiang-metropolo-xintiandi.html`
 - 이미지: `images/pins/hotel-06-jinjiang-metropolo-xintiandi.jpg` (1000×1500)
 - 제목(73/100자): `Jinjiang Metropolo Xintiandi Review: Quiet 4-Star Shanghai Hotel From $50`
 - 설명(386/500자):
@@ -116,7 +116,7 @@
 ### 8. hotel-07-city-hotel-shanghai — City Hotel Shanghai Review: Quiet Huaihai Road 4-Star From $63
 
 - 보드: **Shanghai Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/city-hotel-shanghai.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/city-hotel-shanghai.html`
 - 이미지: `images/pins/hotel-07-city-hotel-shanghai.jpg` (1000×1500)
 - 제목(62/100자): `City Hotel Shanghai Review: Quiet Huaihai Road 4-Star From $63`
 - 설명(360/500자):
@@ -126,7 +126,7 @@
 ### 9. hotel-08-jianguo-hidden-hotel-lujiazui — Jianguo HIDDEN Hotel Lujiazui Review: New-Build Shanghai 4-Star From $73
 
 - 보드: **Shanghai Budget Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/jianguo-hidden-hotel-lujiazui.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/jianguo-hidden-hotel-lujiazui.html`
 - 이미지: `images/pins/hotel-08-jianguo-hidden-hotel-lujiazui.jpg` (1000×1500)
 - 제목(72/100자): `Jianguo HIDDEN Hotel Lujiazui Review: New-Build Shanghai 4-Star From $73`
 - 설명(376/500자):
@@ -136,7 +136,7 @@
 ### 10. hotel-09-the-yard-boutique-hotel — The Yard Boutique Hotel Shanghai Review: $53 Stay Near Hongqiao Airport
 
 - 보드: **Shanghai Airport & Layover Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/the-yard-boutique-hotel.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/the-yard-boutique-hotel.html`
 - 이미지: `images/pins/hotel-09-the-yard-boutique-hotel.jpg` (1000×1500)
 - 제목(71/100자): `The Yard Boutique Hotel Shanghai Review: $53 Stay Near Hongqiao Airport`
 - 설명(356/500자):
@@ -146,7 +146,7 @@
 ### 11. hotel-10-novotel-shanghai-clover — Novotel Shanghai Clover Review: 5-Star Stay Near Shanghai Disneyland From $101
 
 - 보드: **Shanghai Disney Travel & Hotels**
-- 링크: `https://gyounghomin-bot.github.io/en-travel-blog/hotels/novotel-shanghai-clover.html`
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/novotel-shanghai-clover.html`
 - 이미지: `images/pins/hotel-10-novotel-shanghai-clover.jpg` (1000×1500)
 - 제목(78/100자): `Novotel Shanghai Clover Review: 5-Star Stay Near Shanghai Disneyland From $101`
 - 설명(380/500자):

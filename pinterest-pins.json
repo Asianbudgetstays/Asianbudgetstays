@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-12-26",
   "site": "Asia Budget Stays",
-  "base_url": "https://gyounghomin-bot.github.io/en-travel-blog",
-  "note": "Pin URLs use the GitHub Pages address https://<username>.github.io/<repo>/. They were built with githubUser=gyounghomin-bot and githubRepo=en-travel-blog. If the repository name changes, edit site.config.json and run python3 tools/build.py.",
+  "base_url": "https://asianbudgetstays.github.io/Asianbudgetstays",
+  "note": "Pin URLs use the GitHub Pages address https://<username>.github.io/<repo>/. They were built with githubUser=Asianbudgetstays and githubRepo=Asianbudgetstays. If the repository name changes, edit site.config.json and run python3 tools/build.py.",
   "pin_size": "1000 x 1500 px (2:3) — Pinterest standard",
   "boards": [
     {
@@ -63,7 +63,7 @@
         "shanghai travel guide",
         "budget hotels shanghai"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/pillars/where-to-stay-in-shanghai-on-a-budget.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-shanghai-on-a-budget.html",
       "url_path": "/pillars/where-to-stay-in-shanghai-on-a-budget.html",
       "image": "images/pins/pillar-shanghai-where-to-stay.jpg",
       "title_length": 71,
@@ -85,7 +85,7 @@
         "budget hotel shanghai",
         "sushi light luxury hotel"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/sushi-light-luxury-hotel.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/sushi-light-luxury-hotel.html",
       "url_path": "/hotels/sushi-light-luxury-hotel.html",
       "image": "images/pins/hotel-01-sushi-light-luxury-hotel.jpg",
       "title_length": 68,
@@ -107,7 +107,7 @@
         "budget hotel shanghai",
         "yitel premium (nanjing road)"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/yitel-premium-nanjingdonglu.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/yitel-premium-nanjingdonglu.html",
       "url_path": "/hotels/yitel-premium-nanjingdonglu.html",
       "image": "images/pins/hotel-02-yitel-premium-nanjingdonglu.jpg",
       "title_length": 65,
@@ -129,7 +129,7 @@
         "budget hotel shanghai",
         "central hotel shanghai"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/central-hotel-shanghai.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/central-hotel-shanghai.html",
       "url_path": "/hotels/central-hotel-shanghai.html",
       "image": "images/pins/hotel-03-central-hotel-shanghai.jpg",
       "title_length": 64,
@@ -151,7 +151,7 @@
         "budget hotel shanghai",
         "ji hotel (people's square)"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/ji-hotel-people-square-fujian-middle.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/ji-hotel-people-square-fujian-middle.html",
       "url_path": "/hotels/ji-hotel-people-square-fujian-middle.html",
       "image": "images/pins/hotel-04-ji-hotel-people-square-fujian-middle.jpg",
       "title_length": 67,
@@ -173,7 +173,7 @@
         "budget hotel shanghai",
         "bund riverside treasury hotel"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/bund-riverside-treasury-hotel.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/bund-riverside-treasury-hotel.html",
       "url_path": "/hotels/bund-riverside-treasury-hotel.html",
       "image": "images/pins/hotel-05-bund-riverside-treasury-hotel.jpg",
       "title_length": 66,
@@ -195,7 +195,7 @@
         "budget hotel shanghai",
         "jinjiang metropolo xintiandi"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/jinjiang-metropolo-xintiandi.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/jinjiang-metropolo-xintiandi.html",
       "url_path": "/hotels/jinjiang-metropolo-xintiandi.html",
       "image": "images/pins/hotel-06-jinjiang-metropolo-xintiandi.jpg",
       "title_length": 73,
@@ -217,7 +217,7 @@
         "budget hotel shanghai",
         "city hotel shanghai"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/city-hotel-shanghai.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/city-hotel-shanghai.html",
       "url_path": "/hotels/city-hotel-shanghai.html",
       "image": "images/pins/hotel-07-city-hotel-shanghai.jpg",
       "title_length": 62,
@@ -239,7 +239,7 @@
         "budget hotel shanghai",
         "jianguo hidden hotel (lujiazui)"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/jianguo-hidden-hotel-lujiazui.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/jianguo-hidden-hotel-lujiazui.html",
       "url_path": "/hotels/jianguo-hidden-hotel-lujiazui.html",
       "image": "images/pins/hotel-08-jianguo-hidden-hotel-lujiazui.jpg",
       "title_length": 72,
@@ -261,7 +261,7 @@
         "budget hotel shanghai",
         "the yard boutique hotel"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/the-yard-boutique-hotel.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/the-yard-boutique-hotel.html",
       "url_path": "/hotels/the-yard-boutique-hotel.html",
       "image": "images/pins/hotel-09-the-yard-boutique-hotel.jpg",
       "title_length": 71,
@@ -283,7 +283,7 @@
         "budget hotel shanghai",
         "novotel shanghai clover"
       ],
-      "url": "https://gyounghomin-bot.github.io/en-travel-blog/hotels/novotel-shanghai-clover.html",
+      "url": "https://asianbudgetstays.github.io/Asianbudgetstays/hotels/novotel-shanghai-clover.html",
       "url_path": "/hotels/novotel-shanghai-clover.html",
       "image": "images/pins/hotel-10-novotel-shanghai-clover.jpg",
       "title_length": 78,
