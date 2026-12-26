@@ -64,6 +64,8 @@ USD_KRW = int(FX["usdKrw"])
 SITE_NAME = SITE["name"]
 BASE_URL = SITE["baseUrl"].rstrip("/")
 UPDATED = SITE["updated"]
+# Google Analytics 4 measurement ID (site.config.json -> site.ga4MeasurementId).
+GA4_ID = (SITE.get("ga4MeasurementId") or "").strip()
 
 HERO_PHOTO = SITE.get("heroPhoto") or {}
 HERO_IMAGE = (
@@ -325,6 +327,27 @@ THEME_BOOT = (
 )
 
 
+def ga4_tag() -> str:
+    """Google Analytics 4 gtag.js snippet for every page <head>.
+
+    Empty when site.ga4MeasurementId is blank, so analytics can be switched
+    off from site.config.json alone.
+    """
+    if not GA4_ID:
+        return ""
+    gid = e(GA4_ID)
+    return (
+        "<!-- Google tag (gtag.js) -->\n"
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
+        "<script>\n"
+        "window.dataLayer = window.dataLayer || [];\n"
+        "function gtag(){dataLayer.push(arguments);}\n"
+        "gtag('js', new Date());\n"
+        f"gtag('config', '{gid}');\n"
+        "</script>\n"
+    )
+
+
 def head(*, title, desc, canonical_path, root, jsonld_blocks=(), og_type="website", og_image=None) -> str:
     og_image = og_image or HERO_IMAGE
     canonical = BASE_URL + canonical_path
@@ -362,6 +385,7 @@ def head(*, title, desc, canonical_path, root, jsonld_blocks=(), og_type="websit
         "<!-- AGODA_VERIFICATION_META -->\n"
         + (SITE.get("agodaVerificationMeta", "").strip() + "\n" if SITE.get("agodaVerificationMeta", "").strip() else "")
         + (f'<meta name="google-site-verification" content="{e(SITE["googleSiteVerification"].strip())}">\n' if SITE.get("googleSiteVerification", "").strip() else "")
+        + ga4_tag()
         + "</head>\n"
     )
 
@@ -1225,7 +1249,7 @@ def build_about() -> str:
     <p>Booking links on this site go to Agoda and Trip.com. When you book through them, those companies pay us a commission. You pay the same price you would pay by going to their sites directly. Commissions never change which hotels we include or what we write about them.</p>
 
     <h2 id="privacy">Privacy</h2>
-    <p>We keep this simple. This website sets no tracking cookies and runs no analytics scripts. Your light/dark theme preference is stored only in your own browser (local storage) and is never sent to us. When you click a booking link, you leave this site and the partner's own privacy policy and cookies apply.</p>
+    <p>We keep this simple. This website uses Google Analytics 4 (Google LLC) to count page views and see which guides readers find useful. The tag sets first-party cookies in your browser and sends usage data to Google — the pages you view, approximate location (from IP address), device and browser type, and the site you arrived from. We do not send names, email addresses or other details that identify you directly, and we do not use this data for advertising. You can block the tag with a browser content blocker or Google's opt-out browser add-on. Your light/dark theme preference is stored only in your own browser (local storage) and is never sent to us. When you click a booking link, you leave this site and the partner's own privacy policy and cookies apply.</p>
     {contact_html}
   </div>
 </div>
@@ -1717,6 +1741,13 @@ def main() -> int:
             errors.append(f"{rel}: no sponsored affiliate links")
         if 'name="description"' not in text:
             errors.append(f"{rel}: missing meta description")
+        if GA4_ID:
+            if f'googletagmanager.com/gtag/js?id={GA4_ID}' not in text:
+                errors.append(f"{rel}: missing GA4 gtag.js loader for {GA4_ID}")
+            if f"gtag('config', '{GA4_ID}')" not in text:
+                errors.append(f"{rel}: missing GA4 config call for {GA4_ID}")
+    if GA4_ID and not re.fullmatch(r"G-[A-Z0-9]{4,}", GA4_ID):
+        errors.append(f"site.ga4MeasurementId is not a GA4 measurement ID: {GA4_ID!r}")
 
     print(f"Built {len(html_files)} pages, {len(HOTELS)} covers, {len(pins['pins'])} Pinterest pins.")
     print(f"FX: 1 USD = {USD_KRW:,} KRW (as of {FX['asOf']})")

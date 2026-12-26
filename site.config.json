@@ -14,6 +14,8 @@
     "contactEmail": "",
     "agodaVerificationMeta": "",
     "googleSiteVerification": "yPxLcDVxdsW7t3vhbK4wvolvaYtFQ8vvjzPATGhUbBU",
+    "ga4MeasurementId": "G-PHJHZTT217",
+    "_ga4Note": "Google Analytics 4 measurement ID (GA4 admin > 데이터 스트림 > Asian Budget Stays). When set, tools/build.py adds the gtag.js snippet to the <head> of every page. Leave empty to turn analytics off.",
     "heroPhoto": {
       "file": "images/hero-shanghai.jpg",
       "alt": "Shanghai skyline at night: the Oriental Pearl Tower and Pudong skyscrapers lit up across the Huangpu River",

@@ -2,7 +2,7 @@
 
 2026-12-26 제작 · 첫 도시: **상하이** (필라 가이드 1편 + 호텔 리뷰 10편) · 사이트 이름(브랜드)은 임시로 `Asia Budget Stays`로 정해 두었습니다 (`site.config.json`에서 한 번에 바꿀 수 있음).
 
-빌드 도구 없이 GitHub Pages에 그대로 올리면 바로 열리는 순수 HTML/CSS/JS 사이트입니다. 외부 폰트·트래커·쿠키 없음.
+빌드 도구 없이 GitHub Pages에 그대로 올리면 바로 열리는 순수 HTML/CSS/JS 사이트입니다. 외부 폰트 없음. 외부 스크립트는 Google Analytics 4(gtag.js, `site.config.json`의 `site.ga4MeasurementId`) 하나뿐이며, 이 값을 비우고 빌드하면 분석 스크립트가 전 페이지에서 빠집니다.
 
 ---
 
@@ -103,6 +103,16 @@ gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
 - **자동:** 아고다 파트너센터에서 받은 메타태그 문자열을 `site.config.json`의 `site.agodaVerificationMeta`에 넣고 `python3 tools/build.py` → 모든 페이지에 자동 삽입됩니다.
 - **수동:** 각 HTML 파일에서 `<!-- AGODA_VERIFICATION_META -->` 바로 아래 줄에 붙여넣어도 됩니다.
 - HTML 파일 업로드 방식이면 인증 파일(예: `agoda-verification.html`)을 이 폴더 루트에 그대로 두면 됩니다.
+
+---
+
+## 4-1. Google Analytics 4 (GA4)
+
+- GA4 계정/속성 `Asian Budget Stays`, 웹 데이터 스트림 `Asian Budget Stays` (`https://asianbudgetstays.github.io/Asianbudgetstays/`), 측정 ID **`G-PHJHZTT217`**.
+- 측정 ID는 `site.config.json`의 `site.ga4MeasurementId`에 있습니다. `python3 tools/build.py`를 실행하면 모든 HTML 페이지(홈·필라·호텔 10편·about·404) `<head>` 끝에 gtag.js 스니펫이 자동 삽입되고, 빌드 검증이 14개 페이지 모두에 스니펫이 들어갔는지 확인합니다.
+- 스니펫은 `gtag.js` 직접 설치 방식(`googletagmanager.com/gtag/js?id=G-…` + `gtag('config', 'G-…')`)입니다. GA4 관리 화면이 함께 제시한 GTM 컨테이너(`GTM-PNMV7QVF`)는 쓰지 않습니다.
+- 끄려면 `site.ga4MeasurementId`를 빈 문자열로 두고 다시 빌드하면 됩니다.
+- 방문자 수·조회수는 `https://analytics.google.com/` → 보고서 → `참여도 > 개요`(실시간은 `보고서 > 실시간`)에서 확인합니다.
 
 ---
 
