@@ -361,6 +361,7 @@ def head(*, title, desc, canonical_path, root, jsonld_blocks=(), og_type="websit
         f"{ld}\n"
         "<!-- AGODA_VERIFICATION_META -->\n"
         + (SITE.get("agodaVerificationMeta", "").strip() + "\n" if SITE.get("agodaVerificationMeta", "").strip() else "")
+        + (f'<meta name="google-site-verification" content="{e(SITE["googleSiteVerification"].strip())}">\n' if SITE.get("googleSiteVerification", "").strip() else "")
         + "</head>\n"
     )
 
