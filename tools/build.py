@@ -128,11 +128,15 @@ def trip_url(h: dict) -> str:
 
 
 def agoda_url(h: dict) -> str:
-    """English Agoda partner link (hl=ko-kr -> hl=en-us, cid kept in config)."""
+    """English Agoda partner link: official Text Link format (hl=en-us) plus
+    currency=USD. Note: Agoda still localises the UI from the visitor's browser
+    language (Accept-Language) — no URL parameter overrides that — but hl/currency
+    set the English + USD default for visitors without a Korean-language browser.
+    """
     a = AFF["agoda"]
     return (
         f"https://{a['domain']}/partners/partnersearch.aspx?pcs={a['pcs']}"
-        f"&cid={a['cid']}&hl={a['hl']}&hid={h['agoda_hid']}"
+        f"&cid={a['cid']}&hl={a['hl']}&currency={a.get('currency', 'USD')}&hid={h['agoda_hid']}"
     )
 
 
@@ -1648,7 +1652,8 @@ def main() -> int:
                 if "kr.trip.com" in u:
                     errors.append(f"{h['slug']} trip_url still uses kr.trip.com")
             else:
-                for need in [f"cid={AFF['agoda']['cid']}", "hl=en-us", f"hid={h['agoda_hid']}"]:
+                for need in [f"cid={AFF['agoda']['cid']}", "hl=en-us",
+                             f"currency={AFF['agoda'].get('currency', 'USD')}", f"hid={h['agoda_hid']}"]:
                     if need not in u:
                         errors.append(f"{h['slug']} agoda_url missing {need}")
                 if "hl=ko-kr" in u:

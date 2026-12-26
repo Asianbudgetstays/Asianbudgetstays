@@ -38,8 +38,9 @@
     "agoda": {
       "domain": "www.agoda.com",
       "pcs": "1",
-      "cid": "1982479",
-      "hl": "en-us"
+      "cid": "1982481",
+      "hl": "en-us",
+      "currency": "USD"
     }
   },
   "fx": {
