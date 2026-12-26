@@ -79,8 +79,8 @@ gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
 
 | 항목 | 현재 값 (기존 한국용 유지) | 바뀐 부분 |
 |---|---|---|
-| 트립닷컴 | `domain: www.trip.com` · `allianceId: 10691199` · `sid: 332068808` · `locale: en-US` · `curr: USD` | `kr.trip.com` → `www.trip.com`, 링크 끝에 `&locale=en-US&curr=USD` 추가 |
-| 아고다 | `cid: 1975609` · `hl: en-us` · `pcs: 1` | `hl=ko-kr` → `hl=en-us` |
+| 트립닷컴 | `domain: www.trip.com` · `allianceId: 10691199` · `sid: 339206841` · `locale: en-US` · `curr: USD` | `kr.trip.com` → `www.trip.com`, 링크 끝에 `&locale=en-US&curr=USD` 추가 |
+| 아고다 | `cid: 1982479` · `hl: en-us` · `pcs: 1` | `hl=ko-kr` → `hl=en-us` |
 
 - 호텔별 `trip_sub3`(광고ID `D2264xxxx`)는 `data/hotels/<slug>.json`의 `trip_ad_id`에 있습니다.
 - 트립닷컴에서 **영문 사이트용 새 SID**를 발급받으면: `site.config.json`의 `trip.sid`를 바꾸고(필요시 `trip_ad_id`도 호텔별로 새로 발급받아 교체) → `python3 tools/build.py`.

@@ -18,7 +18,7 @@
     "trip": {
       "domain": "www.trip.com",
       "allianceId": "10691199",
-      "sid": "332068808",
+      "sid": "339206841",
       "tripSub1": "",
       "locale": "en-US",
       "curr": "USD"
@@ -26,7 +26,7 @@
     "agoda": {
       "domain": "www.agoda.com",
       "pcs": "1",
-      "cid": "1975609",
+      "cid": "1982479",
       "hl": "en-us"
     }
   },
