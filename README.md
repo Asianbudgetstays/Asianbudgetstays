@@ -143,7 +143,7 @@ gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
 
 - `pinterest-pins.json`: 핀 **47개** (도시 필라 5 + 호텔 42). 각 핀에 `title`(≤100자), `description`(≤500자), `board`, `city`, `city_name`, `url`, `image`, `keywords`, `title_length`, `description_length`. 상하이 핀 id는 기존 `pillar-shanghai-where-to-stay` / `hotel-01-…`~`hotel-10-…` 그대로 유지, 새 도시는 `pillar-<city>-where-to-stay` / `hotel-<city>-01-<slug>` 형식.
 - `pinterest-guide.md`: 보드 13개 추천, 업로드 순서, 복사용 문구 47개.
-- `images/pins/*.jpg`: 1000×1500(2:3) 핀 이미지 47장 — 바로 업로드 가능 (`python3 tools/make_pins.py`).
+- `images/pins/*.jpg`: 1000×1500(2:3) 핀 이미지 47장 — 호텔 커버(42장)·도시 히어로(5장) 실제 사진 기반, 하단 그라데이션에 뱃지·호텔명·가격·브랜드만 표기. 바로 업로드 가능 (`python3 tools/make_pins.py`).
 - 핀 URL은 `https://asianbudgetstays.github.io/Asianbudgetstays/...` 기준. 리포 이름이 바뀌면 config 수정 후 재빌드.
 
 ---

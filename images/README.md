@@ -1,6 +1,6 @@
 # 사진 출처 · 라이선스 (images/)
 
-갱신: 2026-12-26 · 도시 히어로 5장(Pexels 예시 사진) + 호텔 커버 42장(실제 호텔 사진) + 핀 이미지 47장(생성물).
+갱신: 2026-12-26 · 도시 히어로 5장(Pexels 예시 사진) + 호텔 커버 42장(실제 호텔 사진) + 핀 이미지 47장(호텔 커버·도시 히어로 실사 기반 가공).
 
 ## 1. 도시 히어로 — `images/hero-<city>.jpg` (1200×900, 4:3, Pexels License)
 
@@ -66,7 +66,7 @@ Pexels License(무료 상업적 이용 가능·출처 표시 의무 없음) 사�
 ## 3. 그 밖의 파일
 
 - `hotels/<slug>/cover.svg`, `hero-shanghai.svg` — 이전 자체 제작 SVG 일러스트. 사진이 없을 때만 쓰는 폴백(현재 어떤 페이지에서도 참조하지 않음).
-- `pins/<pin-id>.jpg` — 핀터레스트용 1000×1500(2:3) 핀 이미지 47장 (`tools/make_pins.py`로 생성; 도시별 그라디언트+스카이라인 일러스트, 사진 아님).
+- `pins/<pin-id>.jpg` — 핀터레스트용 1000×1500(2:3) 핀 이미지 47장 (`tools/make_pins.py`로 생성; 호텔 핀 42장은 `hotels/<slug>/cover.jpg` 실제 호텔 사진, 도시 필라 핀 5장은 `hero-<city>.jpg` 도시 사진을 center-crop해 상단 약 70%에 배치하고, 하단 약 30% 어두운 그라데이션 위에 도시/지역 뱃지·호텔명(또는 가이드 제목)·`$평균가 / night`·Asia Budget Stays만 얹은 이미지). 사진 권리는 위 1·2절과 같습니다.
 - `../assets/img/favicon.svg`, `../assets/img/logo.svg` — 사이트 아이콘/로고.
 
 ## 4. 사진 교체·추가

@@ -5,119 +5,56 @@ Generate ready-to-upload Pinterest pin images (1000 x 1500, 2:3) with PIL.
 Usage (from the en-travel-blog folder, after tools/build.py):
     python3 tools/make_pins.py
 
-Reads pinterest-pins.json + data/hotels/*.json and writes images/pins/<pin id>.jpg
-for all 5 city pillars and 42 hotels. Uses the same gradient/skyline palette as
-the site covers, so pins match the blog.
+Reads pinterest-pins.json, data/hotels/*.json and the licensed photos in
+images/ and writes images/pins/<pin id>.jpg for all 5 city pillars and 42
+hotels:
+
+  * hotel pins  -> images/hotels/<hotel_slug>/cover.jpg  (real hotel photo)
+  * pillar pins -> images/hero-<city>.jpg                (city photo)
+
+Layout: the photo fills the full width and the top ~70% of the pin (centre
+cropped to 1000 x PHOTO_H, no text over it). The bottom ~30% is a dark
+gradient (rgba(0,0,0,0) -> rgba(12,14,18,0.88)) that carries only the
+city/area badge, the hotel name (or guide headline), the "$avg / night"
+price and the Asia Budget Stays wordmark.
 """
 
 from __future__ import annotations
 
 import json
 import pathlib
-import random
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 BASE = pathlib.Path(__file__).resolve().parent.parent
 W, H = 1000, 1500
+PHOTO_H = 1060  # top ~70.7% is the unobstructed photo
 
 FONT_DIR = pathlib.Path("/usr/share/fonts/truetype/liberation")
 SERIF_BOLD = FONT_DIR / "LiberationSerif-Bold.ttf"
 SANS = FONT_DIR / "LiberationSans-Regular.ttf"
 SANS_BOLD = FONT_DIR / "LiberationSans-Bold.ttf"
 
-PALETTES = {
-    "pillar": ("#141f47", "#b65f62"),
-    "yuyuan": ("#6f1d1b", "#d35400"),
-    "nanjing-road": ("#1f2b4d", "#3f6fb5"),
-    "people-square": ("#16323f", "#2f7f9d"),
-    "xintiandi": ("#4d2a17", "#dd8a3c"),
-    "huaihai-road": ("#2c451d", "#7aa64e"),
-    "lujiazui": ("#0d3450", "#2c7fb8"),
-    "north-bund": ("#3a1d4f", "#a4528a"),
-    "hongqiao": ("#493817", "#b58b3e"),
-    "disney": ("#1c2566", "#5b6ee0"),
-    # new cities
-    "myeongdong": ("#3a1d3f", "#b25a8c"),
-    "euljiro-sewoon": ("#1d2f45", "#4c7fae"),
-    "dongdaemun": ("#14283d", "#3d7db3"),
-    "insadong": ("#3b2a17", "#b07a3d"),
-    "hongdae": ("#3a1a2c", "#c2557c"),
-    "gangnam": ("#122c3c", "#2f7f9d"),
-    "seoul-station": ("#2a2a45", "#6a6ab0"),
-    "itaewon": ("#2f2138", "#8f5da8"),
-    "tapdong": ("#0d3450", "#2c7fb8"),
-    "yeondong": ("#1c3a52", "#3f85b5"),
-    "jeju-airport": ("#16323f", "#2f7f9d"),
-    "hamdeok": ("#0e4a52", "#2fa3a8"),
-    "seongsan": ("#153a33", "#3a9c7f"),
-    "aewol": ("#3a2f17", "#c08a3a"),
-    "jungmun": ("#1e3a1d", "#5a9c4e"),
-    "seogwipo-old-town": ("#2c3a4a", "#5b7fa8"),
-    "haeundae": ("#0d3450", "#2c7fb8"),
-    "gwangalli": ("#2a1d4a", "#7a5ad0"),
-    "seomyeon": ("#42210f", "#d06a2c"),
-    "busan-station": ("#1c2c44", "#3f6fb5"),
-    "nampo": ("#3a1f28", "#b5526a"),
-    "bugis-bras-basah": ("#1d2f45", "#4c7fae"),
-    "chinatown": ("#4a1a14", "#d0543a"),
-    "clarke-quay": ("#0e2f3f", "#2f8fa8"),
-    "orchard-road": ("#3a1d4f", "#a4528a"),
-    "little-india": ("#42220f", "#d07a2c"),
-    "harbourfront": ("#12334a", "#3585c0"),
-    "marina-bay-civic": ("#0d2560", "#3d6fd0"),
-    "katong": ("#1d3a3a", "#3d9c94"),
+WHITE = (255, 255, 255)
+GOLD = (255, 226, 168)
+DARK = (12, 14, 18)
+
+# Optional horizontal crop focus per photo (0 = left edge, 0.5 = centre,
+# 1 = right edge). Only needed when centre-cropping cuts off the subject.
+FOCUS_X = {
+    "hotel-gracery-seoul": 0.85,             # keep the HOTEL GRACERY sign in frame
+    "novotel-shanghai-clover": 0.30,        # keep the NOVOTEL roof sign in frame
+    "bund-riverside-treasury-hotel": 0.65,  # keep more of THE TREASURY sign
 }
-FALLBACK = list(PALETTES.values())
 
 
-def palette_for(key: str):
-    return PALETTES.get(key) or FALLBACK[sum(ord(ch) for ch in key) % len(FALLBACK)]
+def focus_for(key: str) -> float:
+    return FOCUS_X.get(key, 0.5)
 
 
 def hex_rgb(h: str):
     h = h.lstrip("#")
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
-
-
-def mix(a, b, t):
-    return tuple(int(round(a[i] + (b[i] - a[i]) * t)) for i in range(3))
-
-
-def gradient_bg(c1, c2):
-    img = Image.new("RGB", (W, H), c2)
-    px = img.load()
-    for y in range(H):
-        t = min(1.0, y / (H * 0.78))
-        col = mix(c1, c2, t ** 1.15)
-        for x in range(W):
-            px[x, y] = col
-    return img
-
-
-def skyline_layer(img, seed, top_min, top_max, base_y, fill=(12, 20, 44), alpha=230):
-    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(layer)
-    rnd = random.Random(seed)
-    x = -20
-    while x < W + 20:
-        w = rnd.randint(44, 112)
-        h = rnd.randint(top_min, top_max)
-        d.rectangle([x, base_y - h, x + w, base_y], fill=fill + (alpha,))
-        for _ in range(rnd.randint(0, 3)):
-            wx = x + rnd.randint(8, max(9, w - 18))
-            wy = base_y - h + rnd.randint(12, max(14, h - 26))
-            d.rectangle([wx, wy, wx + 8, wy + 11], fill=(255, 226, 168, 90))
-        x += w + rnd.randint(3, 16)
-    tx = rnd.randint(150, 720)
-    th = 430
-    top = base_y - th
-    d.rectangle([tx - 5, top, tx + 5, base_y], fill=fill + (alpha,))
-    for cy, r in [(base_y - th * 0.78, 26), (base_y - th * 0.50, 42), (base_y - th * 0.20, 30)]:
-        d.ellipse([tx - r, cy - r, tx + r, cy + r], fill=fill + (alpha,))
-    d.polygon([(tx - 22, base_y), (tx - 6, base_y - th * 0.32), (tx + 6, base_y - th * 0.32), (tx + 22, base_y)],
-              fill=fill + (alpha,))
-    img.paste(Image.alpha_composite(img.convert("RGBA"), layer).convert("RGB"))
 
 
 def wrap(draw, text, font, max_width):
@@ -134,100 +71,160 @@ def wrap(draw, text, font, max_width):
     return lines
 
 
-def fit_font(draw, text, path, max_width, max_lines, start, floor, max_height):
+def fit_font(draw, text, path, max_width, max_lines, start, floor, max_height=None):
     size = start
     while size >= floor:
         font = ImageFont.truetype(str(path), size)
         lines = wrap(draw, text, font, max_width)
-        lh = int(size * 1.08)
-        if len(lines) <= max_lines and len(lines) * lh <= max_height:
-            return font, lines, lh
-        size -= 4
+        lh = int(round(size * 1.08))
+        ok_h = max_height is None or len(lines) * lh <= max_height
+        if len(lines) <= max_lines and ok_h:
+            return font, lines, size
+        size -= 2
     font = ImageFont.truetype(str(path), floor)
-    return font, wrap(draw, text, font, max_width), int(floor * 1.08)
+    return font, wrap(draw, text, font, max_width), floor
 
 
-def draw_pin(pin, hotel, out_path):
-    pal_key = hotel["area_slug"] if hotel else pin.get("city", "pillar")
-    pal = palette_for(pal_key)
-    c1, c2 = hex_rgb(pal[0]), hex_rgb(pal[1])
-    img = gradient_bg(c1, c2)
-    img = img.convert("RGBA")
+def load_photo(path: pathlib.Path, w: int, h: int, focus_x: float) -> Image.Image:
+    """Centre-crop the source photo to w:h (filling the frame) and upscale."""
+    src = Image.open(path).convert("RGB")
+    sw, sh = src.size
+    target_ratio = w / h
+    src_ratio = sw / sh
+    if src_ratio > target_ratio:
+        # wider than target: crop the sides
+        cw = int(round(sh * target_ratio))
+        cx = int(round((sw - cw) * focus_x))
+        box = (cx, 0, cx + cw, sh)
+    else:
+        ch = int(round(sw / target_ratio))
+        cy = int(round((sh - ch) * 0.5))
+        box = (0, cy, sw, cy + ch)
+    img = src.crop(box).resize((w, h), Image.LANCZOS)
+    if img.width < w or img.height < h:  # upscaled: recover a bit of crispness
+        img = img.filter(ImageFilter.UnsharpMask(radius=1.4, percent=60, threshold=2))
+    return img
 
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    gd = ImageDraw.Draw(glow)
-    for r, a in [(280, 18), (215, 26), (150, 38), (98, 255)]:
-        gd.ellipse([845 - r, 430 - r, 845 + r, 430 + r], fill=(255, 226, 168, a))
-    img = Image.alpha_composite(img, glow).convert("RGB")
 
-    seed = ((hotel["rank"] * 131 if hotel else 777) + 5 + sum(ord(ch) for ch in pin["city"]) % 97)
-    skyline_layer(img, seed, 90, 300, 980, fill=(10, 16, 38), alpha=150)
-    skyline_layer(img, seed + 9, 60, 220, 1010, fill=(8, 12, 28), alpha=235)
+def build_background(photo: Image.Image) -> Image.Image:
+    """Photo on top; the bottom ~30% is a dark gradient over solid DARK."""
+    photo_h = photo.height
+    bg = Image.new("RGB", (W, H), DARK)
+    bg.paste(photo, (0, 0))
 
+    def smooth(t: float) -> float:
+        t = min(1.0, max(0.0, t))
+        return t * t * (3 - 2 * t)
+
+    # Darkness gradient: rgba(0,0,0,0) from ~57% -> rgba(12,14,18,0.88) at
+    # ~75%, then held at 0.88 to the bottom edge (over the DARK panel).
+    start, full = 840, 1120
+    # Photo bottom edge melts into the panel so no hard seam shows at PHOTO_H.
+    melt_start, melt_end = photo_h - 120, photo_h
     fade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     fd = ImageDraw.Draw(fade)
-    for y in range(760, H):
-        a = int(215 * min(1.0, (y - 760) / (H - 760)) ** 1.25)
-        fd.line([(0, y), (W, y)], fill=(6, 8, 16, a))
-    img = Image.alpha_composite(img.convert("RGBA"), fade).convert("RGB")
+    for y in range(start, H):
+        a = 0.88 * smooth((y - start) / (full - start))
+        fd.line([(0, y), (W, y)], fill=DARK + (int(round(255 * a)),))
+    for y in range(melt_start, melt_end):
+        a = smooth((y - melt_start) / (melt_end - melt_start))
+        fd.line([(0, y), (W, y)], fill=DARK + (int(round(255 * a)),))
+    return Image.alpha_composite(bg.convert("RGBA"), fade)
 
-    d = ImageDraw.Draw(img, "RGBA")
-    sans20 = ImageFont.truetype(str(SANS_BOLD), 26)
-    sans22 = ImageFont.truetype(str(SANS), 28)
-    sans24b = ImageFont.truetype(str(SANS_BOLD), 30)
 
+def draw_pin(pin, hotel, out_path: pathlib.Path):
     city_name = pin.get("city_name", "Shanghai")
-    d.text((64, 58), "ASIA BUDGET STAYS", font=sans20, fill=(255, 255, 255, 235))
-    right = f"{city_name.upper()} · 2027"
-    d.text((W - 64 - d.textlength(right, font=sans20), 58), right, font=sans20, fill=(255, 255, 255, 235))
-    d.line([(64, 108), (W - 64, 108)], fill=(255, 255, 255, 80), width=2)
-
-    chip_text = (hotel["area_short"].upper() if hotel else f"{city_name.upper()} HOTEL GUIDE")
-    chip_font = ImageFont.truetype(str(SANS_BOLD), 27)
-    cw = d.textlength(chip_text, font=chip_font)
-    if cw > 800:
-        chip_text = chip_text[:34].rstrip() + "…"
-        cw = d.textlength(chip_text, font=chip_font)
-    d.rounded_rectangle([64, 146, 64 + cw + 44, 204], radius=29, fill=(255, 255, 255, 38),
-                        outline=(255, 255, 255, 120), width=2)
-    d.text((86, 158), chip_text, font=chip_font, fill=(255, 255, 255, 240))
-
-    headline = hotel["short_name"] if hotel else (pin.get("pillar_headline") or f"Where to Stay in {city_name} on a Budget (2027)")
-    font, lines, lh = fit_font(d, headline, SERIF_BOLD, 660, max_lines=4, start=116, floor=60, max_height=520)
-    y = 250
-    for ln in lines:
-        d.text((64, y), ln, font=font, fill=(255, 255, 255, 255))
-        y += lh
-    y += 18
 
     if hotel:
-        price_y = 1026
-        big = hotel["money"]
-        f_big = ImageFont.truetype(str(SERIF_BOLD), 188)
-        d.text((64, price_y), big, font=f_big, fill=(255, 226, 168, 255))
-        bw = d.textlength(big, font=f_big)
-        f_mid = ImageFont.truetype(str(SANS_BOLD), 40)
-        d.text((64 + bw + 26, price_y + 54), "avg / night", font=f_mid, fill=(255, 255, 255, 245))
-        f_small = ImageFont.truetype(str(SANS), 30)
-        d.text((64 + bw + 28, price_y + 108), "Jan–Mar weekday average", font=f_small, fill=(255, 255, 255, 215))
-        d.text((64 + bw + 28, price_y + 150), f"₩{hotel['price_krw']:,} · taxes incl.", font=f_small, fill=(255, 255, 255, 215))
-        tail = " walk" if hotel.get("transit_kind", "metro") == "metro" else ""
-        facts = f"{hotel['metro']['station']} · {hotel['metro']['walk']}{tail}   |   Score {hotel['score']} / 10"
+        photo_path = BASE / "images" / "hotels" / pin["hotel_slug"] / "cover.jpg"
+        focus = focus_for(pin["hotel_slug"])
     else:
-        price_y = 1010
-        f_big = ImageFont.truetype(str(SERIF_BOLD), 94)
-        d.text((64, price_y), pin.get("pillar_price_line", "8 hotels"), font=f_big, fill=(255, 226, 168, 255))
-        f_mid = ImageFont.truetype(str(SANS_BOLD), 36)
-        d.text((64, price_y + 126), pin.get("pillar_sub1", ""), font=f_mid, fill=(255, 255, 255, 240))
-        d.text((64, price_y + 178), pin.get("pillar_sub2", ""), font=f_mid, fill=(255, 255, 255, 240))
-        facts = pin.get("pillar_facts", "")
+        photo_path = BASE / "images" / f"hero-{pin['city']}.jpg"
+        focus = focus_for(f"hero-{pin['city']}")
 
-    d.text((64, H - 108), facts, font=sans22, fill=(255, 255, 255, 220))
-    d.text((64, H - 56), "Full guide & prices on the blog →", font=sans24b, fill=(255, 226, 168, 240))
-    d.text((W - 64 - d.textlength("Asia Budget Stays", font=sans22), H - 56), "Asia Budget Stays",
-           font=sans22, fill=(255, 255, 255, 190))
+    photo = load_photo(photo_path, W, PHOTO_H, focus)
+    canvas = build_background(photo)
 
-    img.save(out_path, "JPEG", quality=88, optimize=True, progressive=True)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    M = 64  # side margin
+    max_w = W - 2 * M
+
+    def shadow_text(xy, text, font, fill, anchor=None, blur_layer=True):
+        """Soft drop shadow for legibility over the gradient edge."""
+        sx, sy = xy[0] + 2, xy[1] + 3
+        d.text((sx, sy), text, font=font, fill=(0, 0, 0, 150), anchor=anchor)
+        d.text(xy, text, font=font, fill=fill, anchor=anchor)
+
+    # --- badge: CITY · AREA ---------------------------------------------
+    if hotel:
+        area = hotel["area"].split(" (")[0].strip()
+        badge_text = f"{city_name.upper()} · {area.upper()}"
+    else:
+        badge_text = f"{city_name.upper()} · HOTEL GUIDE"
+    bsize = 24
+    while bsize > 16:
+        bfont = ImageFont.truetype(str(SANS_BOLD), bsize)
+        if d.textlength(badge_text, font=bfont) <= max_w - 44:
+            break
+        bsize -= 1
+    bfont = ImageFont.truetype(str(SANS_BOLD), bsize)
+    btw = d.textlength(badge_text, font=bfont)
+    badge_top = 1072
+    bh = 44
+    d.rounded_rectangle([M, badge_top, M + btw + 44, badge_top + bh], radius=bh // 2,
+                        fill=(255, 255, 255, 30), outline=(255, 255, 255, 120), width=2)
+    d.text((M + 22, badge_top + bh // 2 + 1), badge_text, font=bfont, fill=WHITE + (245,), anchor="lm")
+
+    # --- price row (anchored from the bottom) ---------------------------
+    price_baseline = 1404
+    if hotel:
+        price_text = hotel["money"]
+        ps = 92
+        pfont = ImageFont.truetype(str(SERIF_BOLD), ps)
+        while d.textlength(price_text, font=pfont) > max_w * 0.6 and ps > 60:
+            ps -= 4
+            pfont = ImageFont.truetype(str(SERIF_BOLD), ps)
+        pw = d.textlength(price_text, font=pfont)
+        shadow_text((M, price_baseline), price_text, pfont, GOLD + (255,), anchor="ls")
+        nfont = ImageFont.truetype(str(SANS_BOLD), 36)
+        shadow_text((M + pw + 16, price_baseline - 6), "/ night", nfont, WHITE + (240,), anchor="ls")
+    else:
+        line = pin.get("pillar_price_line", "8 hotels")
+        price_text = line.split("·")[-1].strip() if "·" in line else line
+        ps = 92
+        pfont = ImageFont.truetype(str(SERIF_BOLD), ps)
+        while d.textlength(price_text, font=pfont) > max_w * 0.66 and ps > 54:
+            ps -= 4
+            pfont = ImageFont.truetype(str(SERIF_BOLD), ps)
+        pw = d.textlength(price_text, font=pfont)
+        shadow_text((M, price_baseline), price_text, pfont, GOLD + (255,), anchor="ls")
+        nfont = ImageFont.truetype(str(SANS_BOLD), 36)
+        shadow_text((M + pw + 16, price_baseline - 6), "/ night", nfont, WHITE + (240,), anchor="ls")
+
+    # --- headline / hotel name (sits right above the price) -------------
+    name_bottom = price_baseline - ps - 16  # breathing room above the price
+    name_top_min = badge_top + bh + 20
+    avail_h = name_bottom - name_top_min
+    if hotel:
+        headline = hotel["short_name"]
+        font, lines, size = fit_font(d, headline, SERIF_BOLD, max_w, 2, 76, 42, max_height=avail_h)
+    else:
+        headline = pin.get("pillar_headline") or f"Where to Stay in {city_name} on a Budget (2027)"
+        font, lines, size = fit_font(d, headline, SERIF_BOLD, max_w, 3, 74, 40, max_height=avail_h)
+    lh = int(round(size * 1.08))
+    y = name_bottom - lh * len(lines)
+    for ln in lines:
+        shadow_text((M, y), ln, font, WHITE + (255,))
+        y += lh
+
+    # --- wordmark -------------------------------------------------------
+    wf = ImageFont.truetype(str(SANS_BOLD), 25)
+    d.line([(M, 1442), (W - M, 1442)], fill=(255, 255, 255, 70), width=2)
+    d.text((M, 1456), "Asia Budget Stays", font=wf, fill=WHITE + (235,))
+
+    out = Image.alpha_composite(canvas, layer).convert("RGB")
+    out.save(out_path, "JPEG", quality=88, optimize=True, progressive=True)
 
 
 def main():
@@ -238,8 +235,6 @@ def main():
         h = json.loads(p.read_text(encoding="utf-8"))
         h["usd"] = round(h["price_krw"] / fx)
         h["money"] = f"${h['usd']}"
-        h.setdefault("transit_kind", (h.get("metro") or {}).get("kind", "metro"))
-        h.setdefault("area_short", h["area"])
         hotels[h["slug"]] = h
     out_dir = BASE / "images" / "pins"
     out_dir.mkdir(parents=True, exist_ok=True)
