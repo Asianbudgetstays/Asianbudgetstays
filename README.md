@@ -31,11 +31,13 @@ en-travel-blog/
 │   ├── js/site.js                  테마 토글, 홈 검색/필터/정렬
 │   └── img/favicon.svg, logo.svg
 ├── images/
-│   ├── hero-shanghai.svg           홈·필라 대표 일러스트
-│   ├── hotels/<slug>/cover.svg     호텔별 커버 일러스트 (저작권 무관, 추후 사진 교체용 슬롯)
+│   ├── hero-shanghai.jpg           홈·필라 대표 사진 (1200×900, Pexels 무료 상업용 · 출처는 images/README.md)
+│   ├── hero-shanghai.svg           이전 자체 제작 일러스트 (사진이 없을 때만 쓰는 폴백)
+│   ├── hotels/<slug>/cover.jpg     호텔별 커버 사진 (1200×675, Pexels — 동네/객실 예시, 실제 호텔 사진 아님)
+│   ├── hotels/<slug>/cover.svg     이전 SVG 커버 (폴백 전용, 현재 미참조)
 │   ├── pins/<pin-id>.jpg           핀터레스트용 1000×1500 핀 이미지 11장
-│   └── README.md                   사진 교체 규칙
-├── data/hotels/<slug>.json         호텔별 원문 데이터 (가격·주소·장단점·FAQ·핀 문구)
+│   └── README.md                   사진 출처(작가·URL)·라이선스·교체 규칙
+├── data/hotels/<slug>.json         호텔별 원문 데이터 (가격·주소·장단점·FAQ·핀 문구·커버 사진 크레딧 `cover`)
 ├── site.config.json                사이트 이름·주소·제휴 ID·환율·아고다 인증 메타
 ├── tools/build.py                  위 데이터로 전체 사이트를 다시 생성하는 스크립트
 ├── tools/make_pins.py              핀 이미지(1000×1500 JPG) 생성 스크립트 (PIL)
@@ -69,7 +71,8 @@ gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
 ```
 
 - 몇 분 뒤 `https://gyounghomin-bot.github.io/en-travel-blog/` 열림.
-- 리포 이름을 다르게 정했다면 `site.config.json`의 `site.githubRepo`와 `site.baseUrl`을 고치고 `python3 tools/build.py` → `python3 tools/make_pins.py`를 다시 실행해 주세요. (canonical·sitemap·핀 URL이 한 번에 갱신됨)
+- 리포 이름을 다르게 정했다면 `site.config.json`의 `site.githubRepo`와 `site.baseUrl`을 고치고 `python3 tools/build.py` → `python3 tools/make_pins.py`를 다시 실행해 주세요. (canonical·sitemap·og:image·핀 URL이 한 번에 갱신됨)
+- **주소를 `asiabudgetstays` 조직 등으로 옮길 때:** `site.config.json`의 `site.baseUrl` 한 곳만 바꾸면 됩니다 — 예: `https://asiabudgetstays.github.io`(조직 사이트) 또는 `https://asiabudgetstays.github.io/en-travel-blog`(조직 아래 프로젝트 리포). `site.githubUser`/`site.githubRepo`는 `pinterest-pins.json`의 안내 문구용으로만 쓰이니 함께 바꿔 주세요. 바꾼 뒤 `python3 tools/build.py`를 실행하면 canonical·og:image·sitemap.xml·robots.txt·JSON-LD·핀 URL까지 전부 새 주소로 바뀝니다. (모든 페이지 내부 링크와 이미지 경로는 상대 경로라 주소가 바뀌어도 그대로 동작합니다.) 설정 파일을 건드리지 않고 미리 보려면 `SITE_BASE_URL=https://asiabudgetstays.github.io python3 tools/build.py`로 한 번 빌드해 보고, 확인 후 `python3 tools/build.py`로 원래 설정대로 되돌리면 됩니다.
 
 ---
 
@@ -102,14 +105,17 @@ gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
 
 ---
 
-## 5. 사진 교체 (이미지 슬롯)
+## 5. 사진 (이미지 슬롯)
 
-지금은 저작권 문제 없는 자체 제작 SVG 일러스트(`cover.svg`)를 씁니다. 공식 제휴 이미지나 직접 촬영본이 생기면:
+2026-12-26부터 커버·히어로는 **Pexels 무료 상업용 사진**(Pexels License — 무료·상업적 이용 가능·출처 표시 의무 없음)으로 바뀌었습니다. 사진은 로컬 JPEG으로 저장되어 외부 링크에 의존하지 않습니다.
 
-1. `images/hotels/<slug>/` 폴더에 `photo-1.jpg`(대표) ~ `photo-6.jpg`(추가 갤러리)로 넣습니다.
-2. `python3 tools/build.py` 실행 → 카드·본문 대표 이미지가 `photo-1.jpg`로, `photo-2~6`은 본문 갤러리로 자동 교체됩니다.
+- 히어로: `images/hero-shanghai.jpg` (1200×900) · 크레딧은 `site.config.json` → `site.heroPhoto`
+- 호텔 커버: `images/hotels/<slug>/cover.jpg` (1200×675) · 크레딧은 `data/hotels/<slug>.json` → `cover`
+- **예시 사진 고지:** 이 사진들은 동네·랜드마크·일반 객실을 보여주는 예시 스톡 사진이며 해당 호텔의 실제 사진이 아닙니다. `build.py`가 모든 사진 아래에 `Illustrative stock photo … (not the hotel itself)` 문구와 작가 크레딧(`작가명 / Pexels`, 작가 프로필 링크)을 자동 삽입하고, `about.html`의 “Photos” 절에도 같은 안내를 넣습니다.
+- 이전 자체 제작 SVG(`cover.svg`, `hero-shanghai.svg`)는 사진이 없을 때 쓰는 폴백으로만 남아 있고, 현재 어떤 페이지에서도 참조하지 않습니다.
+- 사진 출처·작가·원본 URL·라이선스 전문은 **`images/README.md`**에 표로 정리되어 있습니다.
 
-자세한 규격은 `images/README.md` 참고. (핀 이미지는 `images/pins/`에 별도 보관)
+공식 제휴 이미지(호텔 제공)나 직접 촬영본이 생기면 `images/hotels/<slug>/`에 `cover.jpg`(대표, 1200×675) 또는 `photo-1.jpg`~`photo-6.jpg`로 넣고 사진에 맞게 `cover` 크레딧을 고친 뒤 `python3 tools/build.py`를 실행하세요. 카드·본문 대표 이미지와 og:image가 자동으로 바뀝니다. `build.py`는 사진 존재 여부·가로 1200px 이하·hero 4:3 / cover 16:9 비율·크레딧 필드 누락을 검증합니다.
 
 ---
 
@@ -119,7 +125,7 @@ gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
 - 필라 글 본문·권역표·FAQ: `tools/build.py` 안의 `build_pillar()` (문구 상수: `QUICK_ANSWERS`, `AREA_ROWS`, `PILLAR_FAQ`).
 - 사이트 이름·태그라인·작가명: `site.config.json`의 `site.*`.
 - 환율: `site.config.json`의 `fx.usdKrw` (현재 1 USD = 1,333 KRW, 2026-12-25 기준). 바꾸면 모든 USD 표시가 다시 계산됩니다.
-- 검증: `build.py`가 제휴 파라미터 누락, FTC 고지문 누락, 내부 깨진 링크, 핀 제목 100자/설명 500자 초과를 자동으로 잡아 에러로 멈춥니다.
+- 검증: `build.py`가 제휴 파라미터 누락, FTC 고지문 누락, 내부 깨진 링크, 핀 제목 100자/설명 500자 초과, 사진 누락·크레딧 누락·1200px 초과·비율 불일치를 자동으로 잡아 에러로 멈춥니다.
 
 ---
 
@@ -136,8 +142,9 @@ gh api --method POST repos/gyounghomin-bot/en-travel-blog/pages \
 
 ```bash
 cd work-scm/en-travel-blog
-python3 tools/build.py        # 페이지·사이트맵·커버 SVG·pinterest 파일 재생성 + 자체 검증
+python3 tools/build.py        # 페이지·사이트맵·pinterest 파일 재생성 + 사진·링크·제휴·고지문 자체 검증
 python3 tools/make_pins.py    # (선택) 핀 이미지 11장 재생성 — Pillow 필요
+SITE_BASE_URL=https://asiabudgetstays.github.io python3 tools/build.py   # (선택) 새 주소 미리보기 빌드 — 확인 후 위 기본 빌드로 되돌리기
 ```
 
 ## 9. 참고: 콘텐츠 근거

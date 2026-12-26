@@ -131,5 +131,16 @@
     "description": "Going to Shanghai Disneyland on a budget? Novotel Shanghai Clover is a 5-star hotel about 15 minutes by car from the park, with free airport and Disney shuttles, an outdoor pool and big twin rooms — from about $101 a night in winter. See the shuttle booking caveat, winter room tip and booking links in this full review. #ShanghaiDisney #ShanghaiHotels #DisneyTravel #FamilyTravel",
     "board": "Shanghai Disney Travel & Hotels",
     "angle": "Disney family / 5-star value"
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Shanghai Disneyland's Enchanted Storybook Castle under a bright blue sky",
+    "caption": "Illustrative stock photo of Shanghai Disneyland (not the hotel itself).",
+    "photographer": "Paloma Lian",
+    "photographer_url": "https://www.pexels.com/@paloma-lian-420899116/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/enchanted-castle-at-shanghai-disneyland-on-a-bright-day-34402837/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "license_url": "https://www.pexels.com/license/"
   }
 }

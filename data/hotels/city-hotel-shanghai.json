@@ -133,5 +133,16 @@
     "description": "Staying in Shanghai 3+ nights? City Hotel Shanghai sits on tree-lined streets 310 m from Huaihai Road and about 780 m from the iapm mall, with twin rooms big enough for two suitcases — from about $63 a night in winter. See the room details, the honest 10–12 minute metro walk caveat and booking links. #ShanghaiHotels #HuaihaiRoad #ShanghaiTravel #BudgetTravel",
     "board": "Shanghai Budget Hotels",
     "angle": "Long-stay value on Huaihai Road"
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Golden rooftops of Jing'an Temple surrounded by modern Shanghai towers",
+    "caption": "Illustrative stock photo of Jing'an Temple, Shanghai (not the hotel itself).",
+    "photographer": "Yudi Ding",
+    "photographer_url": "https://www.pexels.com/@yudi-ding-2155130552/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/golden-rooftops-of-jing-an-temple-in-shanghai-37238911/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "license_url": "https://www.pexels.com/license/"
   }
 }

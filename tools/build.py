@@ -15,9 +15,17 @@ What it does
        about.html, 404.html
        sitemap.xml, robots.txt, .nojekyll
        pinterest-pins.json, pinterest-guide.md
-       images/hotels/<slug>/cover.svg   (clean, copyright-free placeholder art)
+       images/hotels/<slug>/cover.svg   (copyright-free SVG fallback art)
        images/hero-shanghai.svg, assets/img/favicon.svg, assets/img/logo.svg
   3. Validates the output (affiliate params, Pinterest limits, internal links).
+
+Photos
+  A local JPEG at images/hero-shanghai.jpg replaces the SVG hero, and a local
+  JPEG in images/hotels/<slug>/ (cover.jpg, or photo-1.jpg ... photo-6.jpg)
+  replaces the SVG cover. Credit captions come from site.heroPhoto and each
+  hotel's "cover" block in data/hotels/<slug>.json. The SVG files stay as a
+  fallback only. To move the site to a new address, change site.baseUrl in
+  site.config.json (or test with SITE_BASE_URL=... python3 tools/build.py).
 
 To swap affiliate IDs later: edit site.config.json and re-run this script.
 To add real photos: drop photo-1.jpg, photo-2.jpg ... into
@@ -29,6 +37,7 @@ from __future__ import annotations
 import datetime as _dt
 import html
 import json
+import os
 import pathlib
 import random
 import re
@@ -41,7 +50,13 @@ BASE = pathlib.Path(__file__).resolve().parent.parent
 # --------------------------------------------------------------------------
 
 CFG = json.loads((BASE / "site.config.json").read_text(encoding="utf-8"))
+if os.environ.get("SITE_BASE_URL", "").strip():
+    # One-off override to preview a new address without editing the config:
+    #   SITE_BASE_URL=https://asiabudgetstays.github.io python3 tools/build.py
+    CFG["site"]["baseUrl"] = os.environ["SITE_BASE_URL"].strip()
 SITE = CFG["site"]
+
+
 AFF = CFG["affiliate"]
 FX = CFG["fx"]
 USD_KRW = int(FX["usdKrw"])
@@ -49,6 +64,15 @@ USD_KRW = int(FX["usdKrw"])
 SITE_NAME = SITE["name"]
 BASE_URL = SITE["baseUrl"].rstrip("/")
 UPDATED = SITE["updated"]
+
+HERO_PHOTO = SITE.get("heroPhoto") or {}
+HERO_IMAGE = (
+    "images/hero-shanghai.jpg"
+    if (BASE / "images" / "hero-shanghai.jpg").exists()
+    else "images/hero-shanghai.svg"
+)
+HERO_ALT = HERO_PHOTO.get("alt") or "Shanghai skyline at dusk beside the Huangpu River"
+
 
 DISCLOSURE = (
     "Disclosure: This post contains affiliate links. If you book through them, "
@@ -147,12 +171,36 @@ for slug in AREA_ORDER:
 
 
 def image_for(h: dict, root: str) -> str:
-    """Return the image path for a hotel card / hero. Real photos win if present."""
+    """Return the image path for a hotel card / hero.
+
+    Priority: the hotel's local cover photo (data/hotels/<slug>.json -> cover.file),
+    then photo-1.* (legacy auto slot), then the copyright-free SVG fallback.
+    """
     folder = BASE / "images" / "hotels" / h["slug"]
+    cover = h.get("cover") or {}
+    if cover.get("file") and (folder / cover["file"]).exists():
+        return f"{root}images/hotels/{h['slug']}/{cover['file']}"
     for ext in ("jpg", "jpeg", "webp", "png"):
         if (folder / f"photo-1.{ext}").exists():
             return f"{root}images/hotels/{h['slug']}/photo-1.{ext}"
     return f"{root}images/hotels/{h['slug']}/cover.svg"
+
+
+def photo_credit(info: dict | None, tag: str = "figcaption") -> str:
+    """Credit line for an illustrative stock photo (caption + photographer link)."""
+    if not info:
+        return ""
+    caption = info.get("caption") or "Illustrative stock photo."
+    name = info.get("photographer") or ""
+    source = info.get("source") or "Pexels"
+    url = info.get("photographer_url") or info.get("source_url") or ""
+    if name and url:
+        credit = f' <a href="{e(url)}" target="_blank" rel="noopener">{e(name)}</a> / {e(source)}.'
+    elif name:
+        credit = f" {e(name)} / {e(source)}."
+    else:
+        credit = ""
+    return f'<{tag} class="photo-credit">{e(caption)}{credit}</{tag}>'
 
 
 def extra_photos(h: dict, root: str) -> list[str]:
@@ -273,7 +321,8 @@ THEME_BOOT = (
 )
 
 
-def head(*, title, desc, canonical_path, root, jsonld_blocks=(), og_type="website", og_image="images/hero-shanghai.svg") -> str:
+def head(*, title, desc, canonical_path, root, jsonld_blocks=(), og_type="website", og_image=None) -> str:
+    og_image = og_image or HERO_IMAGE
     canonical = BASE_URL + canonical_path
     og_img = BASE_URL + "/" + og_image.lstrip("/")
     ld = "".join(
@@ -312,7 +361,7 @@ def head(*, title, desc, canonical_path, root, jsonld_blocks=(), og_type="websit
     )
 
 
-def page_shell(*, title, desc, canonical_path, root, main_html, current="", jsonld_blocks=(), og_type="website", og_image="images/hero-shanghai.svg") -> str:
+def page_shell(*, title, desc, canonical_path, root, main_html, current="", jsonld_blocks=(), og_type="website", og_image=None) -> str:
     return (
         head(title=title, desc=desc, canonical_path=canonical_path, root=root,
              jsonld_blocks=jsonld_blocks, og_type=og_type, og_image=og_image)
@@ -455,9 +504,12 @@ def build_home() -> str:
       <a class="btn btn-ghost" href="#stays">Browse the 10 hotels</a>
     </div>
   </div>
-  <div class="hero-art">
-    <img src="images/hero-shanghai.svg" width="1200" height="900" alt="Illustration of the Shanghai skyline at dusk beside the Huangpu River">
-  </div>
+  <figure class="hero-art-wrap">
+    <div class="hero-art">
+      <img src="{HERO_IMAGE}" width="1200" height="900" alt="{e(HERO_ALT)}">
+    </div>
+    {photo_credit(HERO_PHOTO)}
+  </figure>
 </section>
 
 <section class="wrap" aria-label="Key numbers">
@@ -786,7 +838,10 @@ def build_pillar() -> str:
     # Related guidance
     faq_block = faq_html([{"q": f["q"], "a": f["a"]} for f in PILLAR_FAQ])
 
-    hero = '<figure class="hero-figure"><img src="../images/hero-shanghai.svg" width="1200" height="900" alt="Illustration of the Shanghai skyline at dusk beside the Huangpu River"></figure>'
+    hero = (
+        f'<figure class="hero-figure"><img src="../{HERO_IMAGE}" width="1200" height="900" '
+        f'alt="{e(HERO_ALT)}">{photo_credit(HERO_PHOTO)}</figure>'
+    )
 
     main = f"""
 <header class="article-head">
@@ -894,7 +949,7 @@ def build_pillar() -> str:
         "dateModified": UPDATED,
         "author": ORG_LD,
         "publisher": ORG_LD,
-        "image": BASE_URL + "/images/hero-shanghai.svg",
+        "image": BASE_URL + "/" + HERO_IMAGE,
         "mainEntityOfPage": BASE_URL + PILLAR_PATH,
         "inLanguage": "en",
     }
@@ -914,7 +969,7 @@ def build_pillar() -> str:
         desc="Where to stay in Shanghai on a budget (2027): 9 areas and 10 winter-checked hotels from $50 to $116 a night — metro walk times, check-in times, honest downsides.",
         canonical_path=PILLAR_PATH, root=root, main_html=main, current="guide",
         jsonld_blocks=[article, crumbs, faq_ld(PILLAR_FAQ), itemlist],
-        og_type="article", og_image="images/hero-shanghai.svg",
+        og_type="article", og_image=HERO_IMAGE,
     )
 
 
@@ -926,6 +981,16 @@ def build_pillar() -> str:
 def build_hotel(h: dict) -> str:
     root = "../"
     img = image_for(h, root)
+    cover_info = h.get("cover") or {}
+    if img.endswith(".svg"):
+        hero_alt = f"{h['short_name']} — cover illustration"
+        hero_credit = ""
+    elif cover_info.get("alt"):
+        hero_alt = f"Illustrative stock photo — {cover_info['alt']} (not {h['short_name']})"
+        hero_credit = photo_credit(cover_info)
+    else:
+        hero_alt = f"{h['short_name']} — hotel photo"
+        hero_credit = ""
     photos = extra_photos(h, root)
     gallery = ""
     if photos:
@@ -1005,7 +1070,8 @@ def build_hotel(h: dict) -> str:
 
 <div class="wrap wrap-article">
   <figure class="hero-figure">
-    <img src="{img}" width="1200" height="675" alt="{e(h['short_name'])} — {'cover illustration' if img.endswith('.svg') else 'hotel photo'}">
+    <img src="{img}" width="1200" height="675" alt="{e(hero_alt)}">
+    {hero_credit}
   </figure>
   {gallery}
 
@@ -1145,6 +1211,9 @@ def build_about() -> str:
       <li><strong>Downsides:</strong> summarised from recent guest reviews and listing details. When something is a common complaint, we say so.</li>
     </ul>
     <p>We do not accept free stays or payment for placement. If we ever take sponsored content, it will be labelled clearly at the top of the page.</p>
+
+    <h2 id="photos">Photos</h2>
+    <p>City and hotel photos on this site are illustrative stock photos from Pexels, used under the <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>, which allows free commercial use. Each photo is credited under the image with its photographer's name. Unless the caption says otherwise, a photo shows the neighbourhood, a landmark or a typical room — it is not a photograph of the specific hotel being reviewed.</p>
 
     <h2 id="disclosure">Affiliate disclosure</h2>
     <p>{e(DISCLOSURE)}</p>
@@ -1584,6 +1653,38 @@ def main() -> int:
                         errors.append(f"{h['slug']} agoda_url missing {need}")
                 if "hl=ko-kr" in u:
                     errors.append(f"{h['slug']} agoda_url still uses hl=ko-kr")
+
+    # Local photo files, credits and dimensions (hero + each hotel cover)
+    try:
+        from PIL import Image as _PILImage
+    except Exception:  # Pillow is optional — dimension checks are skipped without it
+        _PILImage = None
+
+    def _check_photo(label: str, path: pathlib.Path, ratio: float | None):
+        if not path.exists() or path.stat().st_size == 0:
+            errors.append(f"{label}: photo not found -> {path.relative_to(BASE)}")
+            return
+        if _PILImage is not None:
+            with _PILImage.open(path) as im:
+                w, hgt = im.size
+            if w > 1200:
+                errors.append(f"{label}: photo wider than 1200px ({w}) -> {path.name}")
+            if ratio and abs(w / hgt - ratio) > 0.02:
+                errors.append(f"{label}: photo {w}x{hgt} is not the expected {ratio:.2f} aspect ratio -> {path.name}")
+
+    if HERO_PHOTO:
+        for key in ("file", "alt", "photographer", "source_url"):
+            if not HERO_PHOTO.get(key):
+                errors.append(f"heroPhoto.{key} missing in site.config.json")
+        _check_photo("heroPhoto", BASE / HERO_PHOTO.get("file", "images/hero-shanghai.jpg"), 4 / 3)
+    for h in HOTELS:
+        cover = h.get("cover") or {}
+        if not cover:
+            continue
+        for key in ("file", "alt", "photographer", "source_url"):
+            if not cover.get(key):
+                errors.append(f"{h['slug']}: cover.{key} missing in data/hotels/{h['slug']}.json")
+        _check_photo(h["slug"], BASE / "images" / "hotels" / h["slug"] / cover.get("file", "cover.jpg"), 16 / 9)
 
     # Internal link check on every generated HTML file
     html_files = ["index.html", f"pillars/{PILLAR_SLUG}.html", "about.html", "404.html"] + [

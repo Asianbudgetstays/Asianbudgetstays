@@ -131,5 +131,16 @@
     "description": "New-build Shanghai hotel in Pudong with a 9.7/10 guest score! Jianguo HIDDEN Hotel Lujiazui Center sits 8 minutes from Lancun Road metro, 1.3 km from Shanghai Museum East, with a zen art-library lobby, in-room tea set and delivery robot — from about $73 a night in winter. See the honest soundproofing caveat and booking tips. #ShanghaiHotels #Lujiazui #Pudong #ShanghaiTravel",
     "board": "Shanghai Budget Hotels",
     "angle": "Highest guest score / new build"
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Lujiazui skyscrapers, including Shanghai Tower, across the Huangpu River by day",
+    "caption": "Illustrative stock photo of the Lujiazui skyline (not the hotel itself).",
+    "photographer": "yu wang",
+    "photographer_url": "https://www.pexels.com/@yu-wang-2162261960/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/skyline-of-lujiazui-financial-district-shanghai-38185635/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "license_url": "https://www.pexels.com/license/"
   }
 }

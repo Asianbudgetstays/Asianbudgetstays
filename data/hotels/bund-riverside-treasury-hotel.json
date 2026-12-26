@@ -130,5 +130,16 @@
     "description": "The prettiest boutique hotel on Shanghai's North Bund: a century-old building with a white curved staircase, arched corridor lights and river-view rooms, 4 minutes from Tilanqiao metro. Winter rates average about $96 a night. See honest room-view caveats, the 15:00 check-in, and where to book. #ShanghaiHotels #TheBund #ShanghaiTravel #BoutiqueHotel",
     "board": "Shanghai Boutique & River View Hotels",
     "angle": "Couples / boutique / river view"
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Shanghai skyline and Huangpu River at twilight seen from the Bund",
+    "caption": "Illustrative stock photo of the Huangpu River and Bund skyline at dusk (not the hotel itself).",
+    "photographer": "Olivia Cai",
+    "photographer_url": "https://www.pexels.com/@olivia-cai-2152171456/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/shanghai-skyline-at-dusk-with-bund-view-32062049/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "license_url": "https://www.pexels.com/license/"
   }
 }

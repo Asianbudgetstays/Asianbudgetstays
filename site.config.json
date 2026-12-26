@@ -4,6 +4,7 @@
     "tagline": "Price-checked hotel guides for Asia's busiest cities",
     "description": "Honest, price-checked hotel guides for Asia's busiest cities. Metro walk times, winter rates, real downsides and booking links — no fluff.",
     "baseUrl": "https://gyounghomin-bot.github.io/en-travel-blog",
+    "_baseUrlNote": "Change only site.baseUrl to move the whole site to a new address — e.g. \"https://asiabudgetstays.github.io\" (organization site) or \"https://asiabudgetstays.github.io/en-travel-blog\" — and update githubUser / githubRepo below for the note in pinterest-pins.json, then run: python3 tools/build.py. Canonical links, og:image, sitemap.xml, robots.txt and Pinterest URLs follow baseUrl; every page link and image path is relative, so pages work at any address. To test an address without editing this file: SITE_BASE_URL=https://example.com python3 tools/build.py",
     "githubUser": "gyounghomin-bot",
     "githubRepo": "en-travel-blog",
     "language": "en",
@@ -11,7 +12,18 @@
     "updated": "2026-12-26",
     "author": "Asia Budget Stays Editorial",
     "contactEmail": "",
-    "agodaVerificationMeta": ""
+    "agodaVerificationMeta": "",
+    "heroPhoto": {
+      "file": "images/hero-shanghai.jpg",
+      "alt": "Shanghai skyline at night: the Oriental Pearl Tower and Pudong skyscrapers lit up across the Huangpu River",
+      "caption": "Illustrative photo of Shanghai's Pudong skyline at night.",
+      "photographer": "Zhengyang TIAN",
+      "photographer_url": "https://www.pexels.com/@zhengyang-tian-2152549665/",
+      "source": "Pexels",
+      "source_url": "https://www.pexels.com/photo/shanghai-skyline-at-night-with-oriental-pearl-tower-35919936/",
+      "license": "Pexels License (free for commercial use, attribution not required)",
+      "license_url": "https://www.pexels.com/license/"
+    }
   },
   "affiliate": {
     "_comment": "Change values here, then run: python3 tools/build.py — every page, sitemap and Pinterest file is regenerated with the new IDs.",
