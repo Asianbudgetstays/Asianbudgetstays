@@ -1,0 +1,162 @@
+{
+  "rank": 3,
+  "slug": "starcity-bayfront-nha-trang-hotel",
+  "name": "Starcity Bayfront Nha Trang Hotel",
+  "name_kr": "스타시티 베이프런트 냐짱 호텔",
+  "short_name": "Starcity Bayfront Nha Trang",
+  "agoda_name": "Starcity Bayfront Nha Trang Hotel",
+  "trip_hotel_id": 4627919,
+  "trip_slug": "starcity-bayfront-nha-trang-hotel",
+  "agoda_hid": "1158838",
+  "area": "Tran Phu Beach (beachfront)",
+  "area_slug": "tran-phu-beach-beachfront",
+  "area_short": "Tran Phu Beach (beachfront)",
+  "address": "74 Trần Phú, Nha Trang Ward, Nha Trang, Khanh Hoa Province, Vietnam",
+  "coords": [
+    12.233894,
+    109.197349
+  ],
+  "star": 5,
+  "opened_year": 2016,
+  "renovated_year": 2022,
+  "metro": {
+    "station": "Tran Phu Beach",
+    "lines": "Cam Ranh Airport 36.6 km",
+    "distance": "50 m",
+    "walk": "1 min walk",
+    "note": "Nha Trang has no metro. The hotel is directly across Trần Phú road from Tran Phu Beach — about 50 m (1 min on foot) — beside Vincom Plaza and 550 m from Tram Huong Tower. Cam Ranh International Airport (CXR) is 36.6 km south and Nha Trang Railway Station is 2.6 km away.",
+    "kind": "landmark"
+  },
+  "checkin": "14:00",
+  "checkout": "12:00",
+  "score": 9.4,
+  "reviews": 701,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 71982
+    },
+    {
+      "date": "2027-02-17",
+      "label": "Wed, Feb 17",
+      "krw": 67983
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 69316
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Trần Phú",
+      "dist": "15 m"
+    },
+    {
+      "name": "Big Fun Vincom Trần Phú Nha Trang",
+      "dist": "45 m"
+    },
+    {
+      "name": "69 Slam",
+      "dist": "75 m"
+    },
+    {
+      "name": "XQ Hand Embroidery",
+      "dist": "200 m"
+    },
+    {
+      "name": "Saint Joseph Catholic Church",
+      "dist": "290 m"
+    },
+    {
+      "name": "Miss Spa - Hùng Vương",
+      "dist": "340 m"
+    },
+    {
+      "name": "Tram Huong Tower",
+      "dist": "760 m"
+    },
+    {
+      "name": "StarCity Spa",
+      "dist": "1.6 km"
+    }
+  ],
+  "price_krw": 69716,
+  "city": "nhatrang",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Starcity Bayfront Nha Trang, Tran Phu Beach (beachfront), Nha Trang — hotel photo",
+    "caption": "Starcity Bayfront Nha Trang — hotel-supplied photo via Trip.com.",
+    "credit": "Starcity Bayfront Nha Trang / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/200d0s000000hwq9uB3C2.jpg",
+    "page_url": "https://www.trip.com/hotels/nha-trang-hotel-detail-4627919/starcity-bayfront-nha-trang-hotel/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing.",
+    "actual_hotel_photo": true
+  },
+  "page_title": "Starcity Bayfront Nha Trang Review (2027): Beachfront 5-Star From $52",
+  "meta_description": "Starcity Bayfront Nha Trang: opened 2016, renovated 2022, 203 rooms, Trip.com 9.4/10 (701 reviews). 50 m from Tran Phu Beach, next to Vincom Plaza. Jan–Mar avg ₩69,716 ($52). Downsides and links.",
+  "h1": "Starcity Bayfront Nha Trang Review: A 5-Star Across the Road From Tran Phu Beach for $52",
+  "dek": "The closest beach address in this guide — 50 m from the sand and beside Vincom Plaza — in a 203-room tower renovated in 2022.",
+  "kicker": "Tran Phu Beach (beachfront) · Best for travellers who want to step out of the hotel onto the beach, with Vincom Plaza and the night market on foot",
+  "verdict": "Starcity Bayfront Nha Trang sits at 74 Trần Phú, directly across the road from Tran Phu Beach — about 50 m, a one-minute walk — and right beside Vincom Plaza. The 203-room 5-star opened in 2016 and was renovated in 2022. Trip.com guests rate it 9.4 from 701 reviews (location 9.7, cleanliness 9.4, 94% recommend; Agoda 8.9 from 6,928). Sea-view rooms, upper-floor rooms and the breakfast room look out over Nha Trang Bay; there is an outdoor pool with separate adult and children's pools, a poolside bar, a spa with sauna and steam room, and a breakfast buffet that 86% of guests rated especially highly. At ₩69,716 ($52) average it is the cheapest way to step out of a hotel onto the sand. Light sleepers should note the busy road, and the pool is smaller and deeper than pictures suggest.",
+  "highlights": [
+    "Trip.com 9.4/10 from 701 reviews — location 9.7, cleanliness 9.4, 94% recommend (Agoda 8.9 from 6,928).",
+    "50 m (1 min walk) from Tran Phu Beach, directly opposite the sand, and next to Vincom Plaza.",
+    "Sea-view rooms, upper-floor rooms and the breakfast room look out over Nha Trang Bay and the sunrise.",
+    "Outdoor pool with separate adult and children's pools, sun loungers and a poolside bar; spa with sauna and steam room.",
+    "Breakfast buffet overlooking the beach (86% of guests rated it especially highly), plus a gaming area."
+  ],
+  "rooms": [
+    "Opened in 2016 and renovated in 2022, with 203 rooms. Sea-view rooms and upper floors look over Nha Trang Bay, the beach and the sunrise; the breakfast area faces the sea too.",
+    "Facilities include an outdoor pool with separate adult and children's pools, sun loungers and a poolside bar, a spa with sauna and steam room, a restaurant and a games area."
+  ],
+  "who_for": [
+    "Beach-first travellers who want the sand 50 m from the door.",
+    "Shoppers and families who want Vincom Plaza and the night market on foot."
+  ],
+  "who_not": [
+    "Light sleepers — the hotel sits on the busy Trần Phú road.",
+    "Families with small children expecting a shallow paddling pool: the pool is smaller and deeper than expected."
+  ],
+  "faq": [
+    {
+      "q": "How far is Starcity Bayfront Nha Trang from the beach?",
+      "a": "About 50 m — a one-minute walk. It is directly opposite Tran Phu Beach at 74 Trần Phú, next to Vincom Plaza."
+    },
+    {
+      "q": "Does Starcity Bayfront Nha Trang have a pool?",
+      "a": "Yes — an outdoor pool with separate adult and children's pools, sun loungers and a poolside bar, plus a spa with sauna and steam room."
+    },
+    {
+      "q": "How much does a night at Starcity Bayfront cost in 2027?",
+      "a": "Our weekday samples averaged ₩69,716 (about $52) a night: $54 on 13 Jan, $51 on 17 Feb and $52 on 10 Mar, taxes and fees included."
+    },
+    {
+      "q": "What should I know before booking Starcity Bayfront?",
+      "a": "It sits on the busy Trần Phú road, so noise can reach the rooms, and the pool is smaller and deeper than it looks — less suited to small children."
+    }
+  ],
+  "card_blurb": "5-star right across from Tran Phu Beach (50 m), next to Vincom Plaza — $52 a night.",
+  "tags": [
+    "tran phu",
+    "beachfront",
+    "5-star",
+    "renovated 2022",
+    "vincom",
+    "pool"
+  ],
+  "pillar_blurb": "Beachfront 203-room 5-star (2016, renovated 2022) 50 m from Tran Phu Beach and beside Vincom Plaza; Trip.com 9.4/701; Jan–Mar avg ₩69,716 ($52).",
+  "pinterest": {
+    "title": "Starcity Bayfront Nha Trang: $52 5-Star Across From Tran Phu Beach",
+    "description": "Starcity Bayfront Nha Trang sits directly across Trần Phú road from Tran Phu Beach (50 m) beside Vincom Plaza — a 203-room 5-star opened in 2016 and renovated in 2022. See sea-view room photos, the 9.4/10 score from 701 reviews, the road-noise caveat and Jan–Mar 2027 rates (avg ₩69,716 / $52). #NhaTrangHotels #NhaTrang #VietnamTravel #BeachfrontHotel",
+    "board": "Nha Trang Budget Hotels",
+    "angle": "beachfront 50 m + Vincom Plaza"
+  },
+  "best_for": "Travellers who want to step out of the hotel onto the beach, with Vincom Plaza and the night market on foot.",
+  "downsides": [
+    "It sits right on the busy Tran Phu road, so light sleepers may struggle; the pool is smaller and deeper than expected, less suited to small children.",
+    "Guests noted slow table clearing at breakfast and an unanswered airport-pickup email."
+  ]
+}

@@ -8,27 +8,29 @@ Usage (from the en-travel-blog folder):
 What it does
   1. Reads site.config.json (site name, base URL, affiliate IDs, FX rate),
      data/cities/*.json (one file per city: Shanghai, Seoul, Jeju, Busan,
-     Singapore — each with its pillar-guide content and hero photo credit)
-     and data/hotels/*.json (one file per hotel, 42 in total; each has "city").
+     Singapore, Chiang Mai, Nha Trang — each with its pillar-guide content and
+     hero photo credit) and data/hotels/*.json (one file per hotel, 62 in
+     total; each has "city").
   2. Generates:
-       index.html                                 (5-city home + hotel finder)
-       pillars/<city>-guide.html                  (one pillar guide per city, 5)
-       hotels/<slug>.html                         (one per hotel, 42)
+       index.html                                 (multi-city home + hotel finder)
+       pillars/<city>-guide.html                  (one pillar guide per city)
+       hotels/<slug>.html                         (one per hotel, 62)
        about.html, 404.html
        sitemap.xml, robots.txt, .nojekyll
        pinterest-pins.json, pinterest-guide.md    (5 pillar + 42 hotel pins)
        images/hotels/<slug>/cover.svg             (fallback art only if no photo)
-       images/hero-shanghai.svg, assets/img/favicon.svg, assets/img/logo.svg
+       assets/img/favicon.svg, assets/img/logo.svg
   3. Validates the output (affiliate params, GA4 tag, Google verification,
      Pinterest limits, internal links, local photos, sitemap).
 
 Photos
   Each hotel's cover comes from images/hotels/<slug>/<cover.file> (cover.jpg,
   1200x675 16:9) and is credited via the "cover" block in data/hotels/<slug>.json.
-  For all 42 hotels these are real hotel-supplied photos from the property's
-  Trip.com listing (cover.actual_hotel_photo = true). City hero photos live at
-  images/hero-<city>.jpg (1200x900 4:3) with credits in data/cities/<city>.json
-  -> heroPhoto (Pexels stock photos, illustrative).
+  For all 62 hotels these are real hotel-supplied photos from the property's
+  Trip.com listing (cover.actual_hotel_photo = true). Extra gallery photos
+  photo-2..photo-8.* (4:3) are shown on the review page when present.
+  City hero photos live at images/hero-<city>.jpg (1200x900 4:3) with credits
+  in data/cities/<city>.json -> heroPhoto (Pexels stock photos, illustrative).
 
 To swap affiliate IDs later: edit site.config.json and re-run this script.
 To add a city: add data/cities/<slug>.json + data/hotels/<slug>.json with
@@ -64,6 +66,8 @@ USD_KRW = int(FX["usdKrw"])
 SITE_NAME = SITE["name"]
 BASE_URL = SITE["baseUrl"].rstrip("/")
 UPDATED = SITE["updated"]
+UPDATED_D = _dt.date.fromisoformat(UPDATED)
+UPDATED_LONG = f"{UPDATED_D.strftime('%B')} {UPDATED_D.day}, {UPDATED_D.year}"
 GA4_ID = (SITE.get("ga4MeasurementId") or "").strip()
 GOOGLE_VERIFICATION = (SITE.get("googleSiteVerification") or "").strip()
 
@@ -173,6 +177,7 @@ def trip_url(h: dict) -> str:
     """
     t = AFF["trip"]
     city = h.get("city", "shanghai")
+    url_city = (CITY_BY_SLUG.get(city) or {}).get("tripUrlSlug") or city
     q = (
         f"Allianceid={t['allianceId']}&SID={t['sid']}&trip_sub1={t['tripSub1']}"
     )
@@ -180,7 +185,7 @@ def trip_url(h: dict) -> str:
         q += f"&trip_sub3={h['trip_ad_id']}"
     q += f"&locale={t['locale']}&curr={t['curr']}"
     return (
-        f"https://{t['domain']}/hotels/{city}-hotel-detail-{h['trip_hotel_id']}"
+        f"https://{t['domain']}/hotels/{url_city}-hotel-detail-{h['trip_hotel_id']}"
         f"/{h['trip_slug']}/?{q}"
     )
 
@@ -222,6 +227,9 @@ MIN_USD = min(h["usd"] for h in HOTELS)
 MAX_USD = max(h["usd"] for h in HOTELS)
 METRO_WALK10 = sum(
     1 for h in HOTELS if h["transit_kind"] == "metro" and h["walk_min"] <= 10
+)
+WALK10 = sum(
+    1 for h in HOTELS if h["transit_kind"] != "bus" and h["walk_min"] <= 10
 )
 
 # --------------------------------------------------------------------------
@@ -278,7 +286,7 @@ def photo_credit(info: dict | None, tag: str = "figcaption") -> str:
 def extra_photos(h: dict, root: str) -> list[str]:
     folder = BASE / "images" / "hotels" / h["slug"]
     out = []
-    for i in range(2, 7):
+    for i in range(2, 9):
         for ext in ("jpg", "jpeg", "webp", "png"):
             p = folder / f"photo-{i}.{ext}"
             if p.exists():
@@ -546,7 +554,8 @@ def city_card(c: dict, root: str) -> str:
     hi = max(h["usd"] for h in hs)
     local = ""
     if c.get("name_local") and c["name_local"] != c["name"]:
-        local = f' <span class="city-local" lang="{ "zh" if c["slug"] == "shanghai" else "ko" }">{e(c["name_local"])}</span>'
+        local_lang = c.get("nameLocalLang") or ("zh" if c["slug"] == "shanghai" else "ko")
+        local = f' <span class="city-local" lang="{local_lang}">{e(c["name_local"])}</span>'
     return (
         f'<article class="city-card" data-city="{c["slug"]}">'
         f'<a class="city-media" href="{root}pillars/{c["pillarSlug"]}.html" tabindex="-1" aria-hidden="true">'
@@ -609,7 +618,7 @@ def build_home() -> str:
         f'<div class="stat"><b>{len(CITIES)}</b><span>cities covered</span></div>'
         f'<div class="stat"><b>{TOTAL_HOTELS}</b><span>hotels, hand-checked</span></div>'
         f'<div class="stat"><b>${MIN_USD}–${MAX_USD}</b><span>Jan–Mar weekday average</span></div>'
-        f'<div class="stat"><b>{METRO_WALK10} of {TOTAL_HOTELS}</b><span>within a 10-min walk of a metro station</span></div>'
+        f'<div class="stat"><b>{WALK10} of {TOTAL_HOTELS}</b><span>within a 10-min walk of a metro station, beach or landmark</span></div>'
         "</div>"
     )
 
@@ -618,9 +627,9 @@ def build_home() -> str:
   <div class="hero-copy">
     <p class="eyebrow">Asia · Updated December 2026</p>
     <h1>Where to stay in Asia without overpaying.</h1>
-    <p class="lede">Five cities, {TOTAL_HOTELS} winter-checked hotels from ${MIN_USD} to ${MAX_USD} a night — ranked by neighbourhood, walk time to the metro (or bus) and the honest downsides nobody puts in the photos.</p>
+    <p class="lede">{CITY_COUNT_WORD} cities, {TOTAL_HOTELS} winter-checked hotels from ${MIN_USD} to ${MAX_USD} a night — ranked by neighbourhood, walk time to the metro (or beach and landmark) and the honest downsides nobody puts in the photos.</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="#cities">Explore the five city guides</a>
+      <a class="btn btn-primary" href="#cities">Explore the {CITY_COUNT_WORD.lower()} city guides</a>
       <a class="btn btn-ghost" href="#stays">Browse all {TOTAL_HOTELS} hotels</a>
     </div>
   </div>
@@ -639,7 +648,7 @@ def build_home() -> str:
 <section class="section wrap" id="cities">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Five cities, one handbook</p>
+      <p class="eyebrow">{CITY_COUNT_WORD} cities, one handbook</p>
       <h2>Pick a city — we did the math on {TOTAL_HOTELS} hotels</h2>
       <p>Each city guide compares neighbourhoods, ranks a short list of value hotels and prints the price samples behind the numbers. Start with a guide, then open the full review before you book.</p>
     </div>
@@ -654,7 +663,7 @@ def build_home() -> str:
   <div class="section-head">
     <div>
       <p class="eyebrow">The stays</p>
-      <h2>{TOTAL_HOTELS} budget hotels in five cities, ranked</h2>
+      <h2>{TOTAL_HOTELS} budget hotels in {CITY_COUNT_WORD.lower()} cities, ranked</h2>
       <p>Filter by city or area, or search for a hotel, neighbourhood or station. Every price is the January–March 2027 weekday average (taxes included), converted to USD at ₩{USD_KRW:,}.</p>
     </div>
   </div>
@@ -698,8 +707,8 @@ def build_home() -> str:
       <p>If a hotel has a catch — windowless rooms, thin walls, a 16:00 check-in — we write it down before you book.</p>
     </div>
     <ol class="how-list">
-      <li><b>Winter rates, sampled.</b> Weekday prices on Jan 13, Feb 10 and Mar 10, 2027, checked in December 2026 — taxes included, averaged per hotel. USD uses ₩{USD_KRW:,} per $1.</li>
-      <li><b>Walk times to transit from map data.</b> Every hotel prints the metres and minutes to its nearest metro/MRT station — or, on Jeju where there is no subway, the nearest bus stop and airport drive time.</li>
+      <li><b>Winter rates, sampled.</b> Weekday prices for January–March 2027, checked in December 2026 — taxes included, averaged per hotel. USD uses ₩{USD_KRW:,} per $1.</li>
+      <li><b>Walk times to transit from map data.</b> Every hotel prints the metres and minutes to its nearest metro/MRT station — or, in cities without a subway (Jeju, Chiang Mai, Nha Trang), the nearest bus stop, beach or landmark plus the airport drive time.</li>
       <li><b>Guest reviews, read critically.</b> Scores come from Trip.com (December 2026); we summarise what guests praise and what they complain about.</li>
       <li><b>Honest downsides.</b> Each review ends with 1–2 lines on the catch, plus a booking checkpoint to check before you pay.</li>
     </ol>
@@ -728,9 +737,9 @@ def build_home() -> str:
         ],
     }
     return page_shell(
-        title=f"{SITE_NAME} — Budget Hotel Guides for Shanghai, Seoul, Jeju, Busan & Singapore (2027)",
+        title=f"{SITE_NAME} — Budget Hotel Guides for {CITY_LIST_AMP} (2027)",
         desc=(
-            f"Where to stay in Asia on a budget: {TOTAL_HOTELS} winter-checked hotels across Shanghai, Seoul, Jeju, Busan and Singapore "
+            f"Where to stay in Asia on a budget: {TOTAL_HOTELS} winter-checked hotels across {CITY_LIST_AMP} "
             f"from ${MIN_USD} to ${MAX_USD} a night — metro walk times, winter prices, honest downsides."
         ),
         canonical_path="/", root=root, main_html=main, current="home",
@@ -765,9 +774,8 @@ def monthly_stats(hs: list[dict]) -> list[dict]:
 
 def _transit_short(h: dict) -> str:
     m = h["metro"]
-    if h["transit_kind"] == "bus":
-        return f'{e(m["station"])}<br><span style="color:var(--muted);font-size:.78rem">{e(m["distance"])} · {e(m["walk"])}</span>'
-    return f'{e(m["station"])}<br><span style="color:var(--muted);font-size:.78rem">{e(m["distance"])} · {e(m["walk"])} walk</span>'
+    walk = f'{e(m["walk"])} walk' if h["transit_kind"] == "metro" else e(m["walk"])
+    return f'{e(m["station"])}<br><span style="color:var(--muted);font-size:.78rem">{e(m["distance"])} · {walk}</span>'
 
 
 def build_pillar(city: dict) -> str:
@@ -810,7 +818,7 @@ def build_pillar(city: dict) -> str:
             f'<div class="fact"><span class="k">{e(f["k"])}</span><span class="v">{e(f["v"])}</span></div>'
             for f in p["quickFacts"]
         )
-        qf_html = f'<section class="factbox" aria-label="Jeju quick facts">{facts}</section>'
+        qf_html = f'<section class="factbox" aria-label="{e(city["name"])} quick facts">{facts}</section>'
 
     # Highlights / why go (Busan)
     hl_html = ""
@@ -1012,7 +1020,7 @@ def build_pillar(city: dict) -> str:
   <p class="article-dek">{e(p["dek"])}</p>
   <p class="article-meta">
     <span>By <b>{e(SITE["author"])}</b></span>
-    <span>Updated <b>December 26, 2026</b></span>
+    <span>Updated <b>{UPDATED_LONG}</b></span>
     <span>{read_min} min read</span>
     <span><b>{n}</b> hotels compared</span>
   </p>
@@ -1200,16 +1208,24 @@ def build_hotel(h: dict) -> str:
     )
 
     m = h["metro"]
+    transit_line = f'{e(m["station"])} ({e(m["lines"])})'
     if h["transit_kind"] == "bus":
-        transit_line = f'{e(m["station"])} ({e(m["lines"])})'
+        airport = city.get("airportName", "Jeju International Airport")
         location_para = (
             f"The nearest bus stop is <strong>{e(m['station'])}</strong> ({e(m['lines'])}); "
-            f"Jeju International Airport is {e(str(m['distance']).split(' to ')[0])} away — {e(m['walk'])}. "
+            f"{e(airport)} is {e(str(m['distance']).split(' to ')[0])} away — {e(m['walk'])}. "
             f"The hotel sits in <strong>{e(h['area'])}</strong> at {h['coords'][0]:.4f}, {h['coords'][1]:.4f}."
         )
         location_heading = "Location: what's nearby"
+    elif h["transit_kind"] == "landmark":
+        # Cities without a metro (Chiang Mai, Nha Trang): the city-level note
+        # explains the nearest landmark / beach and the airport distance.
+        location_para = (
+            f"{e(m.get('note') or '')} The hotel sits in <strong>{e(h['area'])}</strong> at "
+            f"{h['coords'][0]:.4f}, {h['coords'][1]:.4f}."
+        )
+        location_heading = "Location: what's nearby"
     else:
-        transit_line = f'{e(m["station"])} ({e(m["lines"])})'
         location_para = (
             f"<strong>{e(m['station'])} ({e(m['lines'])})</strong> is about {e(m['distance'])} from the door — "
             f"roughly {e(m['walk'])} on foot. The hotel sits in <strong>{e(h['area'])}</strong> at "
@@ -1250,7 +1266,7 @@ def build_hotel(h: dict) -> str:
   <p class="article-dek">{e(h["dek"])}</p>
   <p class="article-meta">
     <span>By <b>{e(SITE["author"])}</b></span>
-    <span>Updated <b>December 26, 2026</b></span>
+    <span>Updated <b>{UPDATED_LONG}</b></span>
     <span>{read_min} min read</span>
     <span>Rank <b>#{h["rank"]} of {len(hs)}</b> in {e(city["name"])}</span>
   </p>
@@ -1370,6 +1386,15 @@ def build_hotel(h: dict) -> str:
 # --------------------------------------------------------------------------
 
 CITY_NAMES = [c["name"] for c in CITIES]
+_CITY_WORDS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six",
+               7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten", 11: "Eleven", 12: "Twelve"}
+CITY_COUNT_WORD = _CITY_WORDS.get(len(CITY_NAMES), str(len(CITY_NAMES)))
+CITY_LIST_AND = (
+    ", ".join(CITY_NAMES[:-1]) + " and " + CITY_NAMES[-1] if len(CITY_NAMES) > 1 else CITY_NAMES[0]
+)
+CITY_LIST_AMP = (
+    ", ".join(CITY_NAMES[:-1]) + " & " + CITY_NAMES[-1] if len(CITY_NAMES) > 1 else CITY_NAMES[0]
+)
 
 
 def build_about() -> str:
@@ -1379,7 +1404,7 @@ def build_about() -> str:
         f'<p>Questions, corrections or partnership notes: <a href="mailto:{e(contact)}">{e(contact)}</a></p>'
         if contact else ""
     )
-    city_list = ", ".join(CITY_NAMES[:-1]) + f" and {CITY_NAMES[-1]}"
+    city_list = ", ".join(CITY_NAMES[:-1]) + f" and {CITY_NAMES[-1]}" if len(CITY_NAMES) > 1 else CITY_NAMES[0]
     main = f"""
 <header class="article-head">
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -1394,12 +1419,12 @@ def build_about() -> str:
 <div class="wrap wrap-article">
   <div class="about-body prose">
     <h2>What this site is</h2>
-    <p>{e(SITE_NAME)} is a small, independent travel blog covering {len(CITIES)} cities — {e(city_list)}. Each city gets one pillar guide: a comparison of neighbourhoods, plus detailed reviews of a short list of value hotels ({TOTAL_HOTELS} hotels in total). Every review shows the winter weekday price, the real distance to the nearest metro station (or bus stop and airport drive time on Jeju), check-in and check-out times, guest scores — and the downsides.</p>
+    <p>{e(SITE_NAME)} is a small, independent travel blog covering {len(CITIES)} cities — {e(city_list)}. Each city gets one pillar guide: a comparison of neighbourhoods, plus detailed reviews of a short list of value hotels ({TOTAL_HOTELS} hotels in total). Every review shows the winter weekday price, the real distance to the nearest metro station (or the nearest bus stop, beach or landmark in cities without a metro), check-in and check-out times, guest scores — and the downsides.</p>
 
     <h2>How we research</h2>
     <ul>
-      <li><strong>Prices:</strong> weekday nightly rates sampled for three dates (January 13, February 10 and March 10, 2027), taxes included, then averaged. USD figures are rounded conversions of the local-currency price at ₩{USD_KRW:,} per dollar; Singapore hotels were priced in USD on Trip.com.</li>
-      <li><strong>Distances:</strong> walking distances and times from the hotel listing data (checked December 2026). On Jeju, where there is no subway, we print the nearest bus stop plus the airport drive time and distance instead.</li>
+      <li><strong>Prices:</strong> weekday nightly rates sampled for three January–March 2027 dates (usually January 13, February 10 and March 10; the nearest Wednesday in the same month where a date was unavailable), taxes included, then averaged. USD figures are rounded conversions of the local-currency price at ₩{USD_KRW:,} per dollar; Singapore, Nha Trang and the USD-priced samples were read in USD on Trip.com.</li>
+      <li><strong>Distances:</strong> walking distances and times from the hotel listing data (checked December 2026). In Jeju, Chiang Mai and Nha Trang, where there is no subway, we print the nearest bus stop, beach or landmark plus the airport drive time and distance instead.</li>
       <li><strong>Guest scores:</strong> taken from Trip.com listings (December 2026) and quoted with review counts.</li>
       <li><strong>Downsides:</strong> summarised from recent guest reviews and listing details. When something is a common complaint, we say so.</li>
     </ul>
@@ -1428,7 +1453,7 @@ def build_about() -> str:
     }
     return page_shell(
         title=f"About & affiliate disclosure — {SITE_NAME}",
-        desc=f"How {SITE_NAME} researches hotels in Shanghai, Seoul, Jeju, Busan and Singapore: sampled winter rates, real transit walk times, guest scores, photos and honest downsides. Affiliate disclosure and privacy.",
+        desc=f"How {SITE_NAME} researches hotels in {CITY_LIST_AND}: sampled winter rates, real transit walk times, guest scores, photos and honest downsides. Affiliate disclosure and privacy.",
         canonical_path="/about.html", root=root, main_html=main, current="about",
         jsonld_blocks=[about_ld],
     )
@@ -1674,11 +1699,32 @@ PILLAR_PINS = {
         "keywords": ["where to stay in singapore", "singapore on a budget", "singapore hotels 2027",
                      "singapore neighborhoods", "singapore travel guide", "budget hotels singapore"],
     },
+    "chiangmai": {
+        "id": "pillar-chiangmai-where-to-stay",
+        "type": "pillar",
+        "title": "Where to Stay in Chiang Mai on a Budget (2027): 10 Best Hotels From $36",
+        "description": "Planning a budget trip to Chiang Mai? Compare 5 areas — Nimman, Huay Kaew, the Old City, the Night Bazaar and the Ping riverside — plus 10 newly opened or renovated hotels from $36 to $117 a night. Landmark walk times, airport drive times, honest downsides and Jan–Mar 2027 weekday prices. Save this Chiang Mai hotel guide before you book! #ChiangMaiTravel #ChiangMaiHotels #ChiangMaiBudget",
+        "board": "Chiang Mai Travel Guide – Budget Hotels",
+        "angle": "Full city guide (pillar)",
+        "keywords": ["where to stay in chiang mai", "chiang mai on a budget", "chiang mai hotels 2027",
+                     "chiang mai neighborhoods", "chiang mai travel guide", "budget hotels chiang mai"],
+    },
+    "nhatrang": {
+        "id": "pillar-nhatrang-where-to-stay",
+        "type": "pillar",
+        "title": "Where to Stay in Nha Trang on a Budget (2027): 10 Best Hotels From $34",
+        "description": "Planning a budget trip to Nha Trang? Compare 4 zones — the Tran Phu beachfront, the city centre, the quiet northern shore and the Cam Ranh resorts — plus 10 new or newly renovated 4–5 star hotels from $34 to $158 a night. Beach walk times, airport distances, honest downsides and Jan–Mar 2027 weekday prices. Save this Nha Trang hotel guide before you book! #NhaTrangTravel #NhaTrangHotels #VietnamTravel #NhaTrangBudget",
+        "board": "Nha Trang Travel Guide – Budget Hotels",
+        "angle": "Full city guide (pillar)",
+        "keywords": ["where to stay in nha trang", "nha trang on a budget", "nha trang hotels 2027",
+                     "nha trang beach hotels", "nha trang travel guide", "budget hotels nha trang"],
+    },
 }
 
 
 def pillar_pin_meta(city: dict) -> dict:
     hs = CITY_HOTELS[city["slug"]]
+    has_metro = any(h["transit_kind"] == "metro" for h in hs)
     lo = min(h["usd"] for h in hs)
     hi = max(h["usd"] for h in hs)
     area_names = [a["name"] for a in CITY_AREAS[city["slug"]]]
@@ -1691,7 +1737,7 @@ def pillar_pin_meta(city: dict) -> dict:
     return {
         "pillar_headline": f"Where to Stay in {city['name']} on a Budget (2027)",
         "pillar_price_line": f"{len(hs)} hotels · ${lo}–${hi}",
-        "pillar_sub1": f"{len(area_names)} areas · {'real metro walk times' if city['slug'] != 'jeju' else 'airport drive times'}",
+        "pillar_sub1": f"{len(area_names)} areas · {'real metro walk times' if has_metro else 'beach, landmark & airport distances'}",
         "pillar_sub2": "honest downsides · Jan–Mar 2027 prices",
         "pillar_facts": " · ".join(fact_parts),
     }
@@ -1785,7 +1831,7 @@ def pinterest_guide(data: dict) -> str:
     n_pillar = sum(1 for p in data["pins"] if p["type"] == "pillar")
     n_hotel = sum(1 for p in data["pins"] if p["type"] == "hotel")
 
-    return f"""# Pinterest 핀 세트 — Asia Budget Stays (5개 도시, 2027)
+    return f"""# Pinterest 핀 세트 — Asia Budget Stays ({len(CITIES)}개 도시, 2027)
 
 생성일: {data['generated_at']} · 총 핀 {len(data['pins'])}개 (도시 필라 {n_pillar} + 호텔 {n_hotel}) · 사이트: {data['site']}
 
@@ -1902,7 +1948,7 @@ def main() -> int:
             if key == "trip_url":
                 for need in [f"Allianceid={AFF['trip']['allianceId']}", f"SID={AFF['trip']['sid']}",
                              "locale=en-US", "curr=USD",
-                             f"/hotels/{h['city']}-hotel-detail-{h['trip_hotel_id']}/{h['trip_slug']}/"]:
+                             f"/hotels/{city.get('tripUrlSlug') or h['city']}-hotel-detail-{h['trip_hotel_id']}/{h['trip_slug']}/"]:
                     if need not in u:
                         errors.append(f"{h['slug']} trip_url missing {need}")
                 if h.get("trip_ad_id") and h["trip_ad_id"] not in u:

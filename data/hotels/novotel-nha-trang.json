@@ -1,0 +1,162 @@
+{
+  "rank": 4,
+  "slug": "novotel-nha-trang",
+  "name": "Novotel Nha Trang",
+  "name_kr": "노보텔 나트랑",
+  "short_name": "Novotel Nha Trang",
+  "agoda_name": "Novotel Nha Trang Hotel",
+  "trip_hotel_id": 1952313,
+  "trip_slug": "novotel-nha-trang",
+  "agoda_hid": "109119",
+  "area": "Tran Phu Beach (beachfront)",
+  "area_slug": "tran-phu-beach-beachfront",
+  "area_short": "Tran Phu Beach (beachfront)",
+  "address": "50 Trần Phú, Nha Trang Ward, Nha Trang, Khanh Hoa Province, Vietnam",
+  "coords": [
+    12.237755,
+    109.196508
+  ],
+  "star": 4,
+  "opened_year": 2008,
+  "renovated_year": 2025,
+  "metro": {
+    "station": "Tran Phu Beach",
+    "lines": "Cam Ranh Airport 37.0 km",
+    "distance": "50 m",
+    "walk": "1 min walk",
+    "note": "Nha Trang has no metro. The hotel is on Trần Phú opposite Tran Phu Beach — about 50 m (1 min on foot) — and 120 m from Tram Huong Tower. Cam Ranh International Airport (CXR) is 37.0 km south and Nha Trang Railway Station is 2.0 km away.",
+    "kind": "landmark"
+  },
+  "checkin": "14:00–06:00",
+  "checkout": "12:00",
+  "score": 9.4,
+  "reviews": 564,
+  "samples": [
+    {
+      "date": "2027-01-13",
+      "label": "Wed, Jan 13",
+      "krw": 125302
+    },
+    {
+      "date": "2027-02-17",
+      "label": "Wed, Feb 17",
+      "krw": 91977
+    },
+    {
+      "date": "2027-03-10",
+      "label": "Wed, Mar 10",
+      "krw": 102641
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Tri Nguyen Aquarium",
+      "dist": "140 m"
+    },
+    {
+      "name": "Ủy ban nhân dân tỉnh Khánh Hòa",
+      "dist": "180 m"
+    },
+    {
+      "name": "Citadines Bayfront",
+      "dist": "240 m"
+    },
+    {
+      "name": "Night Market Nha Trang",
+      "dist": "260 m"
+    },
+    {
+      "name": "XQ Hand Embroidery",
+      "dist": "260 m"
+    },
+    {
+      "name": "Tram Huong Tower",
+      "dist": "340 m"
+    },
+    {
+      "name": "Oasis",
+      "dist": "440 m"
+    },
+    {
+      "name": "Miss Spa - Hùng Vương",
+      "dist": "530 m"
+    }
+  ],
+  "price_krw": 106640,
+  "city": "nhatrang",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Novotel Nha Trang, Tran Phu Beach (beachfront), Nha Trang — hotel photo",
+    "caption": "Novotel Nha Trang — hotel-supplied photo via Trip.com.",
+    "credit": "Novotel Nha Trang / Trip.com listing gallery",
+    "source": "Trip.com hotel gallery (hotel-supplied photo)",
+    "source_url": "https://ak-d.tripcdn.com/images/1mc6i12000gadlihiE817.jpg",
+    "page_url": "https://www.trip.com/hotels/nha-trang-hotel-detail-1952313/novotel-nha-trang/",
+    "license": "Hotel-supplied promotional photo from the property's Trip.com listing.",
+    "actual_hotel_photo": true
+  },
+  "page_title": "Novotel Nha Trang Review (2027): A Beachfront 4-Star Renovated in 2025 From $80",
+  "meta_description": "Novotel Nha Trang: opened 2008, renovated 2025, 154 rooms, Trip.com 9.4/10 (564 reviews). On the Tran Phu beachfront, 120 m from Tram Huong Tower, 17th-floor ocean terrace. Jan–Mar avg ₩106,640 ($80). Downsides and links.",
+  "h1": "Novotel Nha Trang Review: Beachfront Chain Comfort, Renovated in 2025, From $80",
+  "dek": "An international 4-star right on Trần Phú with a rooftop ocean-view terrace and the night market five minutes away — rates swing by $25 across our dates, so pick your dates carefully.",
+  "kicker": "Tran Phu Beach (beachfront) · Best for travellers who value international-chain consistency and a beachfront address",
+  "verdict": "Novotel Nha Trang is the international-chain option on the beachfront: 50 Trần Phú, 50 m from the sand and about 120 m from Tram Huong Tower. The 154-room 4-star opened in 2008 and was renovated in 2025. Guests score it 9.4 from 564 Trip.com reviews (location 9.7, cleanliness 9.5, 92% recommend; Agoda 8.9 from 3,959). What you get is consistency — friendly staff rated higher than 81% of properties in the area, an outdoor pool, a 17th-floor ocean-view terrace with a complimentary sunbed, and the night market 850 ft away. At ₩106,640 ($80) average it is the priciest city-centre pick here, and rates swing from $69 to $94 across our three dates. Some guests still find the rooms and corridors dated despite the renovation, and breakfast is considered average.",
+  "highlights": [
+    "Trip.com 9.4/10 from 564 reviews — location 9.7, cleanliness 9.5, 92% recommend (Agoda 8.9 from 3,959).",
+    "Beachfront on Trần Phú: 50 m from the sand and about 120 m from Tram Huong Tower.",
+    "Renovated in 2025; the 154-room building dates from 2008.",
+    "17th-floor ocean-view terrace with a complimentary sunbed, an outdoor pool and a restaurant.",
+    "International-chain service: staff are rated higher than 81% of properties in the area."
+  ],
+  "rooms": [
+    "Opened in 2008 and renovated in 2025, with 154 rooms. The building is a familiar mid-rise tower on Trần Phú; the 17th-floor terrace has an ocean view and a complimentary sunbed for guests.",
+    "Facilities include an outdoor pool, a restaurant (breakfast is included in some rates; guests call it average) and 24-hour front desk service. Guests rate cleanliness 9.5 and location 9.7."
+  ],
+  "who_for": [
+    "Travellers who value international-chain consistency on a beachfront address.",
+    "Guests who want the night market and Tram Huong Tower in easy walking distance."
+  ],
+  "who_not": [
+    "Budget travellers — at about $80 a night it is the priciest city-centre hotel in this guide.",
+    "Travellers who want a brand-new building; this one dates from 2008."
+  ],
+  "faq": [
+    {
+      "q": "How far is Novotel Nha Trang from the beach?",
+      "a": "About 50 m — the hotel is on Trần Phú, directly in front of the beach, and about 120 m from Tram Huong Tower."
+    },
+    {
+      "q": "Was Novotel Nha Trang recently renovated?",
+      "a": "Yes — Trip.com lists a 2025 renovation. The building itself opened in 2008."
+    },
+    {
+      "q": "How much does Novotel Nha Trang cost in 2027?",
+      "a": "Our three weekday samples averaged ₩106,640 (about $80): $94 on 13 Jan, $69 on 17 Feb and $77 on 10 Mar, taxes included. Rates move with demand."
+    },
+    {
+      "q": "What is the catch at Novotel Nha Trang?",
+      "a": "Some guests still find the rooms and corridors dated despite the 2025 renovation, and breakfast is considered average."
+    }
+  ],
+  "card_blurb": "Beachfront Novotel on Trần Phú, renovated 2025: 17th-floor ocean terrace — $80 a night.",
+  "tags": [
+    "tran phu",
+    "beachfront",
+    "4-star",
+    "novotel",
+    "renovated 2025",
+    "ocean terrace"
+  ],
+  "pillar_blurb": "Beachfront Novotel (2008, renovated 2025) on Trần Phú with a 17th-floor ocean terrace; Trip.com 9.4/564; Jan–Mar avg ₩106,640 ($80).",
+  "pinterest": {
+    "title": "Novotel Nha Trang: $80 Beachfront 4-Star Renovated in 2025",
+    "description": "Novotel Nha Trang is the international-chain pick right on Trần Phú — 50 m from the sand, 120 m from Tram Huong Tower, with a 17th-floor ocean-view terrace and a pool. See the 2025 renovation, the 9.4/10 score from 564 reviews, rate swings from $69 to $94, and Jan–Mar 2027 samples (avg ₩106,640 / $80). #NhaTrangHotels #NhaTrang #VietnamTravel #BeachfrontHotel",
+    "board": "Nha Trang Budget Hotels",
+    "angle": "beachfront + Novotel + 2025 renovation"
+  },
+  "best_for": "Travellers who value international-chain consistency and a beachfront address.",
+  "downsides": [
+    "The building dates from 2008 and some guests still find the rooms and corridors feeling dated despite the 2025 renovation.",
+    "Breakfast is considered average, and sample rates swing from $69 to $94 across the three dates — pick your dates carefully."
+  ]
+}

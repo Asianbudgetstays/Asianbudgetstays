@@ -1,6 +1,6 @@
 # 사진 출처 · 라이선스 (images/)
 
-갱신: 2026-12-26 · 도시 히어로 5장(Pexels 예시 사진) + 호텔 커버 42장(실제 호텔 사진) + 핀 이미지 47장(호텔 커버·도시 히어로 실사 기반 가공).
+갱신: 2026-12-27 · 도시 히어로 7장(Pexels 예시 사진) + 호텔 커버 62장(실제 호텔 사진) + 치앙마이·나트랑 갤러리 사진(페이지당 최대 7장) + 핀 이미지 69장(생성물).
 
 ## 1. 도시 히어로 — `images/hero-<city>.jpg` (1200×900, 4:3, Pexels License)
 
@@ -13,6 +13,8 @@ Pexels License(무료 상업적 이용 가능·출처 표시 의무 없음) 사�
 | Jeju | `images/hero-jeju.jpg` | Seongsan Ilchulbong volcanic peak rising over a black-sand beach and calm turquoise sea on Jeju Island, South Korea | 현우 조 · <https://www.pexels.com/@494689951/> | <https://www.pexels.com/photo/scenic-view-of-seongsan-ilchulbong-on-jeju-island-29134982/> |
 | Busan | `images/hero-busan.jpg` | Golden-hour view of Busan's Marine City skyline and Gwangan Bridge across the water | Nezaket · <https://www.pexels.com/@nezaket-2150013581/> | <https://www.pexels.com/photo/sunlit-skyline-of-busan-with-bridge-view-30907125/> |
 | Singapore | `images/hero-singapore.jpg` | The Merlion spouting water at Merlion Park with the skyscrapers of Singapore's Downtown Core behind at dusk | Gatsby Yang · <https://www.pexels.com/@gatsby-yang-857486579/> | <https://www.pexels.com/photo/singapore-skyline-at-dusk-with-merlion-and-skyscrapers-36672131/> |
+| Chiang Mai | `images/hero-chiangmai.jpg` | Wat Phra That Doi Suthep's golden chedi lit up at night under a crescent moon, Chiang Mai, Thailand | Alberto Capparelli · <https://www.pexels.com/@latuna/> | <https://www.pexels.com/photo/wat-phra-that-doi-suthep-temple-in-thailand-10496888/> |
+| Nha Trang | `images/hero-nhatrang.jpg` | Tran Phu Bridge across the Cai River with Nha Trang's coastal skyline and mountains behind, Vietnam | Thanh-Thang Phan · <https://www.pexels.com/@thanh-thang-phan-96601769/> | <https://www.pexels.com/photo/panoramic-view-of-nha-trang-vietnam-coastal-cityscape-37278813/> |
 
 ## 2. 호텔 커버 — `images/hotels/<slug>/cover.jpg` (1200×675, 16:9, 실제 호텔 사진)
 
@@ -62,16 +64,63 @@ Pexels License(무료 상업적 이용 가능·출처 표시 의무 없음) 사�
 | 40 | Singapore | `images/hotels/travelodge-harbourfront/cover.jpg` | Travelodge Harbourfront | Travelodge Harbourfront Singapore hotel building with a facade of blue-framed windows against the sky on Telok Blangah Road | <https://ak-d.tripcdn.com/images/0206g120008t4t6x8E9EA.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-995010/bay-hotel-singapore/> |
 | 41 | Singapore | `images/hotels/carlton-hotel-singapore/cover.jpg` | Carlton Hotel Singapore | Aerial view of Carlton Hotel Singapore's high-rise towers in the Civic District, with the historic streets of Bras Basah around them | <https://ak-d.tripcdn.com/images/1mc6112000ccbxllh0156.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-687472/carlton-hotel-singapore/> |
 | 42 | Singapore | `images/hotels/holiday-inn-express-singapore-katong/cover.jpg` | Holiday Inn Express Singapore Katong | Holiday Inn Express Singapore Katong facade lit up at dusk on East Coast Road, with the hotel sign and greenery | <https://ak-d.tripcdn.com/images/0582e12000sg1mbhlE816.jpg> | <https://www.trip.com/hotels/singapore-hotel-detail-5683195/holiday-inn-express-singapore-katong-by-ihg/> |
+| 43 | Chiang Mai | `images/hotels/nimman-bed-at-9/cover.jpg` | Nimman Bed @9 | Nimman Bed @9, Nimmanhaemin, Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc3i12000rx0uc2i636C.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-132963469/nimman-bed-at-9/> |
+| 44 | Chiang Mai | `images/hotels/stay-collection-nimman-chiangmai/cover.jpg` | Stay Collection Nimman | Stay Collection Nimman Chiangmai — hotel photo | <https://ak-d.tripcdn.com/images/1mc5912000tc7yy6v987B.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-109336664/stay-collection-nimman-chiangmai/> |
+| 45 | Chiang Mai | `images/hotels/the-clover-hotel/cover.jpg` | The Clover Hotel | The Clover Hotel, Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc0712000t58p6sx84CF.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-132715368/the-clover-hotel/> |
+| 46 | Chiang Mai | `images/hotels/holiday-garden-hotel-and-resort/cover.jpg` | Holiday Garden | Holiday Garden Hotel & Resort, Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc5r12000t5mkiz72C18.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-1547475/holiday-garden-hotel-and-resort/> |
+| 47 | Chiang Mai | `images/hotels/na-u-hotel/cover.jpg` | Na U Hotel | Na U Hotel, Old City, Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc2d12000tiuenil2320.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-133139729/na-u-hotel/> |
+| 48 | Chiang Mai | `images/hotels/kodchasri-thani-heritage-collections/cover.jpg` | Kodchasri Thani | Kodchasri Thani Heritage Collections, Old City, Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc5q12000srnvg8t0FBB.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-712556/kodchasri-thani-heritage-collections/> |
+| 49 | Chiang Mai | `images/hotels/lantern-chiang-mai-night-bazaar-hotel/cover.jpg` | Lantern Night Bazaar | Lantern Chiang Mai Night Bazaar Hotel — hotel photo | <https://ak-d.tripcdn.com/images/1mc3012000tjypsp40474.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-134805992/lantern-chiang-mai-night-bazaar-hotel/> |
+| 50 | Chiang Mai | `images/hotels/por-kotchasarn/cover.jpg` | POR Kotchasarn | POR Kotchasarn, Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc4612000qszipb87B22.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-132617609/por-kotchasarn/> |
+| 51 | Chiang Mai | `images/hotels/rimping-village/cover.jpg` | Rimping Village | Rimping Village, Wat Ket, Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc4q12000sjh7epq705D.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-712193/rimping-village/> |
+| 52 | Chiang Mai | `images/hotels/river-view-village-chiang-mai/cover.jpg` | River View Village | River View Village Chiang Mai — hotel photo | <https://ak-d.tripcdn.com/images/1mc0v12000ugu5k7i5BEF.jpg> | <https://www.trip.com/hotels/chiang-mai-hotel-detail-135858819/river-view-village-chiang-mai/> |
+| 53 | Nha Trang | `images/hotels/panama-nha-trang-hotel/cover.jpg` | PANAMA Nha Trang | PANAMA Nha Trang, Tran Phu Beach · City Center, Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/1mc0o12000imwuuem4800.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-118233319/panama-nha-trang-hotel/> |
+| 54 | Nha Trang | `images/hotels/iconique-hotel-nha-trang/cover.jpg` | Iconique Hotel Nha Trang | Iconique Hotel Nha Trang, Tran Phu Beach (north), Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/1ik6i12000t03h1wfA80D.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-130296727/iconique-hotel-nha-trang/> |
+| 55 | Nha Trang | `images/hotels/starcity-bayfront-nha-trang-hotel/cover.jpg` | Starcity Bayfront Nha Trang | Starcity Bayfront Nha Trang, Tran Phu Beach (beachfront), Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/200d0s000000hwq9uB3C2.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-4627919/starcity-bayfront-nha-trang-hotel/> |
+| 56 | Nha Trang | `images/hotels/novotel-nha-trang/cover.jpg` | Novotel Nha Trang | Novotel Nha Trang, Tran Phu Beach (beachfront), Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/1mc6i12000gadlihiE817.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-1952313/novotel-nha-trang/> |
+| 57 | Nha Trang | `images/hotels/grand-tourane-nha-trang-hotel/cover.jpg` | Grand Tourane Nha Trang | Grand Tourane Nha Trang, City Center · Tran Phu back street, Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/1mc6l12000c45hl9g8E0D.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-103005702/grand-tourane-nha-trang-hotel/> |
+| 58 | Nha Trang | `images/hotels/december-hotel-nha-trang/cover.jpg` | December Hotel | December Hotel, City Center (Loc Tho), Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/0586w12000ehpqtvaED09.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-96141795/december-hotel-nha-trang/> |
+| 59 | Nha Trang | `images/hotels/daphovina-hotel/cover.jpg` | Daphovina Hotel | Daphovina Hotel, Pham Van Dong Beach (north), Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/0582112000d3f4aybBA0D.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-44178886/daphovina-hotel/> |
+| 60 | Nha Trang | `images/hotels/hon-chong-retreat-hotel/cover.jpg` | Hon Chong Retreat Hotel | Hon Chong Retreat Hotel, Hon Chong · Pham Van Dong Beach, Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/1mc0j12000udnrjo2F40D.jpg> | <https://www.trip.com/hotels/nha-trang-hotel-detail-23239091/hon-chong-retreat-hotel/> |
+| 61 | Nha Trang | `images/hotels/ana-mandara-cam-ranh/cover.jpg` | Ana Mandara Cam Ranh | Ana Mandara Cam Ranh, Cam Ranh Peninsula (resort area), Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/1mc4712000stj3wxlAF85.jpg> | <https://www.trip.com/hotels/cam-lam-hotel-detail-96162623/ana-mandara-cam-ranh/> |
+| 62 | Nha Trang | `images/hotels/amiana-resort-cam-ranh/cover.jpg` | Amiana Resort Cam Ranh | Amiana Resort Cam Ranh, Cam Ranh Peninsula (Bai Dai beach), Nha Trang — hotel photo | <https://ak-d.tripcdn.com/images/1mc5z12000slcbq6f34F8.jpg> | <https://www.trip.com/hotels/cam-lam-hotel-detail-124729351/amiana-resort-cam-ranh/> |
+
+## 2b. 갤러리 사진 — `images/hotels/<slug>/photo-2.jpg …` (1000×750, 4:3, 실제 호텔 사진)
+
+치앙마이·나트랑 호텔은 같은 트립닷컴 호텔 갤러리 사진 중 가로형 사진을 최대 7장(커버 포함 페이지당 최대 8장) 4:3으로 크롭·축소해 본문 갤러리에 넣습니다. 원본 파일은 `work-scm/city-hotels/{chiangmai,nhatrang}-photos/<slug>/01–10.jpg`, 출처 URL은 각 폴더의 `photos.json`에 있습니다.
+
+| 호텔 | 도시 | 갤러리 사진 |
+|---|---|---|
+| Nimman Bed @9 | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Stay Collection Nimman | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| The Clover Hotel | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Holiday Garden | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Na U Hotel | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Kodchasri Thani | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Lantern Night Bazaar | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| POR Kotchasarn | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Rimping Village | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| River View Village | Chiang Mai | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| PANAMA Nha Trang | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Iconique Hotel Nha Trang | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Starcity Bayfront Nha Trang | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Novotel Nha Trang | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Grand Tourane Nha Trang | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| December Hotel | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Daphovina Hotel | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Hon Chong Retreat Hotel | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Ana Mandara Cam Ranh | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
+| Amiana Resort Cam Ranh | Nha Trang | `photo-2.jpg`, `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg`, `photo-6.jpg`, `photo-7.jpg`, `photo-8.jpg` |
 
 ## 3. 그 밖의 파일
 
 - `hotels/<slug>/cover.svg`, `hero-shanghai.svg` — 이전 자체 제작 SVG 일러스트. 사진이 없을 때만 쓰는 폴백(현재 어떤 페이지에서도 참조하지 않음).
-- `pins/<pin-id>.jpg` — 핀터레스트용 1000×1500(2:3) 핀 이미지 47장 (`tools/make_pins.py`로 생성; 호텔 핀 42장은 `hotels/<slug>/cover.jpg` 실제 호텔 사진, 도시 필라 핀 5장은 `hero-<city>.jpg` 도시 사진을 center-crop해 상단 약 70%에 배치하고, 하단 약 30% 어두운 그라데이션 위에 도시/지역 뱃지·호텔명(또는 가이드 제목)·`$평균가 / night`·Asia Budget Stays만 얹은 이미지). 사진 권리는 위 1·2절과 같습니다.
+- `pins/<pin-id>.jpg` — 핀터레스트용 1000×1500(2:3) 핀 이미지 (`tools/make_pins.py`로 생성; 호텔·도시 실제 사진 + 텍스트 오버레이).
 - `../assets/img/favicon.svg`, `../assets/img/logo.svg` — 사이트 아이콘/로고.
 
 ## 4. 사진 교체·추가
 
 - 호텔 대표 사진: `images/hotels/<slug>/cover.jpg`(1200×675) + `data/hotels/<slug>.json`의 `cover` 크레딧 → `python3 tools/build.py`.
 - 도시 히어로: `images/hero-<city>.jpg`(1200×900) + `data/cities/<city>.json`의 `heroPhoto` → `python3 tools/build.py`.
-- 원본 수집 폴더(`work-scm/city-hotels/`)에서 다시 반영하려면 `python3 tools/ingest_cities.py` → `python3 tools/build.py`.
+- 도시별 원본 수집 폴더(`work-scm/city-hotels/`)에서 다시 반영: 기존 4개 도시는 `python3 tools/ingest_cities.py`, 치앙마이·나트랑은 `python3 tools/ingest_sea_cities.py` → `python3 tools/build.py`.
 - `build.py`가 사진 존재·가로 1200px 이하·hero 4:3 / cover 16:9 비율·크레딧 필드 누락을 검증합니다.

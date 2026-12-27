@@ -1,6 +1,6 @@
-# Pinterest 핀 세트 — Asia Budget Stays (5개 도시, 2027)
+# Pinterest 핀 세트 — Asia Budget Stays (7개 도시, 2027)
 
-생성일: 2026-12-26 · 총 핀 47개 (도시 필라 5 + 호텔 42) · 사이트: Asia Budget Stays
+생성일: 2026-12-27 · 총 핀 69개 (도시 필라 7 + 호텔 62) · 사이트: Asia Budget Stays
 
 - 데이터 파일: `pinterest-pins.json` (제목·설명·보드·URL·이미지 경로·글자수)
 - 핀 이미지: `images/pins/*.jpg` — 1000×1500px(2:3) 세로형, 바로 업로드 가능
@@ -22,6 +22,10 @@
 - **Busan Budget Hotels** — 핀 8개
 - **Singapore Travel Guide – Budget Hotels** — 핀 1개
 - **Singapore Budget Hotels** — 핀 8개
+- **Chiang Mai Travel Guide – Budget Hotels** — 핀 1개
+- **Chiang Mai Budget Hotels** — 핀 10개
+- **Nha Trang Travel Guide – Budget Hotels** — 핀 1개
+- **Nha Trang Budget Hotels** — 핀 10개
 
 ## 핀 목록 한눈에 보기
 
@@ -74,6 +78,28 @@
 | 45 | hotel-singapore-06-travelodge-harbourfront | Singapore Budget Hotels | Travelodge Harbourfront Singapore: $156 Base for Sentosa With a Pool | 68자 | 355자 |
 | 46 | hotel-singapore-07-carlton-hotel-singapore | Singapore Budget Hotels | Carlton Hotel Singapore: Renovated 5-Star From $225 Near City Hall MRT | 70자 | 345자 |
 | 47 | hotel-singapore-08-holiday-inn-express-singapore-katong | Singapore Budget Hotels | Holiday Inn Express Singapore Katong: $168 East Coast Hotel With Free Breakfast | 79자 | 346자 |
+| 48 | pillar-chiangmai-where-to-stay | Chiang Mai Travel Guide – Budget Hotels | Where to Stay in Chiang Mai on a Budget (2027): 10 Best Hotels From $36 | 71자 | 390자 |
+| 49 | hotel-chiangmai-01-nimman-bed-at-9 | Chiang Mai Budget Hotels | Nimman Bed @9: $44 Stay 250 m From Nimman Road, Chiang Mai | 58자 | 297자 |
+| 50 | hotel-chiangmai-02-stay-collection-nimman-chiangmai | Chiang Mai Budget Hotels | Stay Collection Nimman Chiang Mai: $78 Pool Hotel 400 m From Nimman Road | 72자 | 318자 |
+| 51 | hotel-chiangmai-03-the-clover-hotel | Chiang Mai Budget Hotels | The Clover Hotel: New 2025 Chiang Mai 4-Star With a Pool for $68 | 64자 | 284자 |
+| 52 | hotel-chiangmai-04-holiday-garden-hotel-and-resort | Chiang Mai Budget Hotels | Holiday Garden Hotel & Resort: $36 Renovated Chiang Mai Stay 630 m From MAYA | 76자 | 323자 |
+| 53 | hotel-chiangmai-05-na-u-hotel | Chiang Mai Budget Hotels | Na U Hotel: New 2026 Old-City Boutique in Chiang Mai From $100 | 62자 | 318자 |
+| 54 | hotel-chiangmai-06-kodchasri-thani-heritage-collections | Chiang Mai Budget Hotels | Kodchasri Thani Heritage Collections: $78 Old-City 4-Star in Chiang Mai | 71자 | 293자 |
+| 55 | hotel-chiangmai-07-lantern-chiang-mai-night-bazaar-hotel | Chiang Mai Budget Hotels | Lantern Chiang Mai Night Bazaar Hotel: $48 New 4-Star With Free Breakfast | 73자 | 298자 |
+| 56 | hotel-chiangmai-08-por-kotchasarn | Chiang Mai Budget Hotels | POR Kotchasarn: 2026 Chiang Mai Hotel Steps From Tha Phae Gate From $94 | 71자 | 309자 |
+| 57 | hotel-chiangmai-09-rimping-village | Chiang Mai Budget Hotels | Rimping Village: Chiang Mai's 9.6-Rated Riverside Garden Hotel From $97 | 71자 | 304자 |
+| 58 | hotel-chiangmai-10-river-view-village-chiang-mai | Chiang Mai Budget Hotels | River View Village Chiang Mai: New 2026 Riverside Hotel From $117 | 65자 | 322자 |
+| 59 | pillar-nhatrang-where-to-stay | Nha Trang Travel Guide – Budget Hotels | Where to Stay in Nha Trang on a Budget (2027): 10 Best Hotels From $34 | 70자 | 420자 |
+| 60 | hotel-nhatrang-01-panama-nha-trang-hotel | Nha Trang Budget Hotels | PANAMA Nha Trang: $54 Rooftop-Pool 5-Star 300 m From the Beach | 62자 | 356자 |
+| 61 | hotel-nhatrang-02-iconique-hotel-nha-trang | Nha Trang Budget Hotels | Iconique Hotel Nha Trang: $44 New 2025 5-Star 300 m From the Beach | 66자 | 363자 |
+| 62 | hotel-nhatrang-03-starcity-bayfront-nha-trang-hotel | Nha Trang Budget Hotels | Starcity Bayfront Nha Trang: $52 5-Star Across From Tran Phu Beach | 66자 | 352자 |
+| 63 | hotel-nhatrang-04-novotel-nha-trang | Nha Trang Budget Hotels | Novotel Nha Trang: $80 Beachfront 4-Star Renovated in 2025 | 58자 | 361자 |
+| 64 | hotel-nhatrang-05-grand-tourane-nha-trang-hotel | Nha Trang Budget Hotels | Grand Tourane Nha Trang: $44 4-Star With a 21st-Floor Infinity Pool | 67자 | 375자 |
+| 65 | hotel-nhatrang-06-december-hotel-nha-trang | Nha Trang Budget Hotels | December Hotel Nha Trang: $63 5-Star With Nha Trang's Top 9.5 Score | 67자 | 365자 |
+| 66 | hotel-nhatrang-07-daphovina-hotel | Nha Trang Budget Hotels | Daphovina Hotel: $34 4-Star With a Rooftop Pool on Nha Trang's Quiet North Shore | 80자 | 375자 |
+| 67 | hotel-nhatrang-08-hon-chong-retreat-hotel | Nha Trang Budget Hotels | Hon Chong Retreat Hotel: $36 Renovated 4-Star 230 m From the Beach | 66자 | 356자 |
+| 68 | hotel-nhatrang-09-ana-mandara-cam-ranh | Nha Trang Budget Hotels | Ana Mandara Cam Ranh: $127 Private-Beach Resort 12 km From the Airport | 70자 | 367자 |
+| 69 | hotel-nhatrang-10-amiana-resort-cam-ranh | Nha Trang Budget Hotels | Amiana Resort Cam Ranh: $158 5-Star With a 5,000 m² Saltwater Pool Complex | 74자 | 374자 |
 
 ## 운영 가이드 (짧게)
 
@@ -556,4 +582,224 @@
 - 설명(346/500자):
 
 > A different side of Singapore: stay in Katong's Peranakan shophouse district at Holiday Inn Express Katong — free buffet breakfast, 470 m from Marine Parade MRT, East Coast Park 890 m and 328 Katong Laksa 390 m away. Winter rates average $168. See room sizes, pros and cons in this full review. #SingaporeHotels #Katong #JooChiat #SingaporeTravel
+
+### 48. pillar-chiangmai-where-to-stay — Where to Stay in Chiang Mai on a Budget (2027): 10 Best Hotels From $36
+
+- 보드: **Chiang Mai Travel Guide – Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-chiangmai-on-a-budget.html`
+- 이미지: `images/pins/pillar-chiangmai-where-to-stay.jpg` (1000×1500)
+- 제목(71/100자): `Where to Stay in Chiang Mai on a Budget (2027): 10 Best Hotels From $36`
+- 설명(390/500자):
+
+> Planning a budget trip to Chiang Mai? Compare 5 areas — Nimman, Huay Kaew, the Old City, the Night Bazaar and the Ping riverside — plus 10 newly opened or renovated hotels from $36 to $117 a night. Landmark walk times, airport drive times, honest downsides and Jan–Mar 2027 weekday prices. Save this Chiang Mai hotel guide before you book! #ChiangMaiTravel #ChiangMaiHotels #ChiangMaiBudget
+
+### 49. hotel-chiangmai-01-nimman-bed-at-9 — Nimman Bed @9: $44 Stay 250 m From Nimman Road, Chiang Mai
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/nimman-bed-at-9.html`
+- 이미지: `images/pins/hotel-chiangmai-01-nimman-bed-at-9.jpg` (1000×1500)
+- 제목(58/100자): `Nimman Bed @9: $44 Stay 250 m From Nimman Road, Chiang Mai`
+- 설명(297/500자):
+
+> A 9.7-rated, six-room stay that opened in 2025 on Nimmanhaemin Soi 9 — 250 m from Nimman Road, 310 m from One Nimman and 570 m from MAYA, for about $44 a night. See the no-lift warning, room tips and Jan–Mar 2027 rates in this full review. #ChiangMaiHotels #Nimman #ChiangMaiBudget #ThailandTravel
+
+### 50. hotel-chiangmai-02-stay-collection-nimman-chiangmai — Stay Collection Nimman Chiang Mai: $78 Pool Hotel 400 m From Nimman Road
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/stay-collection-nimman-chiangmai.html`
+- 이미지: `images/pins/hotel-chiangmai-02-stay-collection-nimman-chiangmai.jpg` (1000×1500)
+- 제목(72/100자): `Stay Collection Nimman Chiang Mai: $78 Pool Hotel 400 m From Nimman Road`
+- 설명(318/500자):
+
+> Opened in 2024 with 63 rooms and an outdoor pool, Stay Collection Nimman sits 400 m from Nimmanhaemin Road, 300 m from One Nimman and 700 m from MAYA. See the real room photos, the no-breakfast catch, and Jan–Mar 2027 rates (avg ₩104,512 / $78) in this review. #ChiangMaiHotels #Nimman #ChiangMaiTravel #ThailandHotels
+
+### 51. hotel-chiangmai-03-the-clover-hotel — The Clover Hotel: New 2025 Chiang Mai 4-Star With a Pool for $68
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/the-clover-hotel.html`
+- 이미지: `images/pins/hotel-chiangmai-03-the-clover-hotel.jpg` (1000×1500)
+- 제목(64/100자): `The Clover Hotel: New 2025 Chiang Mai 4-Star With a Pool for $68`
+- 설명(284/500자):
+
+> Opened in 2025 on Huay Kaew Road, The Clover Hotel has a pool, gym, restaurant and free bikes for about $68 a night (avg ₩91,153). See room photos, the 10.5 km airport distance warning, and Jan–Mar 2027 rates in this review. #ChiangMaiHotels #HuayKaew #ThailandHotels #ChiangMaiTravel
+
+### 52. hotel-chiangmai-04-holiday-garden-hotel-and-resort — Holiday Garden Hotel & Resort: $36 Renovated Chiang Mai Stay 630 m From MAYA
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/holiday-garden-hotel-and-resort.html`
+- 이미지: `images/pins/hotel-chiangmai-04-holiday-garden-hotel-and-resort.jpg` (1000×1500)
+- 제목(76/100자): `Holiday Garden Hotel & Resort: $36 Renovated Chiang Mai Stay 630 m From MAYA`
+- 설명(323/500자):
+
+> Renovated in 2026, Holiday Garden Hotel & Resort on Huay Kaew Road has a large pool, spa and garden — 630 m from MAYA and 910 m from One Nimman, for about $36 a night (avg ₩47,527). See what 1,748 Trip.com guests said, the Agoda 8.1 caveat and Jan–Mar 2027 rates. #ChiangMaiHotels #ChiangMaiBudget #HuayKaew #ThailandTravel
+
+### 53. hotel-chiangmai-05-na-u-hotel — Na U Hotel: New 2026 Old-City Boutique in Chiang Mai From $100
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/na-u-hotel.html`
+- 이미지: `images/pins/hotel-chiangmai-05-na-u-hotel.jpg` (1000×1500)
+- 제목(62/100자): `Na U Hotel: New 2026 Old-City Boutique in Chiang Mai From $100`
+- 설명(318/500자):
+
+> Na U Hotel opened in 2026 with 13 rooms and bathtubs on Samlan Road, 570 m from Wat Phra Singh and 320 m from Nong Buak Haad Park — Trip.com 9.5/10 with 94% recommending it. See the room photos, the no-pool caveat and Jan–Mar 2027 rates (avg ₩132,845 / $100). #ChiangMaiHotels #OldCity #ChiangMaiTravel #ThailandHotels
+
+### 54. hotel-chiangmai-06-kodchasri-thani-heritage-collections — Kodchasri Thani Heritage Collections: $78 Old-City 4-Star in Chiang Mai
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/kodchasri-thani-heritage-collections.html`
+- 이미지: `images/pins/hotel-chiangmai-06-kodchasri-thani-heritage-collections.jpg` (1000×1500)
+- 제목(71/100자): `Kodchasri Thani Heritage Collections: $78 Old-City 4-Star in Chiang Mai`
+- 설명(293/500자):
+
+> Renovated in 2026 and 460 m from Tha Phae Gate, Kodchasri Thani Heritage Collections has a pool, fitness room and garden — Trip.com 9.3/10 (364 reviews). See photos, the Agoda-name warning, and Jan–Mar 2027 rates (avg ₩104,006 / $78). #ChiangMaiHotels #OldCity #ChiangMaiTravel #ThailandHotels
+
+### 55. hotel-chiangmai-07-lantern-chiang-mai-night-bazaar-hotel — Lantern Chiang Mai Night Bazaar Hotel: $48 New 4-Star With Free Breakfast
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/lantern-chiang-mai-night-bazaar-hotel.html`
+- 이미지: `images/pins/hotel-chiangmai-07-lantern-chiang-mai-night-bazaar-hotel.jpg` (1000×1500)
+- 제목(73/100자): `Lantern Chiang Mai Night Bazaar Hotel: $48 New 4-Star With Free Breakfast`
+- 설명(298/500자):
+
+> Opened in 2026 just 590 m from Chiang Mai's Night Bazaar, Lantern has a pool and free breakfast for about $48 a night — but the cheapest rooms have no window. See room photos, what 116 guests said, and Jan–Mar 2027 rates (avg ₩64,223). #ChiangMaiHotels #NightBazaar #ChiangMaiBudget #ThailandTravel
+
+### 56. hotel-chiangmai-08-por-kotchasarn — POR Kotchasarn: 2026 Chiang Mai Hotel Steps From Tha Phae Gate From $94
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/por-kotchasarn.html`
+- 이미지: `images/pins/hotel-chiangmai-08-por-kotchasarn.jpg` (1000×1500)
+- 제목(71/100자): `POR Kotchasarn: 2026 Chiang Mai Hotel Steps From Tha Phae Gate From $94`
+- 설명(309/500자):
+
+> POR Kotchasarn opened in 2026 less than 100 m from Tha Phae Gate, with a pool and free breakfast — Trip.com 9.4/10 from 202 reviews and Agoda 9.3 from 590. See room photos, the 3-star room-size caveat, and Jan–Mar 2027 rates (avg ₩124,960 / $94). #ChiangMaiHotels #ThaPhaeGate #ChiangMaiTravel #ThailandHotels
+
+### 57. hotel-chiangmai-09-rimping-village — Rimping Village: Chiang Mai's 9.6-Rated Riverside Garden Hotel From $97
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/rimping-village.html`
+- 이미지: `images/pins/hotel-chiangmai-09-rimping-village.jpg` (1000×1500)
+- 제목(71/100자): `Rimping Village: Chiang Mai's 9.6-Rated Riverside Garden Hotel From $97`
+- 설명(304/500자):
+
+> A 34-room garden hotel by Chiang Mai's Iron Bridge, renovated in 2024 — Trip.com 9.6/10 (72 reviews), Agoda 9.1 (1,913). See the pool and room photos, what to expect from the quiet Wat Ket location, and Jan–Mar 2027 rates (avg ₩128,902 / $97). #ChiangMaiHotels #PingRiver #ChiangMaiTravel #ThailandHotels
+
+### 58. hotel-chiangmai-10-river-view-village-chiang-mai — River View Village Chiang Mai: New 2026 Riverside Hotel From $117
+
+- 보드: **Chiang Mai Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/river-view-village-chiang-mai.html`
+- 이미지: `images/pins/hotel-chiangmai-10-river-view-village-chiang-mai.jpg` (1000×1500)
+- 제목(65/100자): `River View Village Chiang Mai: New 2026 Riverside Hotel From $117`
+- 설명(322/500자):
+
+> Opened in 2026 on the Ping River just 470 m from Chiang Mai's Night Bazaar, River View Village has 23 rooms, an outdoor pool, a bar and free breakfast — Trip.com 9.4/10 (46 reviews). See room photos, the price range and Jan–Mar 2027 rates (avg ₩155,889 / $117). #ChiangMaiHotels #PingRiver #ChiangMaiTravel #ThailandHotels
+
+### 59. pillar-nhatrang-where-to-stay — Where to Stay in Nha Trang on a Budget (2027): 10 Best Hotels From $34
+
+- 보드: **Nha Trang Travel Guide – Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/pillars/where-to-stay-in-nhatrang-on-a-budget.html`
+- 이미지: `images/pins/pillar-nhatrang-where-to-stay.jpg` (1000×1500)
+- 제목(70/100자): `Where to Stay in Nha Trang on a Budget (2027): 10 Best Hotels From $34`
+- 설명(420/500자):
+
+> Planning a budget trip to Nha Trang? Compare 4 zones — the Tran Phu beachfront, the city centre, the quiet northern shore and the Cam Ranh resorts — plus 10 new or newly renovated 4–5 star hotels from $34 to $158 a night. Beach walk times, airport distances, honest downsides and Jan–Mar 2027 weekday prices. Save this Nha Trang hotel guide before you book! #NhaTrangTravel #NhaTrangHotels #VietnamTravel #NhaTrangBudget
+
+### 60. hotel-nhatrang-01-panama-nha-trang-hotel — PANAMA Nha Trang: $54 Rooftop-Pool 5-Star 300 m From the Beach
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/panama-nha-trang-hotel.html`
+- 이미지: `images/pins/hotel-nhatrang-01-panama-nha-trang-hotel.jpg` (1000×1500)
+- 제목(62/100자): `PANAMA Nha Trang: $54 Rooftop-Pool 5-Star 300 m From the Beach`
+- 설명(356/500자):
+
+> PANAMA Nha Trang opened in 2024 as a 273-room 5-star on Hùng Vương — 300 m from Nha Trang Beach, 250 m from Tram Huong Tower and a 30th-floor rooftop pool with sea views. See room photos, the 9.4/10 score from 1,866 reviews, the noise and bathtub caveats, and Jan–Mar 2027 rates (avg ₩71,582 / $54). #NhaTrangHotels #NhaTrang #VietnamTravel #NhaTrangBudget
+
+### 61. hotel-nhatrang-02-iconique-hotel-nha-trang — Iconique Hotel Nha Trang: $44 New 2025 5-Star 300 m From the Beach
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/iconique-hotel-nha-trang.html`
+- 이미지: `images/pins/hotel-nhatrang-02-iconique-hotel-nha-trang.jpg` (1000×1500)
+- 제목(66/100자): `Iconique Hotel Nha Trang: $44 New 2025 5-Star 300 m From the Beach`
+- 설명(363/500자):
+
+> Iconique Hotel Nha Trang opened in August 2025 with 141 rooms at the quiet northern end of Nha Trang Beach — 300 m from the sand, a rooftop pool, sea-view balconies, spa and kids' club. See room photos, the 9.3/10 score from 653 reviews, the soundproofing caveat and Jan–Mar 2027 rates (avg ₩58,652 / $44). #NhaTrangHotels #NhaTrang #VietnamTravel #NhaTrangBudget
+
+### 62. hotel-nhatrang-03-starcity-bayfront-nha-trang-hotel — Starcity Bayfront Nha Trang: $52 5-Star Across From Tran Phu Beach
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/starcity-bayfront-nha-trang-hotel.html`
+- 이미지: `images/pins/hotel-nhatrang-03-starcity-bayfront-nha-trang-hotel.jpg` (1000×1500)
+- 제목(66/100자): `Starcity Bayfront Nha Trang: $52 5-Star Across From Tran Phu Beach`
+- 설명(352/500자):
+
+> Starcity Bayfront Nha Trang sits directly across Trần Phú road from Tran Phu Beach (50 m) beside Vincom Plaza — a 203-room 5-star opened in 2016 and renovated in 2022. See sea-view room photos, the 9.4/10 score from 701 reviews, the road-noise caveat and Jan–Mar 2027 rates (avg ₩69,716 / $52). #NhaTrangHotels #NhaTrang #VietnamTravel #BeachfrontHotel
+
+### 63. hotel-nhatrang-04-novotel-nha-trang — Novotel Nha Trang: $80 Beachfront 4-Star Renovated in 2025
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/novotel-nha-trang.html`
+- 이미지: `images/pins/hotel-nhatrang-04-novotel-nha-trang.jpg` (1000×1500)
+- 제목(58/100자): `Novotel Nha Trang: $80 Beachfront 4-Star Renovated in 2025`
+- 설명(361/500자):
+
+> Novotel Nha Trang is the international-chain pick right on Trần Phú — 50 m from the sand, 120 m from Tram Huong Tower, with a 17th-floor ocean-view terrace and a pool. See the 2025 renovation, the 9.4/10 score from 564 reviews, rate swings from $69 to $94, and Jan–Mar 2027 samples (avg ₩106,640 / $80). #NhaTrangHotels #NhaTrang #VietnamTravel #BeachfrontHotel
+
+### 64. hotel-nhatrang-05-grand-tourane-nha-trang-hotel — Grand Tourane Nha Trang: $44 4-Star With a 21st-Floor Infinity Pool
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/grand-tourane-nha-trang-hotel.html`
+- 이미지: `images/pins/hotel-nhatrang-05-grand-tourane-nha-trang-hotel.jpg` (1000×1500)
+- 제목(67/100자): `Grand Tourane Nha Trang: $44 4-Star With a 21st-Floor Infinity Pool`
+- 설명(375/500자):
+
+> Grand Tourane Nha Trang opened in 2023 with 152 rooms one street back from the beach — 350 m from Nha Trang Beach, a 21st-floor infinity pool, rooftop bar and spa, with bathtub and separate shower. See the room photos, 9.1/10 score from 2,449 reviews, the cleanliness caveat and Jan–Mar 2027 rates (avg ₩58,652 / $44). #NhaTrangHotels #NhaTrang #VietnamTravel #NhaTrangBudget
+
+### 65. hotel-nhatrang-06-december-hotel-nha-trang — December Hotel Nha Trang: $63 5-Star With Nha Trang's Top 9.5 Score
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/december-hotel-nha-trang.html`
+- 이미지: `images/pins/hotel-nhatrang-06-december-hotel-nha-trang.jpg` (1000×1500)
+- 제목(67/100자): `December Hotel Nha Trang: $63 5-Star With Nha Trang's Top 9.5 Score`
+- 설명(365/500자):
+
+> December Hotel has Nha Trang's highest Trip.com score in this guide — 9.5/10 from 441 reviews — with a rooftop infinity pool for sunsets, sea-view and mountain-view rooms and the beach 400 m away. See room photos, what guests say about breakfast and soundproofing, and Jan–Mar 2027 rates (avg ₩84,379 / $63). #NhaTrangHotels #NhaTrang #VietnamTravel #NhaTrangBudget
+
+### 66. hotel-nhatrang-07-daphovina-hotel — Daphovina Hotel: $34 4-Star With a Rooftop Pool on Nha Trang's Quiet North Shore
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/daphovina-hotel.html`
+- 이미지: `images/pins/hotel-nhatrang-07-daphovina-hotel.jpg` (1000×1500)
+- 제목(80/100자): `Daphovina Hotel: $34 4-Star With a Rooftop Pool on Nha Trang's Quiet North Shore`
+- 설명(375/500자):
+
+> Daphovina Hotel is Nha Trang's cheapest pick in this guide — a 135-room 4-star renovated in 2023 on the quiet northern shore, 5 minutes' walk from Pham Van Dong Beach, with a rooftop infinity pool, sky bar and sunset views. See room photos, the 9.4/10 score from 424 reviews and Jan–Mar 2027 rates (avg ₩45,722 / $34). #NhaTrangHotels #NhaTrang #VietnamTravel #NhaTrangBudget
+
+### 67. hotel-nhatrang-08-hon-chong-retreat-hotel — Hon Chong Retreat Hotel: $36 Renovated 4-Star 230 m From the Beach
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/hon-chong-retreat-hotel.html`
+- 이미지: `images/pins/hotel-nhatrang-08-hon-chong-retreat-hotel.jpg` (1000×1500)
+- 제목(66/100자): `Hon Chong Retreat Hotel: $36 Renovated 4-Star 230 m From the Beach`
+- 설명(356/500자):
+
+> Hon Chong Retreat Hotel opened in 2025, was renovated in 2026, and sits 230 m from Bãi Dương · Hòn Chồng Beach on Nha Trang's quiet north shore — rooftop pool, partial sea views, Agoda 9.5. See photos, the 9.3/10 Trip.com score, the 11:00 check-out caveat and Jan–Mar 2027 rates (avg ₩47,588 / $36). #NhaTrangHotels #NhaTrang #VietnamTravel #NhaTrangBudget
+
+### 68. hotel-nhatrang-09-ana-mandara-cam-ranh — Ana Mandara Cam Ranh: $127 Private-Beach Resort 12 km From the Airport
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/ana-mandara-cam-ranh.html`
+- 이미지: `images/pins/hotel-nhatrang-09-ana-mandara-cam-ranh.jpg` (1000×1500)
+- 제목(70/100자): `Ana Mandara Cam Ranh: $127 Private-Beach Resort 12 km From the Airport`
+- 설명(367/500자):
+
+> Ana Mandara Cam Ranh is a 216-room 5-star resort that opened in 2022 on the Cam Ranh peninsula — its own private beach, a beachside pool with Cam Ranh Bay views, a lily-pond spa and afternoon tea, 11.7 km from the airport. See photos, the 9.1/10 score from 381 reviews and Jan–Mar 2027 rates (avg ₩169,291 / $127). #NhaTrangHotels #CamRanh #VietnamTravel #BeachResort
+
+### 69. hotel-nhatrang-10-amiana-resort-cam-ranh — Amiana Resort Cam Ranh: $158 5-Star With a 5,000 m² Saltwater Pool Complex
+
+- 보드: **Nha Trang Budget Hotels**
+- 링크: `https://asianbudgetstays.github.io/Asianbudgetstays/hotels/amiana-resort-cam-ranh.html`
+- 이미지: `images/pins/hotel-nhatrang-10-amiana-resort-cam-ranh.jpg` (1000×1500)
+- 제목(74/100자): `Amiana Resort Cam Ranh: $158 5-Star With a 5,000 m² Saltwater Pool Complex`
+- 설명(374/500자):
+
+> Amiana Resort Cam Ranh opened in 2025 with 523 rooms and villas on Bai Dai Beach — a 5,000 m² pool complex with a saltwater pool and four outdoor pools, a private beach, three restaurants and a free daily shuttle into Nha Trang. See photos, the 9.2/10 score from 880 reviews and Jan–Mar 2027 rates (avg ₩210,214 / $158). #NhaTrangHotels #CamRanh #VietnamTravel #FamilyResort
 

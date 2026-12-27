@@ -1,0 +1,321 @@
+{
+  "slug": "nhatrang",
+  "order": 7,
+  "tripUrlSlug": "nha-trang",
+  "name": "Nha Trang",
+  "name_local": "Nha Trang",
+  "nameLocalLang": null,
+  "country": "Vietnam",
+  "countryCode": "VN",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "timezoneLabel": "Indochina Time (ICT)",
+  "addressLang": null,
+  "addressLabel": "Address",
+  "currency": "USD",
+  "transitLabel": "Beach",
+  "transitFactLabel": "Beach & airport",
+  "cardBlurb": "Vietnam's beach city: a 6 km sandy bay, a rooftop-pool 5-star from $44 and two Cam Ranh resorts — 10 new or refreshed hotels from $34.",
+  "cardTagline": "Beachfront, city centre & Cam Ranh resorts",
+  "heroImage": "images/hero-nhatrang.jpg",
+  "heroPhoto": {
+    "alt": "Tran Phu Bridge across the Cai River with Nha Trang's coastal skyline and mountains behind, Vietnam",
+    "caption": "Tran Phu Bridge and Nha Trang's coastal skyline — illustrative city photo (not a hotel).",
+    "photographer": "Thanh-Thang Phan",
+    "photographer_url": "https://www.pexels.com/@thanh-thang-phan-96601769/",
+    "source": "Pexels",
+    "source_url": "https://www.pexels.com/photo/panoramic-view-of-nha-trang-vietnam-coastal-cityscape-37278813/"
+  },
+  "pillarSlug": "where-to-stay-in-nhatrang-on-a-budget",
+  "source": "city-hotels/nhatrang/hotels.json",
+  "pillar": {
+    "title": "Where to Stay in Nha Trang on a Budget (2027): 10 Best Hotels From $34",
+    "metaDescription": "Where to stay in Nha Trang on a budget (2027): the Tran Phu beachfront, the city centre, the quiet north shore and the Cam Ranh resorts — 10 new or newly renovated 4–5 star hotels from $34 to $158 a night, with beach walk times and honest downsides.",
+    "kicker": "Nha Trang · Budget hotel guide · 2027",
+    "h1": "Where to Stay in Nha Trang on a Budget (2027): Best Areas & 10 Tested Picks From $34",
+    "dek": "Four zones, ten hotels, one question: do you sleep on Tran Phu's beachfront, one street back in the city centre, on the quiet northern shore or out at Cam Ranh — without overpaying?",
+    "lead": [
+      "Nha Trang is built around one long beach: a curved bay of sand and islands off Trần Phú, with the night market, Tram Huong Tower and the restaurant strip a few minutes' walk behind it. Pick a hotel on the sand and you are 1–5 minutes from the water; pick the quiet north shore or a Cam Ranh resort and you trade the city for a pool and a quieter piece of coast.",
+      "We compared ten hotels across Nha Trang's four stay zones — the Tran Phu beachfront strip, the city-centre blocks one street back, the northern Pham Van Dong / Hon Chong shore, and the Cam Ranh resort peninsula near the airport — using real winter prices: weekday samples on January 13, February 17 (after Tết) and March 10, 2027, taxes and fees included. All ten are 4- or 5-star hotels scoring 9.1+ on Trip.com that opened or were renovated between 2022 and 2026, and they average between {min} and {max} a night."
+    ],
+    "quickAnswers": [
+      {
+        "label": "Best overall",
+        "slug": "panama-nha-trang-hotel",
+        "note": "2024-built 5-star: 30th-floor rooftop pool, 300 m from Nha Trang Beach, 9.4/10 from 1,866 reviews — $54 average."
+      },
+      {
+        "label": "Cheapest of the ten",
+        "slug": "daphovina-hotel",
+        "note": "Quiet northern shore: rooftop infinity pool from $34, 5 min walk to Pham Van Dong Beach."
+      },
+      {
+        "label": "Highest guest score",
+        "slug": "december-hotel-nha-trang",
+        "note": "9.5/10 from 441 reviews, rooftop infinity pool, 5 min walk to the beach — $63."
+      },
+      {
+        "label": "Best beachfront step-out",
+        "slug": "starcity-bayfront-nha-trang-hotel",
+        "note": "Tran Phu Beach across the road (50 m), Vincom Plaza next door — $52."
+      },
+      {
+        "label": "Best for families & big pools",
+        "slug": "amiana-resort-cam-ranh",
+        "note": "5,000 m² pool complex, private Bai Dai Beach, free shuttle to Nha Trang — $158."
+      },
+      {
+        "label": "Best international chain",
+        "slug": "novotel-nha-trang",
+        "note": "Beachfront Novotel, renovated 2025, 17th-floor ocean terrace — $80."
+      }
+    ],
+    "quickFacts": [
+      {
+        "k": "Airport",
+        "v": "Cam Ranh International Airport (CXR) — 36.6–42.3 km from the six city-centre hotels; 11.7–19.3 km from the two Cam Ranh resorts."
+      },
+      {
+        "k": "No metro",
+        "v": "Taxis and Grab are the easiest way around; Nha Trang Railway Station is 2.0–4.8 km from the city hotels."
+      },
+      {
+        "k": "Best value season",
+        "v": "January–March: dry, sunny days around 27–30°C and calmer seas; avoid Tết (6 February 2027) and the days around it."
+      },
+      {
+        "k": "Typical price",
+        "v": "$34–$158 a night for Jan–Mar 2027 weekdays (ten picks)."
+      }
+    ],
+    "highlights": null,
+    "areas": {
+      "heading": "The best areas to stay in Nha Trang (compared)",
+      "intro": "**Short answer:** for a first trip, stay on the **Tran Phu beachfront strip** — the sand, night market and Tram Huong Tower are on foot. For a quieter beach and lower prices pick **Pham Van Dong & Hon Chong** in the north; for a resort-only stay near the airport pick the **Cam Ranh Peninsula**. Here is how the three zones in this guide compare.",
+      "columns": "simple",
+      "rows": [
+        {
+          "slug": "tran-phu-beach",
+          "name": "Tran Phu Beachfront & City Centre",
+          "ko": "쩐푸 해변·시내",
+          "best": "Best for first-timers who want the beach on foot",
+          "blurb": "Nha Trang's main beachfront strip along Trần Phú and one street back — night market, Tram Huong Tower and Vincom Plaza on foot.",
+          "picks": [
+            "panama-nha-trang-hotel",
+            "iconique-hotel-nha-trang",
+            "starcity-bayfront-nha-trang-hotel",
+            "novotel-nha-trang",
+            "grand-tourane-nha-trang-hotel",
+            "december-hotel-nha-trang"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "pham-van-dong-beach",
+          "name": "Pham Van Dong & Hon Chong",
+          "ko": "팜반동·혼총",
+          "best": "Best for a quieter beach and lower prices",
+          "blurb": "The quieter northern beach (Bãi Dương / Hòn Chồng), about 4.5 km from central Nha Trang — 10–15 minutes by taxi.",
+          "picks": [
+            "daphovina-hotel",
+            "hon-chong-retreat-hotel"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        },
+        {
+          "slug": "cam-ranh-resort",
+          "name": "Cam Ranh Peninsula",
+          "ko": "깜란 리조트 단지",
+          "best": "Best for resort stays near the airport",
+          "blurb": "The resort strip on the Cam Ranh peninsula beside Cam Ranh International Airport (CXR), 10–20 km from the airport and 15–17 km south of downtown Nha Trang.",
+          "picks": [
+            "ana-mandara-cam-ranh",
+            "amiana-resort-cam-ranh"
+          ],
+          "metro": null,
+          "walk": null,
+          "watch": null
+        }
+      ],
+      "note": "Distances are straight-line distances from each hotel's Trip.com listing data (December 2026), and beach walk times come from the same listings. Nha Trang has no metro — use taxis, Grab or the airport bus.",
+      "pickHeading": "Which area should you pick?",
+      "pickBullets": [
+        "**First time in Nha Trang:** the Tran Phu beachfront strip — Starcity Bayfront is 50 m from the sand, Novotel 50 m, and PANAMA, Iconique, Grand Tourane and December are 300–400 m away.",
+        "**Best value:** Iconique Hotel Nha Trang and Grand Tourane are around $44 a night — a 2025-built 5-star and a 4-star with a 21st-floor infinity pool respectively.",
+        "**Quiet beach and sunsets:** Pham Van Dong & Hon Chong in the north — Daphovina ($34) and Hon Chong Retreat ($36) both have rooftop pools and are about 5 minutes from the sand.",
+        "**Resort escape near the airport:** the Cam Ranh peninsula — Ana Mandara is 11.7 km from CXR and Amiana 19.3 km, with a free shuttle into Nha Trang.",
+        "**Families:** Amiana Resort Cam Ranh for the 5,000 m² pool complex, or Starcity Bayfront for the separate children's pool right across from the beach."
+      ]
+    },
+    "picks": {
+      "heading": "The 10 picks at a glance (all under $160)",
+      "intro": "Prices below are the **January–March 2027 weekday average**, taxes and fees included. “Sampled range” shows the cheapest and priciest of the three dates we checked (13 January, 17 February — after Tết — and 10 March 2027; Daphovina on 24 February). USD amounts are as shown on Trip.com (www.trip.com, USD) and converted to Korean won at ₩{fx} per dollar (December 25, 2026).",
+      "note": "Rates change daily — use the booking links in each review for today's price.",
+      "detailHeading": "The 10 Nha Trang hotels in detail"
+    },
+    "budget": {
+      "heading": "Where to stay in Nha Trang by budget",
+      "tiers": [
+        {
+          "title": "Under $50",
+          "sub": "Four picks",
+          "slugs": [
+            "daphovina-hotel",
+            "hon-chong-retreat-hotel",
+            "iconique-hotel-nha-trang",
+            "grand-tourane-nha-trang-hotel"
+          ],
+          "note": "Four picks under $50: the quiet northern shore's Daphovina and Hon Chong Retreat — both 4-stars with rooftop pools — plus the 2025-built 5-star Iconique and the city-centre Grand Tourane with its 21st-floor infinity pool."
+        },
+        {
+          "title": "$50–$100",
+          "sub": "Four picks",
+          "slugs": [
+            "starcity-bayfront-nha-trang-hotel",
+            "panama-nha-trang-hotel",
+            "december-hotel-nha-trang",
+            "novotel-nha-trang"
+          ],
+          "note": "The beachfront band: Starcity Bayfront across from the sand, PANAMA's 30th-floor rooftop pool, December Hotel's 9.5 score and rooftop infinity pool, and the beachfront Novotel renovated in 2025."
+        },
+        {
+          "title": "$100 and up",
+          "sub": "Two picks",
+          "slugs": [
+            "ana-mandara-cam-ranh",
+            "amiana-resort-cam-ranh"
+          ],
+          "note": "Both Cam Ranh beach resorts: Ana Mandara with a private beach 11.7 km from the airport, and Amiana with a 5,000 m² saltwater pool complex and a free shuttle into Nha Trang."
+        }
+      ]
+    },
+    "prices": {
+      "heading": "What Nha Trang hotels cost in winter (Jan–Mar 2027)",
+      "intro": "Across our ten Nha Trang picks, winter weekdays averaged about **{jan} in January**, **{feb} in February** and **{mar} in March** — March was the cheapest of the three. Our February sample is Wednesday 17 February, after Tết (Lunar New Year falls on 6 February 2027): we excluded 10 February, when several Nha Trang hotels jumped to $140–$4,349 inside the Tết travel peak (Amiana $4,349, Grand Tourane $345). Daphovina was sold out on 17 February and is sampled on Wednesday 24 February instead. Amiana Resort Cam Ranh was the priciest pick on all three dates ($152–$163) and Daphovina the cheapest ($33–$37); Novotel Nha Trang swung from $94 on 13 January to $69 on 17 February.",
+      "bookingTipsHeading": "Money tips & booking checkpoints",
+      "bookingTips": [
+        "**Avoid Tết week.** Vietnam's Lunar New Year falls on 6 February 2027 — on 10 February several Nha Trang hotels jumped to $140–$4,349. The days after Tết (17 February in our samples) were back to normal.",
+        "**Compare Trip.com and Agoda.** Both list every hotel here; rates and promotions differ, so open both and book the cheaper one.",
+        "**Check what the rate includes.** All sample prices are the lowest available room for 1 night / 2 adults, taxes and fees included — breakfast is included at some hotels and paid at others.",
+        "**Beach access differs by zone.** City hotels are 50–400 m from the sand; the northern hotels are 230–400 m from Pham Van Dong / Hon Chong beach; the Cam Ranh resorts have a private beach (Ana Mandara) or sit 100 m from Bai Dai Beach (Amiana).",
+        "**Watch check-in and check-out times.** December Hotel starts check-in at 15:00 and Hon Chong Retreat checks out at 11:00 — an hour earlier than most."
+      ]
+    },
+    "gettingAround": {
+      "heading": "Getting around Nha Trang",
+      "text": "Nha Trang has no metro, but the city is compact: the six city-centre hotels are all within a 5-minute walk of the beach, and most sights — Tram Huong Tower, the night market, Vincom Plaza, the Po Nagar towers — are a short taxi or Grab ride away. Metered taxis and the Grab app are the easiest way around. Cam Ranh International Airport (CXR) is 36.6–42.3 km from the city hotels and 11.7–19.3 km from the two Cam Ranh resorts; Nha Trang Railway Station on the north–south line is 2.0–4.8 km from the city hotels, and Amiana runs a free daily shuttle to downtown Nha Trang.",
+      "list": [
+        "Grab and metered taxis are the easiest way around town; the six city-centre hotels are 1–5 minutes' walk from the beach.",
+        "Cam Ranh International Airport (CXR) is 36.6–42.3 km from the city hotels and 11.7–19.3 km from the Cam Ranh resorts — allow about 45–60 minutes by car from the city.",
+        "Nha Trang Railway Station is 2.0–4.8 km from the city hotels and 13.9–16.9 km from the Cam Ranh resorts (via Ga Suối Cát).",
+        "Amiana Resort Cam Ranh runs a free daily shuttle to and from downtown Nha Trang (14.9 km); Ana Mandara is about 50 minutes by car."
+      ]
+    },
+    "whenToGo": {
+      "heading": "When to go & what winter is like",
+      "text": "January to March is Nha Trang's dry, sunny season: daytime highs of about 27–30°C, lower humidity and calmer seas than the autumn monsoon. It is also when our samples are cheapest — the ten picks averaged about {mar} in March against {jan} in January. Vietnam's Tết (Lunar New Year) falls on 6 February 2027: on 10 February, inside the Tết travel peak, several Nha Trang hotels jumped to $140–$4,349, so we sampled the post-Tết Wednesday 17 February instead."
+    },
+    "howPicked": {
+      "heading": "How we picked (and what we don't do)",
+      "intro": "We don't accept free stays or paid placements — no hotel pays to be on this list. Here's the method behind every pick:",
+      "items": [
+        {
+          "b": "New or newly renovated 4–5 star hotels.",
+          "t": "We looked at Nha Trang's main stay zones — the Tran Phu beachfront strip, the city-centre blocks one street back, the quiet northern Pham Van Dong / Hon Chong shore and the Cam Ranh resort peninsula — and kept only 4- or 5-star hotels scoring 9.1+ on Trip.com that opened or were renovated between 2022 and 2026. Seven are new builds (2022–2025); three are established hotels refreshed in 2022–2025 (Starcity Bayfront 2022, Novotel 2025, Daphovina 2023). Every Trip.com hotel ID and Agoda hid was checked against the live hotel pages."
+        },
+        {
+          "b": "Winter rates, sampled.",
+          "t": "For each hotel we recorded the lowest available room for 1 night / 2 adults on Wednesday 13 January, Wednesday 17 February and Wednesday 10 March 2027 (read on www.trip.com in USD on 27 December 2026, taxes and fees included) and averaged them. February uses the 17th, after Tết — 10 February sits inside the holiday peak. USD is converted to KRW at ₩{fx} per $1 (December 25, 2026)."
+        },
+        {
+          "b": "Beach walk times and airport distances.",
+          "t": "Nha Trang has no metro: every review prints the walk to the beach and the distance to Cam Ranh International Airport (CXR), Nha Trang Railway Station and central Nha Trang."
+        },
+        {
+          "b": "Guest feedback, read critically.",
+          "t": "Guest scores and review counts come from Trip.com (27 December 2026). Every review names the weak points, from road noise to thin walls."
+        },
+        {
+          "b": "Zone by zone.",
+          "t": "We compare four stay zones so you can choose a base before you choose a hotel."
+        }
+      ],
+      "outro": "The word “tested” in the title means each stay was checked against live listings, guest reviews, map distances and real 2027 winter rates — not that we slept in all ten beds. When we haven't stayed somewhere ourselves, we don't pretend we have."
+    },
+    "faqHeading": "Nha Trang hotel FAQ",
+    "faqs": [
+      {
+        "q": "Is $160 a night enough for a good hotel in Nha Trang?",
+        "a": "Yes. All ten hotels in this guide average between $34 and $158 a night for January–March 2027 weekdays — from a 4-star with a rooftop pool (Daphovina, $34) and a brand-new 5-star 300 m from the beach (Iconique, $44) to two Cam Ranh beach resorts ($127 and $158)."
+      },
+      {
+        "q": "Which area of Nha Trang is best for first-time visitors?",
+        "a": "The Tran Phu beachfront strip. PANAMA, Iconique, Starcity Bayfront, Novotel, Grand Tourane and December are all within a 5-minute walk of the sand, with the night market, Tram Huong Tower and Vincom Plaza on foot. For a quieter beach pick Pham Van Dong / Hon Chong in the north; for a resort-only trip pick the Cam Ranh peninsula near the airport."
+      },
+      {
+        "q": "Where should I stay near Cam Ranh Airport?",
+        "a": "The Cam Ranh peninsula: Ana Mandara Cam Ranh is 11.7 km from the terminal and Amiana Resort Cam Ranh 19.3 km (about a 15-minute drive). Both are 15–17 km south of downtown Nha Trang."
+      },
+      {
+        "q": "Do Nha Trang hotels include breakfast?",
+        "a": "Check the rate details — breakfast is included in some rates and paid in others. Guest reviews single out the breakfast at PANAMA Nha Trang, Iconique, Starcity Bayfront, December Hotel, Daphovina, Hon Chong Retreat and Ana Mandara as a highlight (83–93% of guests rated it especially highly)."
+      },
+      {
+        "q": "When is the cheapest time to stay in Nha Trang?",
+        "a": "In our samples, March was cheapest: the ten picks averaged about $67 a night on 10 March, against $72 on 13 January and $69 on 17 February. Avoid Tết (Lunar New Year, 6 February 2027) and the days around it — on 10 February several hotels jumped to $140–$4,349."
+      },
+      {
+        "q": "Is there a beach you can walk to from every hotel?",
+        "a": "From the six city hotels, yes — the beach is 50–400 m away (1–5 minutes on foot). The two northern hotels are 230–400 m from Pham Van Dong / Hon Chong beach, and the two Cam Ranh resorts sit on their own beach (Ana Mandara) or about 100 m from Bai Dai Beach (Amiana)."
+      },
+      {
+        "q": "Should I book on Agoda or Trip.com?",
+        "a": "Compare both. The two sites draw from different room allotments and promotions, so the cheaper option changes by date and hotel. Every hotel review in this guide links to both — open them in two tabs and book whichever is lower."
+      }
+    ]
+  },
+  "cityGuide": {
+    "intro": "",
+    "areas": [
+      {
+        "slug": "tran-phu-beach",
+        "name": "Tran Phu Beach · City Centre",
+        "name_ko": "쩐푸 해변·시내",
+        "hotels": [
+          "panama-nha-trang-hotel",
+          "iconique-hotel-nha-trang",
+          "starcity-bayfront-nha-trang-hotel",
+          "novotel-nha-trang",
+          "grand-tourane-nha-trang-hotel",
+          "december-hotel-nha-trang"
+        ],
+        "note": "Nha Trang's main beachfront strip along Trần Phú and one street back — night market, Tram Huong Tower, Vincom Plaza on foot."
+      },
+      {
+        "slug": "pham-van-dong-beach",
+        "name": "Pham Van Dong · Hon Chong",
+        "name_ko": "팜반동·혼총",
+        "hotels": [
+          "daphovina-hotel",
+          "hon-chong-retreat-hotel"
+        ],
+        "note": "The quieter northern beach (Bãi Dương / Hòn Chồng), about 4.5 km from central Nha Trang — 10–15 minutes by taxi."
+      },
+      {
+        "slug": "cam-ranh-resort",
+        "name": "Cam Ranh Peninsula",
+        "name_ko": "깜란 리조트 단지",
+        "hotels": [
+          "ana-mandara-cam-ranh",
+          "amiana-resort-cam-ranh"
+        ],
+        "note": "The resort strip on the Cam Ranh peninsula beside Cam Ranh International Airport (CXR), 10–20 km from the airport and 15–17 km south of downtown Nha Trang."
+      }
+    ],
+    "howWePicked": "Ten hotels across Nha Trang's main stay zones — the Tran Phu beachfront strip (Panama, Iconique, Starcity Bayfront, Novotel), the city-centre blocks one street back (Grand Tourane, December), the quiet northern Pham Van Dong / Hon Chong shore (Daphovina, Hon Chong Retreat) and the Cam Ranh resort peninsula near the airport (Ana Mandara, Amiana). Every pick is a 4–5 star hotel with a 9.1+ Trip.com score that opened or was renovated between 2022 and 2026: seven are new builds (2022–2025) and three are established hotels refreshed in 2022–2025 (Starcity Bayfront renovated 2022, Novotel 2025, Daphovina 2023). Winter weekday averages run from $34 to $158. Every Trip.com hotel ID and Agoda hotel ID (hid) was verified against the live hotel pages.",
+    "priceBasis": "Each hotel's three sample prices are the lowest available room for 1 night / 2 adults, taxes and fees included, read from Trip.com's public search-results list (www.trip.com, English, USD) on 2026-12-27, 1 night per date. USD averages are converted to KRW at ₩1,333 per US dollar. Rates change daily and by room type; treat them as a winter baseline, not a quote."
+  }
+}
